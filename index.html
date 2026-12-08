@@ -1,0 +1,1963 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1416" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Maliyyə">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="format-detection" content="telephone=no">
+<title>Şəxsi maliyyə uçotu</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='3' width='28' height='26' rx='5' fill='%230b5d63'/%3E%3Cpath d='M8 11h16M8 16h16M8 21h10' stroke='%23fff' stroke-width='2' stroke-linecap='round'/%3E%3Ccircle cx='23' cy='21' r='3' fill='%23de5f22'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAMxUlEQVR42u2da4xV1RXH19p7n3Nfc89lYBSwitAqijUqVOuzIhiVVtOaNLZqYjDgW9Jo0/T5oU2atkkfPlqgUSTWNE0sNu0XLSA1bcVnrQ9sdUTrAFILDODMfT/O2Xv1w53hIYgQ5j7n/wtfCB8OOed39l5n7bXW5dQNiwmAg6FwCwDkAJADQA4AOQDkAJADQA4AOQDkAJADAMgBIAeAHAByAMgBIAeAHAByAMgBIAcAkANADgA5AOQAkANADgA5AOQAkANADgAgB4AcAHIAyAEgB4AcAHIAyAEgB4AcAHIAADkA5ACQA0AO0BJM8y/JzEREIoLb3953o6lyaKWIKIwiJ6KVMlqLCPF49UKImT90N1w7SdIkOZiImXOlEon0ZYKY8XLlcq5YIsXjet0QmRSk48bLVcq5fF57Xioet86NIzmYWUSKlcqVc2bfdOklc2ZMTyfiO7K5bR8M6friMU43FLJOTpoyuSce2z6cfX7j28vW/uWVgc1BKtkmfnCjf8aLmUmkVKk8cNtNN82/BEHGIQitves3v13+xJogE1jrun/lYKZCufLQ7Tcvmjc3so6ZFDMRCULS0ZeHiYTIOWeUWrb4xtDaFU8+FaR7Wu6HaXQEmi8Urr34okXz5oaRNUbzPlEIMUOOPXdDae1EROS+G294un/jwPbBuO+1Nj5VDY7HhZRaNG+uE1EKLnzcw2B2ziV9/9oLzgurVaVU164czFwLoym9vXNmTFfM2EIOP3i/eNap5BknrpszpEJklPKMxlM/Ij9intcOe65q5De8GKWy5fL24awg+DzsmyYiW3buoijiVvvR2JXDMyaXy61+dQMzt8O3WaesHH/8x0tETNLVB2/WuXgicd8Tq3flC57RkbV49oegFkVG67++0f/4P1/paYNUmGn0Iul73ubBXVf/9J7Hv/ONCcmkqx8fYJM5YLXQSvnGvLxp83X3LaXR5EeXZ0iJSGuVyxc/O/OkH1//lUtP/zRUOCjVMPr9c89/+3eP7swXkrFYO2TQmyFHPRtWqFSY+byTT7pg5smZVHIkD4YIVISItu7+4PmNb7++eUs8HveMcePkbGVvdKOUiBQqFYoibCsH3h3tealYrJ4kpfFWz1F/G9KJhGKsGgdZQJxI+xzWt6YSzDmHL1rUkALIASAHgBwAQA4AOQDkAJADQA5A6JXF+Qp6ZQm9soReWfTKolcWvbLolR1TM8rolaUj6ZUNgnbwoxkrR7laXYFe2SPolXUr1j0VpFJdXmCslSoUS184e86ieXMja7VGr+whe2WdI6Kf33Dd2tde35HNesZIF/fKEpMjue2y+fUgHC58bCWldS5IJK676Pxquay7vle2L5M5a8aJipkVEm6HF6IRXXjKTGr1stHwlcM5Sfp+JpnEUz+iLaYvnSalhKSre2W1GiqVtg9npQ1adNAr2269sjqfzz/Tv5FHq8/B4ews6/71bxJi4u7eVsh43v2r1wqRYgU/Dk1krdF6YMfgqudeSKYSttWtxY39lHXikvH4hoHNS1Y+smzxQiKOrOXRPAdam/YevI3swnq4WLrhV7+u1GqJeNx1d56DiKxz6VRy+ROrQ2t/dO01xwRpCPFR9P/3/VseWPncWxvbYVpcU3tlc8XitGOPuea8cy86dWZvKvXert2bBwdNG3ywtRDr3BknTsskE1t37f7bG2/+4YWXCtVqTyLeJrNMmtcrq5WqhGGtXCGj64dOZC3yYqQNKSbriCSZSOjRPCmNq3oO65xvTCITiIiQ8MipwnhJXTAJ758jrn/eW6GRu0FkXXt1i5omf8TvM9xHxsWJCQkR1YgromTEkD3/LJokxs6QEFHUfquoIdAYLTRJSFwQQ0STVDjblE7Q1dNM2REzSSi8IUq97/x3onjOGWJKs2WSttpoIQc1IHckjjjrvLSKbkwMXhkbPtMUT9Q1nxztO45VuCD6Pzb+Wph6rDJpdS0jxGm2RNQmW0vzAlIaLxXbkhedZPfV+O4lye1neQUSDklVhfdXgxRRfVvR7JyodbXMvcWpT9YyHkmCXTvsMlg5xjbqpKzz5vrZXwabzvCKVlTOefW1pL7RHDjEtyTKiVYkV/jDV/jDj1d778jN2OpiGY6i7k6fjyszhKgo+u7U/9ZM7D/dlLPOK4nSJHq/KPQgD8CQKKKcmJyYq2JDz056Y4E/nBWjSSBHN5hBRCXRy4OBe4KBSLgguv7IjyDfQaJJsmImq3B1b//NiR055xkSyNHxEWhB9LJg063JbcPOp4PtIIcfslRFFUQ/GAzcmBzMttQPyDEGEWjOeYsTg7cnt+Wc7x1yEzlM1YS4LOr+9KbZXiHfuv0FchztgyyJPtvP/yK9ueT0WI0rVyQhqRTblZmBXo6iFvV+QY6jjTcs0U96tmbYhjSWVbKaJC9mtpf7WmpbyemWLB6m+RO+O+VsZd//p3XuwNPj+vO73B+e52fzosc8ODAkFWcWJwYfKE3eLcZrev2LaWYXdSedygqR1qQViVBk/UQ87nkf6jJyxJrk66lt9ShhzE+LmKhK6hO6emty8Pv5E+IqbHLmwzTNjJF6jgWXt389BzNHUTT92GOn9U0aKhafeevtx1548b3Bnft2odWXjble7lI/W5RGLfuapOb0wsTgstLknGjT3MXDNMmMXO7mBZd3aCXY1ed85ltfuup7jz62Ys2Te7pYmUiE58Vymp1twJ6yz+LB01RtjimuqU0IOGrmYmuaYUahcMeVn1+2eCERdVIN6WhMJCLHBOkHb1nkab189dqgp8c654g1u3O9vEhjQydHzOzO9wtrqr1NDtJMo/v7SuXKhafNWrp4Yb2MxeiO/DHA+n9+6eKFG7a89+LGd5KJWM3RRBXNMuVQlGrkpwQTkfBsUyBu9qQb1egRFFEULllwGRM5EdWxHZFKKSfCREsWXBZFoWIOhY9XtV6Oogb3gzNJJHyCrgWNv1bz5Bjple3tvXjWqTI686lz0UoJ0cWzTu3r7Y3CyDJPVbU0O9v4g5uIeKqqBY2/Vgt6ZdOJOHfLAVs6EU/6vnUjhX2uWdeNiG2XZUiV4lKtli9XpEsmvFG+XCnValpx/TuzaYthM6/VpEZq3zO7hoae7n+rXlpNHd5jwkRP97+1a2jI84wSyYmpCKvGG6lIcmKqjb9Wc3+uXMgYb+madUKkmDu3V9Y5p5iFaOmadcZ4VsRjGbCxD8Q0OjElxB7LJhvb1fhrNbdX1rlkIv7sm/2jvbJ78xydNRah/gV+58pHnn2zv57nMERDYrbY2BQvrIlq3M9HCxGxbLQJlvpkF+6qXtmgp6fTe2V35vIfypAakqIzL4bp8/2cE60a+SlLws9U08LdeCprnQuCYMW6p9ZueP2a88793KxTJnTOrJ/hUml9/8aRs5V9JkDWX+j1tfRdSW7osuGRfCDm5SjlsXPNTYK1rle2czaVg57KMpEjMkTrJ75xmimVRTciTxoRZzh8uDJ50fCnAhXZrjyVPbBXtnNyGyP1HB/62qq/01nn3V+asjLzrpOGxPaGpCDmvuIUwy04iGphr2wHZTc+8rVOqmhVZdLdyW2zTHnMD+5D4gkqfLg8+fWwJ1Bh84tfUCZ4tG92UfQPi8czydhGHo4oTm6n839WOM5nJ6gh7TgscZqjVeW++0tT0yoKx+jlFiIhjrFbkpvRHyUTbF0rauYgxxjUW6RU9N38tPW1zAQOa0f9FIUoIg5U7d7ScavKfZmmVwdCjrFNbxMxfXl45gth0KvCcP+G6SPdTYRogqo9UJr6zfy0dNO/UCDHmC8e5JMbduaLw6esKvdNUCEf+TAWIQqJ4ywpdj8onHhnbkaMXWuH+2r/zDl4umNyAuKzK5N+tNKXd2a+n02rKBJVL8/hj3PLEsdIelT0vo1dnz35odLklLJMLf7ihxxj6Ych8ln+HgZ/rk70SE4z5UBFTBwRW6rP59j7p/5XTZRgl1B2h/PvLR13e+6Tr0apjIpcG3RtYHhLQ2oviqKtqNle4bbkjvl+9gRdi9WLdfafCUbCedGbbfxPld4Hy5Pft7GYsjFybdLPAzkaFcpxXRHiiSqcpcvneMXpIzPBiIlC4Q1RcpONvRT2vGvjBWdiysbJ2aMIZjHZp2NCVCJOsmOSsqjnwvSztQyxMImMTnohUXsGCgYqdMTtNlAQcjRcEU3Uw1aNTILb+/gV23qyS4jasy8UcjQjESIHK0V2bT++GXkOADkA5ACQA0AOADkA5ACQA0AOADkA5AAAcgDIASAHgBwAcgDIASAHgBwAcgDIAQDkAJADQA4AOQDkAJADQA4AOQDkAJADAMgBIAeAHAByAMgBIAeAHAByAMgBIAeAHABADgA5AOQAkAO0hv8DUHtmSgFRZOUAAAAASUVORK5CYII=">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" media="print" onload="this.media='all'">
+<style>
+/* VOICE work: a household ledger kept to a finance desk's standard
+   IDEA the bank passbook: ruled columns, figures set right, the balance carried forward
+   PICTURE income and spending bars by month, the cash-and-debt line beneath; in the journal, the dated ledger itself
+   COLOUR white ground, ink #14161a, deep teal #0b5d63 leads, orange marks spending and debt; night #0d1416
+   TYPE Source Serif 4 for titles and figures, Inter for everything else
+   LAYOUT tabs on top; title across, two-thirds chart beside a ruled column of figures; phone stacks title, figures, chart, list */
+:root{color-scheme:light;--bg:#fff;--ink:#14161a;--ink2:#5b636a;--rule:#dfe4e6;--soft:#f3f6f6;--acc:#0b5d63;--on:#fff;--inc:#00929a;--exp:#de5f22;--up:#006c10;--bad:#b42318;--badbg:#fdecea;--warn:#fff4d6;--amb:#9a6700;--sh:0 1px 2px rgba(20,22,26,.06),0 10px 30px rgba(20,22,26,.12)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0d1416;--ink:#e6ecec;--ink2:#9aa7a9;--rule:#25333a;--soft:#142128;--acc:#5fb8bf;--on:#05282b;--inc:#33b1b9;--exp:#e9773a;--up:#53c556;--bad:#ff8a7e;--badbg:#3b1714;--warn:#3a3012;--amb:#e3b341;--sh:0 1px 2px rgba(0,0,0,.5),0 10px 30px rgba(0,0,0,.5)}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0d1416;--ink:#e6ecec;--ink2:#9aa7a9;--rule:#25333a;--soft:#142128;--acc:#5fb8bf;--on:#05282b;--inc:#33b1b9;--exp:#e9773a;--up:#53c556;--bad:#ff8a7e;--badbg:#3b1714;--warn:#3a3012;--amb:#e3b341;--sh:0 1px 2px rgba(0,0,0,.5),0 10px 30px rgba(0,0,0,.5)}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;letter-spacing:-.01em;margin:0}
+h1{font-size:clamp(30px,4.2vw,46px);line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:20px;line-height:1.2}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(16px,4vw,env(safe-area-inset-right)) 0 max(16px,4vw,env(safe-area-inset-left))}
+.hint{font-size:14px;color:var(--ink2);margin:8px 0 0}
+.n{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--rule);padding-top:env(safe-area-inset-top)}
+.bar{display:flex;align-items:center;gap:12px 16px;min-height:64px;flex-wrap:wrap;padding-block:8px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font:600 20px/1 "Source Serif 4",Georgia,serif;white-space:nowrap}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;flex:1 1 auto}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:none;display:flex;align-items:center;min-height:44px;padding:0 9px;border-radius:10px;color:var(--ink2);text-decoration:none;font-weight:500;font-size:15px;white-space:nowrap}
+.tabs a:hover{color:var(--ink);background:var(--soft)}
+.tabs a[aria-current=page]{color:var(--acc);background:color-mix(in srgb,var(--acc) 11%,transparent);font-weight:600}
+.tools{display:flex;align-items:center;gap:8px;margin-left:auto}
+.yr{display:flex;align-items:center;border:1px solid var(--rule);border-radius:10px}
+.yr button{width:40px;height:42px;border:0;background:none;color:var(--ink);font-size:20px;cursor:pointer;border-radius:9px}
+.yr button:hover{background:var(--soft)}
+.yr b{min-width:50px;text-align:center;font-variant-numeric:tabular-nums}
+.sync{display:inline-flex;align-items:center;gap:7px;min-height:38px;padding:0 11px;border-radius:999px;border:1px solid var(--rule);background:var(--bg);color:var(--ink2);font:600 13px/1 Inter,system-ui,sans-serif;cursor:pointer;white-space:nowrap}
+.sync i{width:9px;height:9px;border-radius:50%;background:var(--ink2);flex:none}
+.sync.ok{color:var(--up)}
+.sync.ok i{background:var(--up)}
+.sync.busy{color:var(--amb)}
+.sync.busy i{background:var(--amb);animation:pul 1s ease-in-out infinite}
+.sync.bad{color:var(--bad);border-color:color-mix(in srgb,var(--bad) 45%,transparent);background:var(--badbg)}
+.sync.bad i{background:var(--bad)}
+.sync.warn{color:var(--amb)}
+.sync.warn i{background:var(--amb)}
+@keyframes pul{50%{opacity:.25}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);font:500 15px/1.1 Inter,system-ui,sans-serif;cursor:pointer;text-decoration:none;white-space:nowrap}
+.btn:hover{border-color:var(--ink2)}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:var(--on);font-weight:600}
+.btn.pri:hover{filter:brightness(1.08)}
+.btn.danger{color:var(--bad);border-color:color-mix(in srgb,var(--bad) 35%,transparent)}
+.btn.sm{min-height:38px;padding:0 12px;font-size:14px}
+.btn[disabled]{opacity:.55;cursor:progress}
+.ib{width:40px;height:40px;border:0;background:none;border-radius:10px;color:var(--ink2);cursor:pointer;display:inline-grid;place-items:center;flex:none}
+.ib:hover{background:var(--soft);color:var(--ink)}
+.ib svg{width:18px;height:18px}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+input,select,textarea{font:16px/1.3 Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:10px;min-height:44px;padding:0 12px;width:100%}
+textarea{padding:10px 12px;min-height:120px}
+input:focus,select:focus,textarea:focus{border-color:var(--acc);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 22%,transparent)}
+.notes{display:grid;gap:8px;margin-top:12px}
+.note{display:flex;gap:10px 16px;align-items:center;flex-wrap:wrap;padding:10px 14px;border-radius:12px;background:var(--soft);font-size:14px}
+.note.demo{background:var(--warn)}
+.note.err{background:var(--badbg)}
+.note p{margin:0;flex:1 1 320px}
+.fab{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));width:58px;height:58px;border-radius:50%;background:var(--acc);color:var(--on);border:0;box-shadow:var(--sh);display:none;place-items:center;z-index:30;cursor:pointer}
+.fab svg{width:26px;height:26px}
+@media (max-width:760px){.bar{gap:8px}.tabs{order:3;flex-basis:100%}#addBtn{display:none}.fab{display:grid}.brand span{font-size:18px}}
+@media (max-width:440px){.brand span{display:none}}
+</style>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#icmal">
+      <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="3" width="28" height="26" rx="5" fill="var(--acc)"/><path d="M8 11h16M8 16h16M8 21h10" stroke="var(--on)" stroke-width="2" stroke-linecap="round"/><circle cx="23" cy="21" r="3" fill="var(--exp)"/></svg>
+      <span>Şəxsi maliyyə</span>
+    </a>
+    <nav class="tabs" id="tabs" aria-label="Bölmələr">
+      <a href="#icmal" data-v="icmal">İcmal</a>
+      <a href="#emeliyyatlar" data-v="emeliyyatlar">Əməliyyatlar</a>
+      <a href="#hesabat" data-v="hesabat">Aylıq hesabat</a>
+      <a href="#kreditler" data-v="kreditler">Kreditlər</a>
+      <a href="#hesablar" data-v="hesablar">Hesablar</a>
+      <a href="#kateqoriyalar" data-v="kateqoriyalar">Kateqoriyalar</a>
+    </nav>
+    <div class="tools">
+      <button type="button" class="sync" id="sync" aria-label="Yaddaşın vəziyyəti"><i></i><span>Yüklənir…</span></button>
+      <div class="yr" title="Hesabat ili"><button type="button" id="yPrev" aria-label="Əvvəlki il">‹</button><b id="yLbl">—</b><button type="button" id="yNext" aria-label="Növbəti il">›</button></div>
+      <button type="button" class="btn pri" id="addBtn">+ Əməliyyat</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+<div class="notes" id="notes"></div>
+
+<style>
+.view{display:none;padding-bottom:96px}
+.view.on{display:block}
+.vh{display:flex;align-items:flex-end;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;padding:28px 0 16px}
+.vh .sub{margin:8px 0 0;color:var(--ink2);max-width:70ch}
+.vact{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+#loading{padding:80px 0;text-align:center;color:var(--ink2)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink);border-bottom:1px solid var(--rule)}
+.kpi{padding:14px 16px 16px;border-left:1px solid var(--rule)}
+.kpi:first-child{border-left:0;padding-left:0}
+.kpi .l{font-size:14px;color:var(--ink2);font-weight:500}
+.kpi .v{font:600 clamp(24px,2.8vw,34px)/1.15 "Source Serif 4",Georgia,serif;white-space:nowrap;font-variant-numeric:tabular-nums;margin-top:2px}
+.kpi .v small{font:500 16px Inter,sans-serif;color:var(--ink2)}
+.kpi .d{font-size:13px;color:var(--ink2);margin-top:4px}
+.kpi .d.up{color:var(--up)}
+.kpi .d.down{color:var(--bad)}
+.bad{color:var(--bad)}
+.pos{color:var(--acc)}
+.mut{color:var(--ink2)}
+.g2{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:28px;margin-top:28px}
+.g2.even{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pn{border-top:1px solid var(--ink);padding-top:12px}
+.ph{display:flex;justify-content:space-between;align-items:baseline;gap:8px 12px;flex-wrap:wrap;margin-bottom:10px}
+.lnk{color:var(--acc);font-weight:600;font-size:14px;text-decoration:none;background:none;border:0;cursor:pointer;padding:6px 0;font-family:inherit}
+.lnk:hover{text-decoration:underline}
+.legend{display:flex;gap:14px;font-size:13px;color:var(--ink2);align-items:center;flex-wrap:wrap}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.fig{position:relative;height:310px}
+.fig.sm{height:260px}
+.pn.cf{display:flex;flex-direction:column}
+.pn.cf .fig{flex:1 1 auto;height:auto;min-height:300px}
+.pn.cf .fig.sm{min-height:250px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y}
+.fig text{fill:var(--ink2);font:13px Inter,system-ui,sans-serif}
+.fig .gl{stroke:var(--rule);stroke-width:1}
+.fig .base{stroke:var(--ink2);stroke-width:1}
+.fig .b-inc{fill:var(--inc)}
+.fig .b-exp{fill:var(--exp)}
+.fig .l-inc{stroke:var(--inc);fill:none;stroke-width:2.5}
+.fig .l-exp{stroke:var(--exp);fill:none;stroke-width:2.5}
+.fig .d-inc{fill:var(--inc);stroke:var(--bg);stroke-width:2}
+.fig .d-exp{fill:var(--exp);stroke:var(--bg);stroke-width:2}
+.fig .hit{fill:transparent;cursor:crosshair}
+.fig .hit:hover{fill:color-mix(in srgb,var(--ink) 5%,transparent)}
+.fig .lab{font-weight:600}
+.fig .lt{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.fig .cross{stroke:var(--ink2);stroke-dasharray:3 3}
+.fig .empty{position:absolute;inset:0;display:grid;place-items:center;color:var(--ink2);margin:0;font-size:15px;text-align:center;padding:16px}
+.rl{list-style:none;margin:0;padding:0}
+.rl li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:9px 0;border-bottom:1px solid var(--rule)}
+.rl li>span:first-child{flex:1}
+.rl .n{font-weight:600}
+.rl li.sub{padding-left:14px;color:var(--ink2);font-size:14px}
+.rl li.sub .n{font-weight:500}
+.rl li.tot{border-bottom:2px solid var(--ink);font-weight:600}
+.rl li.big .n{font:600 20px "Source Serif 4",Georgia,serif}
+.rl.sm li{padding:6px 0;font-size:14px}
+.chip{display:inline-block;font-size:12px;font-weight:600;line-height:1.5;padding:1px 8px;border-radius:999px;background:var(--soft);color:var(--ink2);white-space:nowrap;vertical-align:1px}
+.chip.k-inc{color:var(--acc);background:color-mix(in srgb,var(--acc) 12%,transparent)}
+.chip.k-exp{color:var(--exp);background:color-mix(in srgb,var(--exp) 12%,transparent)}
+.hrow{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) auto 52px;gap:10px;align-items:center;width:100%;padding:8px 0;border:0;border-bottom:1px solid var(--rule);background:none;color:var(--ink);font:inherit;font-size:15px;text-align:left;cursor:pointer}
+.hrow:hover .hn{color:var(--acc)}
+.hn{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hb{height:10px;background:var(--soft);border-radius:5px;overflow:hidden}
+.hb i{display:block;height:100%;background:var(--exp);border-radius:5px}
+.hv{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right;font-weight:600}
+.hp{font-size:13px;color:var(--ink2);text-align:right}
+.prog{height:8px;background:var(--soft);border-radius:4px;overflow:hidden;margin:8px 0 4px}
+.prog i{display:block;height:100%;background:var(--acc);border-radius:4px}
+.lrow{padding:10px 0;border-bottom:1px solid var(--rule)}
+.lrow .top{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.lrow small{font-size:13px;color:var(--ink2)}
+.empty-s{color:var(--ink2);font-size:15px;padding:12px 0}
+@media (max-width:900px){.g2,.g2.even{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){.pn.cf .fig{min-height:260px}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.kpi:nth-child(3){border-left:0;padding-left:0}.kpi:nth-child(n+3){border-top:1px solid var(--rule)}.fig{height:260px}.hrow{grid-template-columns:minmax(0,1fr) auto;row-gap:4px}.hb{grid-column:1/-1;grid-row:2}.hp{display:none}}
+</style>
+<div id="loading">Məlumatlar yüklənir…</div>
+
+<section class="view" id="v-icmal" aria-labelledby="iTitle">
+  <div class="vh"><div><h1 id="iTitle">İcmal</h1><p class="sub" id="iSub"></p></div></div>
+  <div class="kpis" id="iKpis"></div>
+  <div class="g2">
+    <div class="pn cf">
+      <div class="ph"><h2 id="iBarsT">Aylıq gəlir və xərc</h2><div class="legend"><span><i style="background:var(--inc)"></i>Gəlir</span><span><i style="background:var(--exp)"></i>Xərc</span></div></div>
+      <div class="fig" id="figBars"></div>
+    </div>
+    <aside class="pn" id="iYear"></aside>
+  </div>
+  <div class="g2">
+    <div class="pn cf">
+      <div class="ph"><h2>Ay sonuna qalıq</h2><div class="legend"><span><i style="background:var(--inc)"></i>Pul vəsaitləri</span><span><i style="background:var(--exp)"></i>Kredit borcu</span></div></div>
+      <div class="fig sm" id="figLine"></div>
+    </div>
+    <aside class="pn" id="iAccs"></aside>
+  </div>
+  <div class="g2 even">
+    <div class="pn" id="iCats"></div>
+    <div class="pn" id="iLoans"></div>
+  </div>
+  <div class="pn" id="iRecent" style="margin-top:28px"></div>
+</section>
+
+<style>
+.flt{display:grid;grid-template-columns:minmax(0,2fr) repeat(4,minmax(0,1fr));gap:8px;padding:4px 0 12px}
+.flt2{display:flex;gap:8px 16px;flex-wrap:wrap;align-items:center;padding-bottom:12px}
+.flt2 select{width:auto;min-width:120px}
+.chk{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--ink);cursor:pointer;min-height:44px}
+.chk input{width:20px;height:20px;min-height:0;accent-color:var(--acc)}
+.tsum{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;color:var(--ink2);padding:10px 0;border-top:2px solid var(--ink)}
+.tsum b{color:var(--ink);font-variant-numeric:tabular-nums}
+.day{display:flex;justify-content:space-between;gap:12px;padding:16px 0 6px;border-bottom:1px solid var(--ink);font-size:14px;font-weight:600}
+.day .n{color:var(--ink2);font-weight:600}
+.tr{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:4px 12px;border-bottom:1px solid var(--rule)}
+.tr.has-iss{background:color-mix(in srgb,var(--bad) 6%,transparent)}
+.tmain{display:grid;gap:2px;padding:10px 0;border:0;background:none;color:var(--ink);font:inherit;text-align:left;cursor:pointer;width:100%}
+.tmain:hover b{color:var(--acc)}
+.tc{font-size:15px;overflow-wrap:anywhere}
+.tc .ts{color:var(--ink2)}
+.tm{font-size:13px;color:var(--ink2);overflow-wrap:anywhere}
+.tm i{font-style:normal;color:var(--ink)}
+.iss{display:block;color:var(--bad);font-weight:600;font-size:13px}
+.pend{color:var(--amb);font-weight:600}
+.ta{font:600 17px "Source Serif 4",Georgia,serif;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right;padding-left:8px}
+.tx-act{display:flex}
+.more{padding:18px 0;text-align:center}
+@media (max-width:900px){.flt{grid-template-columns:repeat(2,minmax(0,1fr))}.flt>:first-child{grid-column:1/-1}}
+@media (max-width:600px){.tr{grid-template-columns:minmax(0,1fr) auto}.tx-act{grid-column:1/-1;justify-content:flex-end;margin-top:-10px}}
+</style>
+<section class="view" id="v-emeliyyatlar" aria-labelledby="tTitle">
+  <div class="vh"><div><h1 id="tTitle">Əməliyyatlar</h1><p class="sub">Hər gəlir, xərc və köçürmə — tarix üzrə, ən yenisi yuxarıda. Sətrə toxunsanız düzəldə bilərsiniz.</p></div><button type="button" class="btn pri" data-act="new">+ Əməliyyat</button></div>
+  <div class="flt">
+    <input type="search" id="fQ" placeholder="Axtar: qeyd, kateqoriya, məbləğ…" aria-label="Axtarış">
+    <select id="fK" aria-label="Növ"></select>
+    <select id="fC" aria-label="Kateqoriya"></select>
+    <select id="fS" aria-label="Alt kateqoriya"></select>
+    <select id="fA" aria-label="Hesab"></select>
+  </div>
+  <div class="flt2">
+    <select id="fL" aria-label="Kredit"></select>
+    <select id="fY" aria-label="İl"></select>
+    <select id="fM" aria-label="Ay"></select>
+    <label class="chk"><input type="checkbox" id="fI"> Yalnız yoxlanmalı qeydlər</label>
+    <button type="button" class="lnk" id="fReset">Süzgəcləri sıfırla</button>
+  </div>
+  <div class="tsum" id="tSum"></div>
+  <div id="tList"></div>
+  <div class="more" id="tMoreW" hidden><button type="button" class="btn" id="tMore">Daha çox göstər</button></div>
+</section>
+
+<style>
+.rep{overflow:auto;max-height:calc(100svh - 230px);border-top:2px solid var(--ink);border-bottom:1px solid var(--rule)}
+.rep table{border-collapse:separate;border-spacing:0;font-size:14px;font-variant-numeric:tabular-nums;min-width:100%}
+.rep th,.rep td{padding:7px 10px;white-space:nowrap;border-bottom:1px solid var(--rule);text-align:right}
+.rep thead th{position:sticky;top:0;z-index:2;background:var(--bg);font-weight:600;color:var(--ink2);border-bottom:1px solid var(--ink);font-size:13px}
+.rep th[scope=row],.rep thead th:first-child{position:sticky;left:0;z-index:1;background:var(--bg);text-align:left;font-weight:500;min-width:250px;max-width:320px;white-space:normal}
+.rep thead th:first-child{z-index:3}
+.rep tr.sec th{background:var(--acc);color:var(--on);font-weight:600;text-align:left;position:sticky;left:0}
+.rep tr.sec.x th{background:var(--exp);color:#fff}
+.rep tr.sec.t th{background:var(--ink2);color:var(--bg)}
+.rep tr.cat th,.rep tr.cat td,.rep tr.cat td.yt{font-weight:600;background:var(--soft)}
+.rep tr.cat th{background:var(--soft)}
+.rep tr.sub th{padding-left:34px;font-weight:400;color:var(--ink2)}
+.rep tr.tot th,.rep tr.tot td{font-weight:700;border-top:1px solid var(--ink);border-bottom:2px solid var(--ink)}
+.rep tr.ind th{padding-left:26px;color:var(--ink2);font-style:italic}
+.rep tr.ind td{color:var(--ink2)}
+.rep .yt{position:sticky;right:0;z-index:1;background:var(--bg);font-weight:600;border-left:1px solid var(--rule)}
+.rep thead th.yt{z-index:3}
+.rep td.neg{color:var(--bad)}
+.rep td[data-go]{cursor:pointer}
+.rep td[data-go]:hover{background:color-mix(in srgb,var(--acc) 10%,transparent);color:var(--acc)}
+.rep .z{color:color-mix(in srgb,var(--ink2) 55%,transparent)}
+.rep td.sh{color:var(--ink2);font-size:13px}
+.tog{display:inline-flex;gap:8px;align-items:center;border:0;background:none;color:inherit;font:inherit;cursor:pointer;padding:4px 0;text-align:left;min-height:32px}
+.tog span{display:inline-block;width:14px;color:var(--ink2);transition:transform .15s}
+.tog[aria-expanded=true] span{transform:rotate(90deg)}
+</style>
+<section class="view" id="v-hesabat" aria-labelledby="rTitle">
+  <div class="vh"><div><h1 id="rTitle">Aylıq hesabat</h1><p class="sub">Kateqoriyanı açmaq üçün adına, əməliyyatları görmək üçün rəqəmə toxunun. Qalıqlar ay sonuna göstərilir.</p></div>
+    <div class="vact"><button type="button" class="btn sm" id="rOpen">Hamısını aç</button><button type="button" class="btn sm" id="rClose">Hamısını bağla</button><button type="button" class="btn sm" id="rXlsx">Excel-ə ixrac</button></div></div>
+  <div class="rep" id="rWrap"><table id="rTable"></table></div>
+  <p class="hint">* Borc axınları çıxılmaqla nəticə: alınan borc gəlirdən, əsas borc ödənişi xərcdən çıxılır — borcsuz real qənaəti göstərir. «Orta» qeyd olan aylar üzrə hesablanır.</p>
+</section>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:28px;margin-top:28px}
+.card{border-top:3px solid var(--acc);padding-top:12px;display:flex;flex-direction:column}
+.card.closed{border-top-color:var(--rule);opacity:.8}
+.card .ch{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.card h3{font-size:20px;overflow-wrap:anywhere}
+.card .cm{margin:2px 0 8px;font-size:14px;color:var(--ink2)}
+.card .big{font:600 30px/1.1 "Source Serif 4",Georgia,serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.card .big small{font:500 14px Inter,sans-serif;color:var(--ink2)}
+.card .pp{font-size:13px;color:var(--ink2);margin:0 0 8px}
+.card .cact{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:12px}
+.tbl{width:100%;border-collapse:collapse;font-size:15px}
+.tbl th{font-size:13px;color:var(--ink2);text-align:left;font-weight:600;border-bottom:1px solid var(--ink);padding:8px}
+.tbl td{padding:10px 8px;border-bottom:1px solid var(--rule)}
+.tbl th.n,.tbl td.n{text-align:right}
+.tbl tr.tot td{font-weight:700;border-top:1px solid var(--ink);border-bottom:2px solid var(--ink)}
+.scroll{overflow-x:auto}
+@media (max-width:600px){.tbl.stack thead{display:none}.tbl.stack tr{display:grid;padding:8px 0;border-bottom:1px solid var(--rule)}.tbl.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.tbl.stack td::before{content:attr(data-l);color:var(--ink2);font-size:13px}.tbl.stack td.n{text-align:right}}
+</style>
+<section class="view" id="v-kreditler" aria-labelledby="lTitle">
+  <div class="vh"><div><h1 id="lTitle">Kreditlər və borclar</h1><p class="sub">Ödənişlər «Əməliyyatlar»dan avtomatik toplanır: qalıq borc = başlanğıc qalıq + uçot dövründə alınan − ödənilmiş əsas borc.</p></div><button type="button" class="btn pri" data-act="loan-new">+ Kredit</button></div>
+  <div class="kpis" id="lKpis"></div>
+  <div class="cards" id="lCards"></div>
+  <div class="pn" style="margin-top:32px"><div class="ph"><h2>Kredit növləri üzrə</h2></div><div class="scroll"><table class="tbl" id="lTypes"></table></div></div>
+</section>
+
+<style>
+.steps{list-style:none;margin:0 0 8px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.steps li{border-top:3px solid var(--rule);padding-top:10px;font-size:15px}
+.steps li.done{border-top-color:var(--acc)}
+.steps b{display:block;font:600 18px "Source Serif 4",Georgia,serif;margin-bottom:4px}
+.inl{display:flex;gap:8px;align-items:flex-end;flex-wrap:wrap;margin-top:10px}
+.inl label{display:grid;gap:6px;font-size:14px;color:var(--ink2);font-weight:500}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.pn h2+.inl,.pn h2+.hint{margin-top:10px}
+.pn h2.mt{margin-top:28px}
+@media (max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="view" id="v-hesablar" aria-labelledby="aTitle">
+  <div class="vh"><div><h1 id="aTitle">Hesablar və parametrlər</h1><p class="sub">Nağd pul və bank hesablarınız, onların başlanğıc qalığı, uçotun başlanğıc tarixi və məlumatların ehtiyat nüsxəsi.</p></div></div>
+  <div id="onb"></div>
+  <div class="g2 even">
+    <div class="pn">
+      <div class="ph"><h2>Hesablar</h2><button type="button" class="btn sm" data-act="acc-new">+ Hesab</button></div>
+      <div id="accList"></div>
+      <p class="hint">«Nağd» növlü hesablar nağd pul kimi, qalanları bank hesabları kimi toplanır. Başlanğıc qalıq — uçotun başlanğıc tarixinə olan məbləğdir.</p>
+    </div>
+    <div class="pn">
+      <h2>Uçotun başlanğıcı</h2>
+      <form class="inl" id="startF"><label>Başlanğıc tarixi<input type="date" id="aStart" required></label><button class="btn" type="submit">Yadda saxla</button></form>
+      <p class="hint">Bu tarixdən əvvəlki qeydlər hesablamalara daxil edilmir; hesabların və kreditlərin başlanğıc qalığı bu tarixə yazılır.</p>
+      <h2 class="mt">Məlumatlar</h2>
+      <p class="hint" id="storeInfo"></p>
+      <div class="btns">
+        <button type="button" class="btn pri" id="xJson">Ehtiyat nüsxə çıxar</button>
+        <button type="button" class="btn" id="xImp">Ehtiyat nüsxədən bərpa et</button>
+        <button type="button" class="btn" id="xXlsx">Excel-ə ixrac (.xlsx)</button>
+        <button type="button" class="btn danger" id="xWipe">Bütün məlumatları sil</button>
+      </div>
+      <p class="hint" id="snapInfo"></p>
+    </div>
+  </div>
+</section>
+
+<style>
+.seg{display:inline-grid;grid-auto-flow:column;grid-auto-columns:1fr;border:1px solid var(--rule);border-radius:12px;padding:3px;gap:3px;background:var(--bg)}
+.seg button{min-height:40px;padding:0 14px;border:0;border-radius:9px;background:none;font:600 15px Inter,system-ui,sans-serif;color:var(--ink2);cursor:pointer;white-space:nowrap}
+.seg button small{font-weight:500;margin-left:4px;opacity:.8}
+.seg button[aria-checked=true],.seg button[aria-selected=true]{background:var(--acc);color:var(--on)}
+.clist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;border-top:2px solid var(--ink)}
+details.cat{border-bottom:1px solid var(--rule)}
+details.cat summary{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;padding:12px 0;cursor:pointer;list-style:none}
+details.cat summary::-webkit-details-marker{display:none}
+details.cat summary::before{content:"▸";color:var(--ink2);width:12px;transition:transform .15s}
+details.cat[open] summary::before{transform:rotate(90deg)}
+.cn{font-weight:600}
+.cc{font-size:13px;color:var(--ink2);margin-left:auto;white-space:nowrap}
+.subs{list-style:none;margin:0;padding:0 0 8px 22px}
+.subs li{display:flex;align-items:center;gap:8px;border-top:1px solid var(--rule);font-size:15px}
+.subs li>span:first-child{flex:1;padding:6px 0}
+.subs li.hid>span:first-child{color:var(--ink2);text-decoration:line-through}
+.addsub{display:flex;gap:8px;padding:6px 0 10px 22px}
+.cact2{display:flex;gap:8px;flex-wrap:wrap;padding:0 0 14px 22px}
+@media (max-width:900px){.clist{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="view" id="v-kateqoriyalar" aria-labelledby="cTitle">
+  <div class="vh"><div><h1 id="cTitle">Kateqoriyalar</h1><p class="sub">Gəlir mənbələri, xərc maddələri və onların alt qrupları. İstifadə olunan maddəni silmək olmur — gizlədə bilərsiniz; köhnə qeydlər hesabatda qalır.</p></div>
+    <div class="vact"><div class="seg" id="catSeg" role="tablist"><button type="button" role="tab" data-k="exp">Xərc<small></small></button><button type="button" role="tab" data-k="inc">Gəlir<small></small></button><button type="button" role="tab" data-k="trf">Köçürmə<small></small></button></div><button type="button" class="btn sm" data-act="cat-new">+ Kateqoriya</button></div></div>
+  <div class="clist" id="catList"></div>
+</section>
+</main>
+
+<button type="button" class="fab" id="fab" aria-label="Yeni əməliyyat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
+
+<style>
+dialog{border:0;border-radius:18px;padding:0;width:min(580px,calc(100vw - 32px));max-height:calc(100svh - 32px);background:var(--bg);color:var(--ink);box-shadow:var(--sh)}
+dialog::backdrop{background:rgba(8,12,14,.5)}
+dialog form{display:flex;flex-direction:column;max-height:calc(100svh - 32px)}
+.dh{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 16px 12px 20px;border-bottom:1px solid var(--rule)}
+.db{padding:16px 20px;display:grid;gap:14px;overflow:auto}
+.df{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:12px 20px 16px;border-top:1px solid var(--rule)}
+.df .sp{flex:1}
+.db label,.fl{display:grid;gap:6px;font-size:14px;font-weight:500;color:var(--ink2)}
+.db label.chk{display:flex;color:var(--ink)}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.amt{position:relative}
+.amt input{font:600 30px/1 "Source Serif 4",Georgia,serif;min-height:60px;text-align:right;padding-right:46px;font-variant-numeric:tabular-nums}
+.amt .cur{position:absolute;right:16px;bottom:16px;font:600 20px "Source Serif 4",Georgia,serif;color:var(--ink2)}
+.err{color:var(--bad);font-weight:600;font-size:14px;margin:0;min-height:0}
+.err:empty{display:none}
+.db{align-content:start}
+.fopts{display:flex;flex-wrap:wrap;gap:8px}
+.fopts .btn{flex:1 1 150px}
+.okm{color:var(--up);font-weight:600;font-size:14px;margin:0}
+.okm:empty{display:none}
+#fileM,#fileH,#impP{margin:0}
+#fText,#impText{min-height:110px;font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;resize:vertical}
+#snapInfo:empty{display:none}
+.sub2{display:grid;gap:10px;padding:12px;border-radius:12px;background:var(--soft)}
+.sub2 .hint{margin:0}
+#txType{display:grid;width:100%}
+#askBody p{margin:0;font-size:15px;color:var(--ink)}
+@media (max-width:600px){.df .sp{display:none}.df .btn{flex:1 1 auto}dialog{width:100vw;max-width:100vw;height:100svh;max-height:100svh;border-radius:0;margin:0}dialog form{height:100%;max-height:100svh}.db{flex:1}.row2{grid-template-columns:minmax(0,1fr)}}
+#toast{position:fixed;left:50%;bottom:max(24px,env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);border-radius:12px;padding:10px 12px 10px 16px;display:flex;gap:12px;align-items:center;z-index:70;max-width:calc(100vw - 32px);box-shadow:var(--sh);font-size:15px}
+#toast[hidden]{display:none}
+#toast button{background:none;border:1px solid color-mix(in srgb,var(--bg) 50%,transparent);color:var(--bg);border-radius:8px;min-height:36px;padding:0 12px;font:600 14px Inter,sans-serif;cursor:pointer;white-space:nowrap}
+#tip{position:fixed;pointer-events:none;background:var(--bg);border:1px solid var(--rule);box-shadow:var(--sh);border-radius:10px;padding:8px 10px;font-size:13px;z-index:60;min-width:160px}
+#tip[hidden]{display:none}
+#tip b{display:block;margin-bottom:4px;font-size:14px}
+#tip div{display:flex;justify-content:space-between;gap:14px;font-variant-numeric:tabular-nums}
+#tip i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}
+</style>
+<dialog id="dTx" aria-labelledby="dTxT">
+  <form id="fTx" novalidate>
+    <div class="dh"><h2 id="dTxT">Yeni əməliyyat</h2><button type="button" class="ib" data-close aria-label="Bağla"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
+    <div class="db">
+      <div class="seg" id="txType" role="radiogroup" aria-label="Növ"><button type="button" role="radio" data-k="exp">Xərc</button><button type="button" role="radio" data-k="inc">Gəlir</button><button type="button" role="radio" data-k="trf">Köçürmə</button></div>
+      <label class="amt">Məbləğ<input id="txAmt" inputmode="decimal" autocomplete="off" placeholder="0,00"><span class="cur">₼</span></label>
+      <div class="row2">
+        <label>Tarix<input type="date" id="txDate"></label>
+        <label><span id="txAccL">Hesab</span><select id="txAcc"></select></label>
+      </div>
+      <label id="wTo" hidden>Hara (hədəf hesab)<select id="txTo"></select></label>
+      <div class="row2">
+        <label>Kateqoriya<select id="txCat"></select></label>
+        <label>Alt kateqoriya<select id="txSub"></select></label>
+      </div>
+      <div class="sub2" id="wLoan" hidden>
+        <label>Kredit / borc<select id="txLoan"></select></label>
+        <div class="row2" id="wNewLoan" hidden><label>Yeni kreditin adı<input id="txNewLoan" maxlength="60" placeholder="məs., Bank A — nağd kredit"></label><label>Növü<select id="txNewLoanT"></select></label></div>
+      </div>
+      <div class="sub2" id="wInt" hidden>
+        <label>Faiz hissəsi, ₼ (istəyə görə)<input id="txInt" inputmode="decimal" autocomplete="off" placeholder="0,00"></label>
+        <p class="hint">Yazsanız, faiz ayrıca «Faiz ödənişi» qeydi kimi əlavə olunacaq — qalıq borc yalnız əsas borc qədər azalır.</p>
+      </div>
+      <div class="sub2" id="wCredit" hidden>
+        <label class="chk"><input type="checkbox" id="txOnCredit"> Kredit və ya taksit kartı ilə alındı</label>
+        <label id="wCreditLoan" hidden>Hansı kreditlə<select id="txCreditLoan"></select></label>
+        <label id="wNewCredit" hidden>Kreditin adı<input id="txNewCredit" maxlength="60" placeholder="məs., Taksit kartı"></label>
+        <p class="hint" id="creditHint" hidden>İki qeyd yaranacaq: «Alınan borc» (borc artır) və bu xərc. Hesabın qalığı dəyişmir.</p>
+      </div>
+      <label>Qeyd<input id="txNote" maxlength="200" placeholder="istəyə görə"></label>
+      <p class="err" id="txErr" role="alert"></p>
+    </div>
+    <div class="df"><button type="button" class="btn danger" id="txDel" hidden>Sil</button><span class="sp"></span><button type="button" class="btn" data-close>Ləğv et</button><button type="button" class="btn" id="txAgain">Saxla, yenisini yaz</button><button type="submit" class="btn pri" id="txSave">Yadda saxla</button></div>
+  </form>
+</dialog>
+
+<dialog id="dLoan" aria-labelledby="dLoanT">
+  <form id="fLoan" novalidate>
+    <div class="dh"><h2 id="dLoanT">Kredit</h2><button type="button" class="ib" data-close aria-label="Bağla"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
+    <div class="db">
+      <label>Kreditin / borcun adı<input id="lnN" maxlength="60" placeholder="məs., Bank A — nağd kredit" required></label>
+      <div class="row2"><label>Kreditor (bank, şəxs)<input id="lnCr" maxlength="60"></label><label>Növü<select id="lnT"></select></label></div>
+      <div class="row2"><label>Verilmə tarixi<input type="date" id="lnD"></label><label>Kredit məbləği, ₼<input id="lnAmt" inputmode="decimal" placeholder="0,00"></label></div>
+      <div class="row2"><label>İllik faiz, %<input id="lnR" inputmode="decimal" placeholder="məs., 18"></label><label>Müddət, ay<input id="lnTerm" inputmode="numeric" placeholder="məs., 24"></label></div>
+      <div class="row2"><label>Aylıq ödəniş, ₼<input id="lnMon" inputmode="decimal" placeholder="0,00"></label><label>Başlanğıc qalıq borc, ₼<input id="lnO" inputmode="decimal" placeholder="0,00"></label></div>
+      <p class="hint" id="lnOHint">Başlanğıc qalıq — uçotun başlanğıc tarixinə olan borc. Uçot dövründə götürülən kredit üçün 0 saxlayın və məbləği «Gəlir → Alınan borc» kimi yazın.</p>
+      <label>Qeyd<input id="lnNote" maxlength="200"></label>
+      <p class="err" id="lnErr" role="alert"></p>
+    </div>
+    <div class="df"><button type="button" class="btn danger" id="lnDel" hidden>Sil</button><span class="sp"></span><button type="button" class="btn" data-close>Ləğv et</button><button type="submit" class="btn pri">Yadda saxla</button></div>
+  </form>
+</dialog>
+
+<dialog id="dAcc" aria-labelledby="dAccT">
+  <form id="fAcc" novalidate>
+    <div class="dh"><h2 id="dAccT">Hesab</h2><button type="button" class="ib" data-close aria-label="Bağla"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
+    <div class="db">
+      <label>Hesabın adı<input id="acN" maxlength="60" placeholder="məs., Bank kartı" required></label>
+      <div class="row2"><label>Növü<select id="acT"></select></label><label>Başlanğıc qalıq, ₼<input id="acO" inputmode="decimal" placeholder="0,00"></label></div>
+      <label class="chk"><input type="checkbox" id="acH"> Arxivdə saxla (siyahılarda göstərmə)</label>
+      <p class="err" id="acErr" role="alert"></p>
+    </div>
+    <div class="df"><button type="button" class="btn danger" id="acDel" hidden>Sil</button><span class="sp"></span><button type="button" class="btn" data-close>Ləğv et</button><button type="submit" class="btn pri">Yadda saxla</button></div>
+  </form>
+</dialog>
+
+<dialog id="dAsk" aria-labelledby="askT">
+  <form id="fAsk" novalidate>
+    <div class="dh"><h2 id="askT">Təsdiq</h2></div>
+    <div class="db" id="askBody"><p id="askM"></p><input id="askI" hidden><textarea id="askX" hidden readonly></textarea><p class="err" id="askE"></p></div>
+    <div class="df"><span class="sp"></span><button type="button" class="btn" id="askNo">Ləğv et</button><button type="submit" class="btn pri" id="askOk">Bəli</button></div>
+  </form>
+</dialog>
+
+<dialog id="dFile" aria-labelledby="fileT">
+  <form id="fFile" novalidate>
+    <div class="dh"><h2 id="fileT">Ehtiyat nüsxə</h2></div>
+    <div class="db">
+      <p id="fileM"></p>
+      <div class="fopts"><button type="button" class="btn pri" id="fShare">Paylaş…</button><button type="button" class="btn" id="fDown">Faylı yüklə</button><button type="button" class="btn" id="fCopy">Mətni kopyala</button></div>
+      <p class="okm" id="fileOk" role="status"></p>
+      <p class="err" id="fileE" role="alert"></p>
+      <textarea id="fText" readonly hidden aria-label="Ehtiyat nüsxənin mətni"></textarea>
+      <p class="hint" id="fileH"></p>
+    </div>
+    <div class="df"><span class="sp"></span><button type="button" class="btn" data-close>Bağla</button></div>
+  </form>
+</dialog>
+
+<dialog id="dImp" aria-labelledby="impT">
+  <form id="fImp" novalidate>
+    <div class="dh"><h2 id="impT">Ehtiyat nüsxədən bərpa</h2></div>
+    <div class="db">
+      <p id="impP">Ehtiyat nüsxə faylını (.json və ya .txt) seçin, ya da onun mətnini aşağıya yapışdırın. İndiki məlumatlar itməyəcək — bərpa nöqtəsi kimi saxlanılacaq.</p>
+      <div><button type="button" class="btn" id="impPick">Fayl seç</button><input type="file" id="impFile" hidden></div>
+      <label>Və ya nüsxənin mətni<textarea id="impText" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder='{"app":"sexsi-maliyye", …}'></textarea></label>
+      <p class="err" id="impE" role="alert"></p>
+    </div>
+    <div class="df"><span class="sp"></span><button type="button" class="btn" data-close>Ləğv et</button><button type="submit" class="btn pri">Bərpa et</button></div>
+  </form>
+</dialog>
+
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<div id="tip" hidden></div>
+<noscript><p class="wrap">Tətbiq üçün JavaScript lazımdır.</p></noscript>
+
+<script>
+{
+"use strict";
+const CATS0 = {"inc":[{"id":"i1","n":"Əməkhaqqı","s":[{"id":"i1.1","n":"Əsas əməkhaqqı"},{"id":"i1.2","n":"Mükafat və bonus"},{"id":"i1.3","n":"Məzuniyyət haqqı"},{"id":"i1.4","n":"Əlavə iş / ikinci iş"},{"id":"i1.5","n":"Kompensasiya (ezamiyyət, yol, yemək)"},{"id":"i1.6","n":"Müavinət (xəstəlik, analıq və s.)"},{"id":"i1.7","n":"Digər"}]},{"id":"inc.borrow","n":"Alınan borc","s":[{"id":"inc.borrow.1","n":"Bank krediti"},{"id":"inc.borrow.2","n":"Kredit kartı / taksit kartı"},{"id":"inc.borrow.3","n":"Kredit təşkilatı (BOKT) / lombard"},{"id":"inc.borrow.4","n":"Dost və qohumdan borc"},{"id":"inc.borrow.5","n":"İşəgötürəndən borc"},{"id":"inc.borrow.6","n":"Digər"}],"sys":1},{"id":"i3","n":"Digər","s":[{"id":"i3.1","n":"Faiz gəliri (əmanət, depozit)"},{"id":"i3.2","n":"Keşbek və bank bonusları"},{"id":"i3.3","n":"ƏDV geri al"},{"id":"i3.4","n":"Kirayə gəliri"},{"id":"i3.5","n":"Frilans və xidmət gəliri"},{"id":"i3.6","n":"Əşya satışı"},{"id":"i3.7","n":"Hədiyyə kimi alınan pul"},{"id":"i3.8","n":"Verilmiş borcun qaytarılması"},{"id":"i3.9","n":"Əmanətdən götürülən vəsait"},{"id":"i3.10","n":"Pensiya, təqaüd, sosial yardım"},{"id":"i3.11","n":"Sığorta ödənişi"},{"id":"i3.12","n":"Uduş və mükafatlar"},{"id":"i3.13","n":"Digər daxilolmalar"}]}],"trf":[{"id":"t1","n":"Hesablar arası köçürmə","s":[{"id":"t1.1","n":"Bankomatdan nağd çıxarış"},{"id":"t1.2","n":"Hesaba nağd mədaxil"},{"id":"t1.3","n":"Öz kartlarım arasında"},{"id":"t1.4","n":"Əmanət hesabına / hesabından"},{"id":"t1.5","n":"Digər"}]}],"exp":[{"id":"e1","n":"Ərzaq və məişət malları","s":[{"id":"e1.1","n":"Supermarket (ümumi alış-veriş)"},{"id":"e1.2","n":"Bazar: meyvə-tərəvəz"},{"id":"e1.3","n":"Ət, toyuq, balıq"},{"id":"e1.4","n":"Süd məhsulları və yumurta"},{"id":"e1.5","n":"Çörək və un məmulatları"},{"id":"e1.6","n":"Çay, qəhvə, şirniyyat"},{"id":"e1.7","n":"Su və içkilər"},{"id":"e1.8","n":"Məişət kimyası"},{"id":"e1.9","n":"Kağız və birdəfəlik məhsullar"},{"id":"e1.10","n":"Digər"}]},{"id":"e2","n":"Mənzil və ev","s":[{"id":"e2.1","n":"Kirayə haqqı"},{"id":"e2.2","n":"MTK / mənzil-istismar haqqı"},{"id":"e2.3","n":"Təmir işləri və ustalar"},{"id":"e2.4","n":"Tikinti-təmir materialları"},{"id":"e2.5","n":"Mebel"},{"id":"e2.6","n":"Məişət texnikası"},{"id":"e2.7","n":"Ev əşyaları, qab-qacaq, tekstil"},{"id":"e2.8","n":"Təmizlik və ev xidmətləri"},{"id":"e2.9","n":"Bağ evi və həyət"},{"id":"e2.10","n":"Digər"}]},{"id":"e3","n":"Kommunal xidmətlər","s":[{"id":"e3.1","n":"Elektrik enerjisi"},{"id":"e3.2","n":"Təbii qaz"},{"id":"e3.3","n":"Su və kanalizasiya"},{"id":"e3.4","n":"Zibil (tullantı) haqqı"},{"id":"e3.5","n":"İstilik"},{"id":"e3.6","n":"Lift, domofon, mühafizə"},{"id":"e3.7","n":"Digər"}]},{"id":"e4","n":"Rabitə və internet","s":[{"id":"e4.1","n":"Mobil rabitə"},{"id":"e4.2","n":"Ev interneti"},{"id":"e4.3","n":"Ev telefonu"},{"id":"e4.4","n":"Kabel TV / IPTV"},{"id":"e4.5","n":"Digər"}]},{"id":"e5","n":"Nəqliyyat","s":[{"id":"e5.1","n":"Yanacaq"},{"id":"e5.2","n":"Texniki xidmət (yağ, filtr)"},{"id":"e5.3","n":"Təmir və ehtiyat hissələri"},{"id":"e5.4","n":"Təkər və şinlər"},{"id":"e5.5","n":"Avtoyuma"},{"id":"e5.6","n":"Parklanma"},{"id":"e5.7","n":"Yol cərimələri"},{"id":"e5.8","n":"Texniki baxış və rüsumlar"},{"id":"e5.9","n":"Taksi"},{"id":"e5.10","n":"İctimai nəqliyyat"},{"id":"e5.11","n":"Şəhərlərarası nəqliyyat"},{"id":"e5.12","n":"Avtomobil aksesuarları"},{"id":"e5.13","n":"Avtomobil icarəsi"},{"id":"e5.14","n":"Nəqliyyat vasitəsi alışı"},{"id":"e5.15","n":"Digər"}]},{"id":"e6","n":"Sağlamlıq","s":[{"id":"e6.1","n":"Dərmanlar"},{"id":"e6.2","n":"Həkim müayinəsi"},{"id":"e6.3","n":"Analiz və diaqnostika"},{"id":"e6.4","n":"Stomatologiya"},{"id":"e6.5","n":"Optika (eynək, linza)"},{"id":"e6.6","n":"Xəstəxana və əməliyyat"},{"id":"e6.7","n":"Vitamin və qida əlavələri"},{"id":"e6.8","n":"Tibbi ləvazimat və cihazlar"},{"id":"e6.9","n":"Psixoloq / psixoterapevt"},{"id":"e6.10","n":"Peyvənd"},{"id":"e6.11","n":"Fizioterapiya və reabilitasiya"},{"id":"e6.12","n":"Digər"}]},{"id":"e7","n":"Şəxsi qulluq və gözəllik","s":[{"id":"e7.1","n":"Bərbər / gözəllik salonu"},{"id":"e7.2","n":"Kosmetika"},{"id":"e7.3","n":"Ətriyyat"},{"id":"e7.4","n":"Gigiyena vasitələri"},{"id":"e7.5","n":"Manikür və pedikür"},{"id":"e7.6","n":"Kosmetoloq və SPA"},{"id":"e7.7","n":"Digər"}]},{"id":"e8","n":"Geyim və ayaqqabı","s":[{"id":"e8.1","n":"Gündəlik geyim"},{"id":"e8.2","n":"İş geyimi"},{"id":"e8.3","n":"Üst geyim"},{"id":"e8.4","n":"İdman geyimi"},{"id":"e8.5","n":"Alt paltarı və corab"},{"id":"e8.6","n":"Ayaqqabı"},{"id":"e8.7","n":"Aksesuarlar (çanta, kəmər, saat)"},{"id":"e8.8","n":"Zərgərlik"},{"id":"e8.9","n":"Dərzi və kimyəvi təmizləmə"},{"id":"e8.10","n":"Digər"}]},{"id":"e9","n":"Restoran və kafe","s":[{"id":"e9.1","n":"Restoran"},{"id":"e9.2","n":"Kafe və qəhvəxana"},{"id":"e9.3","n":"Fast food"},{"id":"e9.4","n":"Yemək çatdırılması"},{"id":"e9.5","n":"İş yerində nahar"},{"id":"e9.6","n":"Çayxana"},{"id":"e9.7","n":"Bar və klub"},{"id":"e9.8","n":"Digər"}]},{"id":"e10","n":"Əyləncə və hobbi","s":[{"id":"e10.1","n":"Kino, teatr, konsert"},{"id":"e10.2","n":"Muzey və sərgi"},{"id":"e10.3","n":"Hobbi xərcləri"},{"id":"e10.4","n":"Kitab və jurnal"},{"id":"e10.5","n":"Video oyunlar"},{"id":"e10.6","n":"Əyləncə mərkəzləri"},{"id":"e10.7","n":"Dostlarla görüş"},{"id":"e10.8","n":"Digər"}]},{"id":"e11","n":"İdman","s":[{"id":"e11.1","n":"Fitnes zalı"},{"id":"e11.2","n":"Hovuz"},{"id":"e11.3","n":"İdman bölməsi / məşqçi"},{"id":"e11.4","n":"İdman inventarı"},{"id":"e11.5","n":"Yarış və turnirlər"},{"id":"e11.6","n":"Digər"}]},{"id":"e12","n":"Səyahət","s":[{"id":"e12.1","n":"Aviabiletlər"},{"id":"e12.2","n":"Qatar və avtobus biletləri"},{"id":"e12.3","n":"Otel və kirayə mənzil"},{"id":"e12.4","n":"Tur paketi"},{"id":"e12.5","n":"Viza və sənədlər"},{"id":"e12.6","n":"Səyahət sığortası"},{"id":"e12.7","n":"Səfərdə nəqliyyat"},{"id":"e12.8","n":"Səfərdə yemək"},{"id":"e12.9","n":"Ekskursiya və əyləncə"},{"id":"e12.10","n":"Suvenir və alış-veriş"},{"id":"e12.11","n":"Digər"}]},{"id":"e13","n":"Təhsil və inkişaf","s":[{"id":"e13.1","n":"Ali təhsil haqqı"},{"id":"e13.2","n":"Kurs və təlimlər"},{"id":"e13.3","n":"Xarici dil kursu"},{"id":"e13.4","n":"Onlayn kurs və sertifikat"},{"id":"e13.5","n":"Kitab və dərsliklər"},{"id":"e13.6","n":"Dəftərxana ləvazimatları"},{"id":"e13.7","n":"İmtahan haqları"},{"id":"e13.8","n":"Repetitor"},{"id":"e13.9","n":"Konfrans və seminar"},{"id":"e13.10","n":"Digər"}]},{"id":"e14","n":"Uşaqlar","s":[{"id":"e14.1","n":"Uşaq bağçası"},{"id":"e14.2","n":"Məktəb xərcləri"},{"id":"e14.3","n":"Məktəb ləvazimatı və forma"},{"id":"e14.4","n":"Dərnək və kurslar"},{"id":"e14.5","n":"Uşaq geyimi və ayaqqabısı"},{"id":"e14.6","n":"Oyuncaqlar"},{"id":"e14.7","n":"Uşaq qidası və gigiyena"},{"id":"e14.8","n":"Dayə"},{"id":"e14.9","n":"Cib xərcliyi"},{"id":"e14.10","n":"Uşaq tədbirləri"},{"id":"e14.11","n":"Digər"}]},{"id":"e15","n":"Ev heyvanları","s":[{"id":"e15.1","n":"Yem"},{"id":"e15.2","n":"Baytar xidməti"},{"id":"e15.3","n":"Peyvənd və dərman"},{"id":"e15.4","n":"Aksesuar və oyuncaq"},{"id":"e15.5","n":"Qulluq (yuyulma, qırxım)"},{"id":"e15.6","n":"Digər"}]},{"id":"e16","n":"Elektronika və texnika","s":[{"id":"e16.1","n":"Mobil telefon"},{"id":"e16.2","n":"Kompüter / noutbuk"},{"id":"e16.3","n":"Planşet və smart saat"},{"id":"e16.4","n":"TV və audio"},{"id":"e16.5","n":"Aksesuar (qulaqcıq, adapter)"},{"id":"e16.6","n":"Texnika təmiri"},{"id":"e16.7","n":"Digər"}]},{"id":"e17","n":"Rəqəmsal abunəliklər","s":[{"id":"e17.1","n":"Video platformaları"},{"id":"e17.2","n":"Musiqi platformaları"},{"id":"e17.3","n":"Bulud yaddaşı"},{"id":"e17.4","n":"Proqram və tətbiqlər"},{"id":"e17.5","n":"Oyun abunəlikləri"},{"id":"e17.6","n":"Xəbər və jurnal"},{"id":"e17.7","n":"Süni intellekt xidmətləri"},{"id":"e17.8","n":"Digər"}]},{"id":"e18","n":"Hədiyyə və mərasimlər","s":[{"id":"e18.1","n":"Ad günü hədiyyələri"},{"id":"e18.2","n":"Toy və nişan"},{"id":"e18.3","n":"Yas mərasimləri"},{"id":"e18.4","n":"Bayram xərcləri"},{"id":"e18.5","n":"Qonaq qəbulu"},{"id":"e18.6","n":"Gül və təbriklər"},{"id":"e18.7","n":"Digər hədiyyələr"}]},{"id":"e19","n":"Ailəyə yardım və xeyriyyə","s":[{"id":"e19.1","n":"Valideynlərə yardım"},{"id":"e19.2","n":"Qohumlara yardım"},{"id":"e19.3","n":"Aliment"},{"id":"e19.4","n":"Xeyriyyə və ianə"},{"id":"e19.5","n":"Dini ödənişlər (zəkat, fitrə, nəzir)"},{"id":"e19.6","n":"Digər"}]},{"id":"exp.debt","n":"Kredit və borclar","s":[{"id":"debt.principal","n":"Əsas borc ödənişi"},{"id":"debt.interest","n":"Faiz ödənişi"},{"id":"debt.penalty","n":"Cərimə və penya"},{"id":"debt.fee","n":"Komissiya və kredit sığortası"},{"id":"debt.lend","n":"Başqasına borc vermə"}],"sys":1},{"id":"e21","n":"Bank xidmətləri","s":[{"id":"e21.1","n":"Kart xidmət haqqı"},{"id":"e21.2","n":"Nağdlaşdırma komissiyası"},{"id":"e21.3","n":"Köçürmə komissiyası"},{"id":"e21.4","n":"SMS və digər xidmətlər"},{"id":"e21.5","n":"Valyuta mübadiləsi fərqi"},{"id":"e21.6","n":"Digər"}]},{"id":"e22","n":"Vergi, rüsum və cərimələr","s":[{"id":"e22.1","n":"Gəlir vergisi"},{"id":"e22.2","n":"Əmlak və torpaq vergisi"},{"id":"e22.3","n":"Dövlət rüsumları"},{"id":"e22.4","n":"Notariat və hüquq xidmətləri"},{"id":"e22.5","n":"Sosial sığorta haqları"},{"id":"e22.6","n":"İnzibati cərimələr"},{"id":"e22.7","n":"Digər"}]},{"id":"e23","n":"Sığorta","s":[{"id":"e23.1","n":"Tibbi sığorta"},{"id":"e23.2","n":"Həyat sığortası"},{"id":"e23.3","n":"Avtomobil icbari sığortası"},{"id":"e23.4","n":"KASKO"},{"id":"e23.5","n":"Əmlak sığortası"},{"id":"e23.6","n":"Digər"}]},{"id":"e24","n":"Yığım və investisiya","s":[{"id":"e24.1","n":"Əmanət (depozit)"},{"id":"e24.2","n":"Ehtiyat fondu"},{"id":"e24.3","n":"Valyuta alışı"},{"id":"e24.4","n":"Qızıl alışı"},{"id":"e24.5","n":"Səhm və istiqraz"},{"id":"e24.6","n":"Pensiya yığımı"},{"id":"e24.7","n":"Digər investisiya"}]},{"id":"e25","n":"Digər xərclər","s":[{"id":"e25.1","n":"Siqaret və tütün"},{"id":"e25.2","n":"Poçt və kuryer"},{"id":"e25.3","n":"Sənəd, arayış, foto"},{"id":"e25.4","n":"İtirilmiş / oğurlanmış pul"},{"id":"e25.5","n":"Xırda xərclər"},{"id":"e25.6","n":"Gözlənilməz xərclər"},{"id":"e25.7","n":"Təsnif edilməmiş"}]}]};
+const DEMO = {"settings":{"start":"2027-01-01","accounts":[{"id":"cash","n":"Nağd pul","t":"Nağd","o":350},{"id":"bank","n":"Bank hesabı","t":"Bank","o":1200},{"id":"dep","n":"Əmanət","t":"Əmanət","o":2000}]},"loans":[{"id":"L1","n":"Bank A — nağd kredit","cr":"Bank A","t":"İstehlak krediti","d":"2027-01-10","amt":3000,"r":18,"term":24,"mon":149.77,"o":0,"note":""},{"id":"L2","n":"Taksit kartı","cr":"Bank B","t":"Taksit kartı","d":"2026-06-01","amt":1800,"r":0,"term":12,"mon":150,"o":450,"note":""},{"id":"L3","n":"Avtokredit","cr":"Bank C","t":"Avtokredit","d":"2025-03-15","amt":15000,"r":14,"term":60,"mon":410,"o":8500,"note":""},{"id":"L4","n":"Qardaşımdan borc","cr":"Qardaşım","t":"Şəxsi borc (dost, qohum)","d":"2026-11-01","amt":500,"r":null,"term":null,"mon":null,"o":500,"note":""}],"tx":[{"id":"d001","d":"2027-01-03","k":"inc","c":"i1","s":"i1.1","a":"bank","to":null,"m":1450,"l":null,"n":"Dekabr maaşı","ts":"2027-01-03T09:01:00"},{"id":"d002","d":"2027-01-03","k":"trf","c":"t1","s":"t1.1","a":"bank","to":"cash","m":300,"l":null,"n":"","ts":"2027-01-03T09:02:00"},{"id":"d003","d":"2027-01-04","k":"exp","c":"e1","s":"e1.1","a":"bank","to":null,"m":86.4,"l":null,"n":"Həftəlik alış-veriş","ts":"2027-01-04T09:03:00"},{"id":"d004","d":"2027-01-05","k":"exp","c":"e1","s":"e1.2","a":"cash","to":null,"m":18.4,"l":null,"n":"","ts":"2027-01-05T09:04:00"},{"id":"d005","d":"2027-01-06","k":"exp","c":"e3","s":"e3.1","a":"bank","to":null,"m":23.75,"l":null,"n":"","ts":"2027-01-06T09:05:00"},{"id":"d006","d":"2027-01-06","k":"exp","c":"e3","s":"e3.2","a":"bank","to":null,"m":41.2,"l":null,"n":"","ts":"2027-01-06T09:06:00"},{"id":"d007","d":"2027-01-07","k":"exp","c":"e4","s":"e4.1","a":"bank","to":null,"m":15,"l":null,"n":"","ts":"2027-01-07T09:07:00"},{"id":"d008","d":"2027-01-10","k":"inc","c":"inc.borrow","s":"inc.borrow.1","a":"bank","to":null,"m":3000,"l":"L1","n":"Nağd kredit götürüldü","ts":"2027-01-10T09:08:00"},{"id":"d009","d":"2027-01-12","k":"exp","c":"e5","s":"e5.1","a":"bank","to":null,"m":60,"l":null,"n":"","ts":"2027-01-12T09:09:00"},{"id":"d010","d":"2027-01-12","k":"exp","c":"e5","s":"e5.9","a":"cash","to":null,"m":7.5,"l":null,"n":"","ts":"2027-01-12T09:10:00"},{"id":"d011","d":"2027-01-15","k":"exp","c":"exp.debt","s":"debt.principal","a":"bank","to":null,"m":300,"l":"L3","n":"","ts":"2027-01-15T09:11:00"},{"id":"d012","d":"2027-01-15","k":"exp","c":"exp.debt","s":"debt.interest","a":"bank","to":null,"m":110,"l":"L3","n":"","ts":"2027-01-15T09:12:00"},{"id":"d013","d":"2027-01-18","k":"inc","c":"inc.borrow","s":"inc.borrow.2","a":"bank","to":null,"m":900,"l":"L2","n":"Telefon taksitlə","ts":"2027-01-18T09:13:00"},{"id":"d014","d":"2027-01-18","k":"exp","c":"e16","s":"e16.1","a":"bank","to":null,"m":900,"l":null,"n":"Yeni telefon","ts":"2027-01-18T09:14:00"},{"id":"d015","d":"2027-01-20","k":"exp","c":"exp.debt","s":"debt.lend","a":"cash","to":null,"m":100,"l":null,"n":"Dostuma borc","ts":"2027-01-20T09:15:00"},{"id":"d016","d":"2027-01-22","k":"exp","c":"e9","s":"e9.1","a":"bank","to":null,"m":54.3,"l":null,"n":"Ad günü şam yeməyi","ts":"2027-01-22T09:16:00"},{"id":"d017","d":"2027-01-25","k":"exp","c":"exp.debt","s":"debt.principal","a":"bank","to":null,"m":150,"l":"L2","n":"","ts":"2027-01-25T09:17:00"},{"id":"d018","d":"2027-01-26","k":"trf","c":"t1","s":"t1.4","a":"bank","to":"dep","m":500,"l":null,"n":"","ts":"2027-01-26T09:18:00"},{"id":"d019","d":"2027-01-28","k":"inc","c":"i3","s":"i3.8","a":"cash","to":null,"m":100,"l":null,"n":"Dostum qaytardı","ts":"2027-01-28T09:19:00"},{"id":"d020","d":"2027-01-30","k":"exp","c":"e21","s":"e21.1","a":"bank","to":null,"m":2,"l":null,"n":"","ts":"2027-01-30T09:20:00"},{"id":"d021","d":"2027-02-03","k":"inc","c":"i1","s":"i1.1","a":"bank","to":null,"m":1450,"l":null,"n":"Yanvar maaşı","ts":"2027-02-03T09:21:00"},{"id":"d022","d":"2027-02-03","k":"inc","c":"i1","s":"i1.2","a":"bank","to":null,"m":400,"l":null,"n":"İllik bonus","ts":"2027-02-03T09:22:00"},{"id":"d023","d":"2027-02-05","k":"exp","c":"e1","s":"e1.1","a":"bank","to":null,"m":120.1,"l":null,"n":"","ts":"2027-02-05T09:23:00"},{"id":"d024","d":"2027-02-07","k":"exp","c":"e5","s":"e5.10","a":"cash","to":null,"m":12,"l":null,"n":"Metro kartı","ts":"2027-02-07T09:24:00"},{"id":"d025","d":"2027-02-08","k":"exp","c":"e2","s":"e2.1","a":"bank","to":null,"m":500,"l":null,"n":"Fevral kirayəsi","ts":"2027-02-08T09:25:00"},{"id":"d026","d":"2027-02-10","k":"exp","c":"exp.debt","s":"debt.principal","a":"bank","to":null,"m":102.27,"l":"L1","n":"","ts":"2027-02-10T09:26:00"},{"id":"d027","d":"2027-02-10","k":"exp","c":"exp.debt","s":"debt.interest","a":"bank","to":null,"m":47.5,"l":"L1","n":"","ts":"2027-02-10T09:27:00"},{"id":"d028","d":"2027-02-12","k":"exp","c":"exp.debt","s":"debt.principal","a":"cash","to":null,"m":500,"l":"L4","n":"Borc tam qaytarıldı","ts":"2027-02-12T09:28:00"},{"id":"d029","d":"2027-02-14","k":"exp","c":"e18","s":"e18.6","a":"cash","to":null,"m":25,"l":null,"n":"","ts":"2027-02-14T09:29:00"},{"id":"d030","d":"2027-02-15","k":"exp","c":"exp.debt","s":"debt.principal","a":"bank","to":null,"m":302,"l":"L3","n":"","ts":"2027-02-15T09:30:00"},{"id":"d031","d":"2027-02-15","k":"exp","c":"exp.debt","s":"debt.interest","a":"bank","to":null,"m":108,"l":"L3","n":"","ts":"2027-02-15T09:31:00"},{"id":"d032","d":"2027-02-16","k":"exp","c":"exp.debt","s":"debt.penalty","a":"bank","to":null,"m":5,"l":"L3","n":"Gecikmə","ts":"2027-02-16T09:32:00"},{"id":"d033","d":"2027-02-20","k":"exp","c":"e6","s":"e6.1","a":"cash","to":null,"m":32.8,"l":null,"n":"","ts":"2027-02-20T09:33:00"},{"id":"d034","d":"2027-02-22","k":"exp","c":"e9","s":"e9.2","a":"cash","to":null,"m":14.5,"l":null,"n":"","ts":"2027-02-22T09:34:00"},{"id":"d035","d":"2027-02-25","k":"exp","c":"exp.debt","s":"debt.principal","a":"bank","to":null,"m":150,"l":"L2","n":"","ts":"2027-02-25T09:35:00"},{"id":"d036","d":"2027-02-27","k":"inc","c":"i3","s":"i3.3","a":"bank","to":null,"m":12.35,"l":null,"n":"","ts":"2027-02-27T09:36:00"},{"id":"d037","d":"2027-03-03","k":"inc","c":"i1","s":"i1.1","a":"bank","to":null,"m":1450,"l":null,"n":"Fevral maaşı","ts":"2027-03-03T09:37:00"},{"id":"d038","d":"2027-03-04","k":"trf","c":"t1","s":"t1.1","a":"bank","to":"cash","m":200,"l":null,"n":"","ts":"2027-03-04T09:38:00"},{"id":"d039","d":"2027-03-05","k":"exp","c":"e14","s":"e14.6","a":"cash","to":null,"m":45,"l":null,"n":"","ts":"2027-03-05T09:39:00"},{"id":"d040","d":"2027-03-06","k":"exp","c":"e1","s":"e1.1","a":"bank","to":null,"m":97.6,"l":null,"n":"","ts":"2027-03-06T09:40:00"},{"id":"d041","d":"2027-03-08","k":"exp","c":"e18","s":"e18.4","a":"bank","to":null,"m":80,"l":null,"n":"8 Mart","ts":"2027-03-08T09:41:00"},{"id":"d042","d":"2027-03-10","k":"exp","c":"exp.debt","s":"debt.principal","a":"bank","to":null,"m":103.8,"l":"L1","n":"","ts":"2027-03-10T09:42:00"},{"id":"d043","d":"2027-03-10","k":"exp","c":"exp.debt","s":"debt.interest","a":"bank","to":null,"m":45.97,"l":"L1","n":"","ts":"2027-03-10T09:43:00"},{"id":"d044","d":"2027-03-12","k":"exp","c":"exp.debt","s":"debt.fee","a":"bank","to":null,"m":3,"l":"L1","n":"","ts":"2027-03-12T09:44:00"},{"id":"d045","d":"2027-03-15","k":"exp","c":"exp.debt","s":"debt.principal","a":"bank","to":null,"m":304,"l":"L3","n":"","ts":"2027-03-15T09:45:00"},{"id":"d046","d":"2027-03-15","k":"exp","c":"exp.debt","s":"debt.interest","a":"bank","to":null,"m":106,"l":"L3","n":"","ts":"2027-03-15T09:46:00"},{"id":"d047","d":"2027-03-18","k":"exp","c":"e18","s":"e18.4","a":"cash","to":null,"m":60,"l":null,"n":"Novruz şirniyyatı","ts":"2027-03-18T09:47:00"},{"id":"d048","d":"2027-03-20","k":"exp","c":"e12","s":"e12.1","a":"bank","to":null,"m":380,"l":null,"n":"Bayram səfəri","ts":"2027-03-20T09:48:00"},{"id":"d049","d":"2027-03-21","k":"trf","c":"t1","s":"t1.4","a":"dep","to":"bank","m":200,"l":null,"n":"","ts":"2027-03-21T09:49:00"},{"id":"d050","d":"2027-03-25","k":"exp","c":"exp.debt","s":"debt.principal","a":"bank","to":null,"m":150,"l":"L2","n":"","ts":"2027-03-25T09:50:00"}]};
+const T = {inc: "Gəlir", exp: "Xərc", trf: "Köçürmə"};
+const KS = ["exp", "inc", "trf"];
+const ACCT = ["Nağd", "Bank", "Əmanət", "Digər"];
+const LOANT = ["İstehlak krediti", "İpoteka krediti", "Avtokredit", "Kredit kartı", "Taksit kartı", "BOKT / lombard krediti", "Şəxsi borc (dost, qohum)", "Digər"];
+const MON = ["Yanvar", "Fevral", "Mart", "Aprel", "May", "İyun", "İyul", "Avqust", "Sentyabr", "Oktyabr", "Noyabr", "Dekabr"];
+const MON3 = ["Yan", "Fev", "Mar", "Apr", "May", "İyn", "İyl", "Avq", "Sen", "Okt", "Noy", "Dek"];
+const MONG = ["yanvarın", "fevralın", "martın", "aprelin", "mayın", "iyunun", "iyulun", "avqustun", "sentyabrın", "oktyabrın", "noyabrın", "dekabrın"];
+const WD = ["bazar", "bazar ertəsi", "çərşənbə axşamı", "çərşənbə", "cümə axşamı", "cümə", "şənbə"];
+const SYS = {borrow: "inc.borrow", debt: "exp.debt", pr: "debt.principal", int: "debt.interest", pen: "debt.penalty", fee: "debt.fee", lend: "debt.lend"};
+const LS = "sexsi-maliyye.v1", LSP = "sexsi-maliyye.prefs";
+const DEF_START = "2027-01-01";
+const DEF_ACC = [{id: "cash", n: "Nağd pul", t: "Nağd", o: 0}, {id: "bank", n: "Bank hesabı", t: "Bank", o: 0}];
+const NB = " ";
+const IC = {
+  edit: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4zM14 6l4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>',
+  copy: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>',
+  del: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>',
+  eye: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>'
+};
+
+/* ---------- köməkçilər ---------- */
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"})[c]);
+const pad = n => String(n).padStart(2, "0");
+const ymd = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+const today = () => ymd(new Date());
+const stamp = () => { const d = new Date(); return `${ymd(d)}T${pad(d.getHours())}:${pad(d.getMinutes())}:${pad(d.getSeconds())}`; };
+const r2 = n => Math.round((+n + Number.EPSILON) * 100) / 100;
+const newId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+const clone = o => JSON.parse(JSON.stringify(o));
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const isDate = s => typeof s === "string" && /^\d{4}-\d{2}-\d{2}$/.test(s);
+const eom = (y, m) => `${y}-${pad(m)}-${pad(new Date(y, m, 0).getDate())}`;
+const sum = a => a.reduce((x, y) => x + (y || 0), 0);
+const zero = () => new Array(12).fill(0);
+function grp(i) { return i.replace(/\B(?=(\d{3})+(?!\d))/g, NB); }
+function fmt(n, plus) { n = r2(n || 0); const [i, f] = Math.abs(n).toFixed(2).split("."); return (n < 0 ? "−" : plus && n > 0 ? "+" : "") + grp(i) + "," + f; }
+function fmt0(n) { n = Math.round(n || 0); return (n < 0 ? "−" : "") + grp(String(Math.abs(n))); }
+function kfmt(v) { const a = Math.abs(v); if (a >= 1e6) return (v / 1e6).toFixed(1).replace(".", ",").replace(",0", "") + " mln"; if (a >= 1e3) return (v / 1e3).toFixed(a >= 1e4 ? 0 : 1).replace(".", ",").replace(",0", "") + " min"; return String(Math.round(v)); }
+const fmtIn = n => n == null || n === "" ? "" : String(r2(n)).replace(".", ",");
+function parseAmt(s, neg) {
+  s = String(s ?? "").trim().replace(/[\s  ]/g, "").replace("−", "-");
+  let sign = 1;
+  if (neg && s.startsWith("-")) { sign = -1; s = s.slice(1); }
+  if (!s) return NaN;
+  const li = Math.max(s.lastIndexOf(","), s.lastIndexOf("."));
+  if (li >= 0) s = s.slice(0, li).replace(/[.,]/g, "") + "." + s.slice(li + 1);
+  if (!/^\d+(\.\d{1,2})?$/.test(s) && !/^\d*\.\d{1,2}$/.test(s)) return NaN;
+  return sign * r2(parseFloat(s));
+}
+const fmtD = d => isDate(d) ? `${d.slice(8, 10)}.${d.slice(5, 7)}.${d.slice(0, 4)}` : "";
+function longD(d) { const [y, m, x] = d.split("-").map(Number); return `${x} ${MON[m - 1].toLowerCase()} ${y}, ${WD[new Date(y, m - 1, x).getDay()]}`; }
+function ord(n) {
+  const o = n % 10, t = Math.floor(n / 10) % 10, h = Math.floor(n / 100) % 10;
+  const one = {1: "ci", 2: "ci", 3: "cü", 4: "cü", 5: "ci", 6: "cı", 7: "ci", 8: "ci", 9: "cu"};
+  const ten = {1: "cu", 2: "ci", 3: "cu", 4: "cı", 5: "ci", 6: "cı", 7: "ci", 8: "ci", 9: "cı"};
+  return o ? one[o] : t ? ten[t] : h ? "cü" : "ci";
+}
+const yr = y => `${y}-${ord(y)} il`;
+const pct = v => (v * 100).toFixed(1).replace(".", ",") + "%";
+
+/* ---------- vəziyyət ---------- */
+const blank = () => ({settings: {start: DEF_START, accounts: clone(DEF_ACC)}, cats: clone(CATS0), tx: new Map(), loans: new Map(), hasSettings: false, hasCats: false});
+let REAL = blank();
+let D = REAL;
+const F0 = () => ({q: "", k: "", c: "", s: "", a: "", l: "", y: "", m: "", iss: false});
+const S = {view: "icmal", year: null, demo: false, noDemo: false, f: F0(), limit: 150, open: new Set(), copen: new Set(), catTab: "exp"};
+const ST = {kind: "loading", why: "", ready: false, dirty: false, raw: null, size: 0, lastSave: 0, fail: null, bad: false, persisted: null};
+let IDX = {cat: new Map(), sub: new Map(), acc: new Map()};
+let prefs = {};
+try { prefs = JSON.parse(localStorage.getItem(LSP) || "{}") || {}; } catch (e) { prefs = {}; }
+function savePrefs() { try { localStorage.setItem(LSP, JSON.stringify(prefs)); } catch (e) { /* yox */ } }
+
+function buildIdx() {
+  const cat = new Map(), sub = new Map();
+  for (const k of KS) for (const c of D.cats[k] || []) { cat.set(c.id, Object.assign({}, c, {k})); for (const s of c.s || []) sub.set(s.id, Object.assign({}, s, {cat: c.id, k})); }
+  IDX = {cat, sub, acc: new Map(D.settings.accounts.map(a => [a.id, a]))};
+}
+const catN = id => IDX.cat.get(id)?.n ?? "(silinmiş kateqoriya)";
+const subN = id => IDX.sub.get(id)?.n ?? "—";
+const accN = id => IDX.acc.get(id)?.n ?? "(silinmiş hesab)";
+const loanN = id => D.loans.get(id)?.n ?? "(silinmiş kredit)";
+
+/* ---------- məlumatın yoxlanması ---------- */
+function normSettings(o) {
+  const s = {start: isDate(o && o.start) ? o.start : DEF_START, accounts: []};
+  for (const a of (o && Array.isArray(o.accounts) ? o.accounts : [])) {
+    if (!a || typeof a.id !== "string" || typeof a.n !== "string" || !a.id) continue;
+    const x = {id: a.id.slice(0, 64), n: a.n.slice(0, 60), t: ACCT.includes(a.t) ? a.t : "Digər", o: Number.isFinite(+a.o) ? r2(+a.o) : 0};
+    if (a.h) x.h = true;
+    s.accounts.push(x);
+  }
+  if (!s.accounts.length) s.accounts = clone(DEF_ACC);
+  if (isDate(o && o.bk)) s.bk = o.bk;
+  return s;
+}
+function normCats(o) {
+  const out = {inc: [], trf: [], exp: []};
+  for (const k of KS) for (const c of (o && Array.isArray(o[k]) ? o[k] : [])) {
+    if (!c || typeof c.id !== "string" || typeof c.n !== "string") continue;
+    const subs = (Array.isArray(c.s) ? c.s : []).filter(x => x && typeof x.id === "string" && typeof x.n === "string").map(x => Object.assign({id: x.id.slice(0, 64), n: x.n.slice(0, 80)}, x.h ? {h: true} : {}));
+    out[k].push(Object.assign({id: c.id.slice(0, 64), n: c.n.slice(0, 80), s: subs}, c.sys ? {sys: 1} : {}, c.h ? {h: true} : {}));
+  }
+  for (const k of KS) if (!out[k].length) out[k] = clone(CATS0[k]);
+  if (!out.inc.some(c => c.id === SYS.borrow)) out.inc.splice(1, 0, clone(CATS0.inc.find(c => c.id === SYS.borrow)));
+  let debt = out.exp.find(c => c.id === SYS.debt);
+  if (!debt) { debt = clone(CATS0.exp.find(c => c.id === SYS.debt)); out.exp.push(debt); }
+  for (const s of CATS0.exp.find(c => c.id === SYS.debt).s) if (!debt.s.some(x => x.id === s.id)) debt.s.push(clone(s));
+  return out;
+}
+function normLoan(id, o) {
+  if (!o || typeof o.n !== "string" || !o.n.trim()) return null;
+  const num = v => v === null || v === "" || v === undefined || !Number.isFinite(+v) ? null : r2(+v);
+  return {id: String(id).slice(0, 64), n: o.n.slice(0, 60), cr: typeof o.cr === "string" ? o.cr.slice(0, 60) : "", t: LOANT.includes(o.t) ? o.t : "Digər", d: isDate(o.d) ? o.d : "", amt: num(o.amt), r: num(o.r), term: num(o.term), mon: num(o.mon), o: num(o.o) || 0, note: typeof o.note === "string" ? o.note.slice(0, 200) : "", u: Number.isFinite(+o.u) ? +o.u : 0};
+}
+function normTx(id, o) {
+  if (!o || !isDate(o.d) || !KS.includes(o.k) || typeof o.c !== "string" || typeof o.s !== "string" || typeof o.a !== "string") return null;
+  const m = +o.m;
+  if (!Number.isFinite(m) || m <= 0) return null;
+  return {id: String(id), d: o.d, k: o.k, c: o.c, s: o.s, a: o.a, to: typeof o.to === "string" && o.to ? o.to : null, m: r2(m), l: typeof o.l === "string" && o.l ? o.l : null, n: typeof o.n === "string" ? o.n.slice(0, 200) : "", ts: typeof o.ts === "string" ? o.ts.slice(0, 19) : "", u: Number.isFinite(+o.u) ? +o.u : 0};
+}
+const body = t => ({d: t.d, k: t.k, c: t.c, s: t.s, a: t.a, to: t.to || null, m: r2(t.m), l: t.l || null, n: t.n || "", ts: t.ts || stamp(), u: t.u || 0});
+const cleanLoan = l => ({n: l.n, cr: l.cr || "", t: l.t, d: l.d || "", amt: l.amt ?? null, r: l.r ?? null, term: l.term ?? null, mon: l.mon ?? null, o: l.o || 0, note: l.note || "", u: l.u || 0});
+function dump(ds) {
+  return {app: "sexsi-maliyye", v: 1, exported: stamp(), settings: ds.settings, cats: ds.cats,
+    loans: [...ds.loans.values()].map(l => Object.assign({id: l.id}, cleanLoan(l))),
+    tx: [...ds.tx.values()].map(t => Object.assign({id: t.id}, body(t)))};
+}
+function loadInto(ds, o) {
+  if (!o || typeof o !== "object") return false;
+  if (o.settings) { ds.settings = normSettings(o.settings); ds.hasSettings = true; }
+  if (o.cats) { ds.cats = normCats(o.cats); ds.hasCats = true; }
+  ds.loans = new Map((Array.isArray(o.loans) ? o.loans : []).map(l => l && normLoan(l.id, l)).filter(Boolean).map(l => [l.id, l]));
+  ds.tx = new Map((Array.isArray(o.tx) ? o.tx : []).map(t => t && normTx(t.id, t)).filter(Boolean).map(t => [t.id, t]));
+  return true;
+}
+function demoSet() {
+  const d = blank();
+  d.settings = normSettings(DEMO.settings);
+  d.loans = new Map(DEMO.loans.map(l => [l.id, normLoan(l.id, l)]));
+  d.tx = new Map(DEMO.tx.map(t => [t.id, normTx(t.id, t)]));
+  return d;
+}
+const realEmpty = () => !REAL.hasSettings && !REAL.hasCats && !REAL.tx.size && !REAL.loans.size;
+
+/* ---------- yaddaş: bu cihaz (localStorage) ----------
+   Hər dəyişiklik dərhal bütövlükdə yazılır, sonra oxunub yoxlanılır.
+   Yazmaq alınmasa, dəyişiklik ekrandan da geri götürülür — göstərilən hər şey saxlanılmış olur. */
+const enc = new TextEncoder();
+const hhmm = ms => { const d = new Date(ms); return `${pad(d.getHours())}:${pad(d.getMinutes())}`; };
+const daysSince = d => Math.round((new Date(today() + "T00:00:00") - new Date(d + "T00:00:00")) / 864e5);
+const fmtStamp = s => typeof s === "string" && isDate(s.slice(0, 10)) ? fmtD(s.slice(0, 10)) + (s.length >= 16 ? " " + s.slice(11, 16) : "") : "";
+const kb = n => n >= 1048576 ? (n / 1048576).toFixed(1).replace(".", ",") + " MB" : Math.max(1, Math.round(n / 1024)) + " KB";
+const LSB = LS + ".prev", LSBM = LS + ".prev.meta", LSX = LS + ".bad";
+const isQuota = e => !!e && (e.name === "QuotaExceededError" || e.name === "NS_ERROR_DOM_QUOTA_REACHED" || e.code === 22 || e.code === 1014);
+function readLS(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+function lsState() {
+  try { localStorage.getItem(LS); } catch (e) { return "blocked"; }
+  try {
+    const k = LS + ".yoxla", v = String(Date.now());
+    localStorage.setItem(k, v);
+    const ok = localStorage.getItem(k) === v;
+    localStorage.removeItem(k);
+    return ok ? "ok" : "blocked";
+  } catch (e) { return isQuota(e) ? "full" : "blocked"; }
+}
+function snapMeta() { try { const m = JSON.parse(readLS(LSBM) || "null"); return m && typeof m.at === "string" ? m : null; } catch (e) { return null; } }
+function dropSnap() { try { localStorage.removeItem(LSB); localStorage.removeItem(LSBM); } catch (e) { /* yox */ } }
+function snapshot(why, text) {
+  if (!text) return false;
+  let o; try { o = JSON.parse(text); } catch (e) { return false; }
+  if (!o || !Array.isArray(o.tx)) return false;
+  try {
+    localStorage.setItem(LSB, text);
+    localStorage.setItem(LSBM, JSON.stringify({at: stamp(), why, tx: o.tx.length, loans: Array.isArray(o.loans) ? o.loans.length : 0}));
+    return true;
+  } catch (e) { dropSnap(); return false; }
+}
+function snapWhy(m) {
+  const at = fmtStamp(m.at);
+  return m.why === "day" ? `${fmtD(m.at.slice(0, 10))} tarixində ilk dəyişiklikdən əvvəlki vəziyyət`
+    : m.why === "restore" ? `ehtiyat nüsxədən bərpadan əvvəlki vəziyyət (${at})`
+    : m.why === "wipe" ? `hamısını silmədən əvvəlki vəziyyət (${at})`
+    : m.why === "undo" ? `bərpa nöqtəsinə qayıtmadan əvvəlki vəziyyət (${at})`
+    : `əvvəlki vəziyyət (${at})`;
+}
+function writeLS(text) {
+  try { localStorage.setItem(LS, text); return localStorage.getItem(LS) === text ? "" : "fail"; }
+  catch (e) { return isQuota(e) ? "quota" : "fail"; }
+}
+function persist(noSnap) {
+  const text = JSON.stringify(dump(REAL));
+  if (!noSnap && ST.raw && ST.raw !== text) { const m = snapMeta(); if (!m || m.at.slice(0, 10) !== today()) snapshot("day", ST.raw); }
+  let r = writeLS(text);
+  if (r === "quota" && !noSnap && readLS(LSB) !== null) { dropSnap(); r = writeLS(text); }
+  if (r) { ST.fail = r; return false; }
+  ST.raw = text; ST.size = text.length; ST.lastSave = Date.now(); ST.fail = null;
+  return true;
+}
+function refresh() {
+  if (ST.kind !== "local") return false;
+  const raw = readLS(LS);
+  if (raw === ST.raw) return false;
+  const ds = blank();
+  if (raw) { try { loadInto(ds, JSON.parse(raw)); } catch (e) { return false; } }
+  REAL = ds; ST.raw = raw; ST.size = raw ? raw.length : 0;
+  if (!S.demo || !realEmpty()) { S.demo = false; D = REAL; }
+  return true;
+}
+function commit(fn) {
+  refresh();
+  const undo = fn();
+  ST.dirty = true;
+  if (ST.kind !== "local") { renderSync(); return true; }
+  if (persist()) { renderSync(); return true; }
+  if (typeof undo === "function") undo();
+  renderSync(); renderNotes();
+  saveFailed();
+  return false;
+}
+function saveFailed() {
+  const q = ST.fail === "quota";
+  ask({title: "Dəyişiklik saxlanılmadı", msg: (q ? "Bu tətbiqə ayrılan yaddaş dolub" : "Telefon (brauzer) yaddaşa yazmağa icazə vermədi") + ", ona görə son dəyişiklik yazılmadı və ekrandan da geri götürüldü. Əvvəlki məlumatların hamısı yerindədir. " + (q ? "Dərhal ehtiyat nüsxə çıxarın; sonra lazımsız köhnə qeydləri silib yer aça bilərsiniz." : "Bir az sonra yenidən cəhd edin; təkrarlanarsa, ehtiyat nüsxə çıxarın və tətbiqi yenidən açın."), ok: "Ehtiyat nüsxə çıxar", cancel: "Bağla"}).then(r => { if (r) exportJson(); });
+}
+function askPersist() {
+  try {
+    const s = navigator.storage;
+    if (!s || typeof s.persist !== "function" || typeof s.persisted !== "function") return;
+    s.persisted().then(p => p || s.persist()).then(p => { ST.persisted = !!p; }, () => {});
+  } catch (e) { /* yox */ }
+}
+function startStorage() {
+  REAL = blank();
+  const st = lsState();
+  if (st === "blocked") { ST.kind = "memory"; ST.why = "blocked"; }
+  else {
+    ST.kind = "local";
+    if (st === "full") ST.fail = "quota";
+    const raw = readLS(LS);
+    if (raw) {
+      try {
+        const o = JSON.parse(raw);
+        if (!o || typeof o !== "object" || Array.isArray(o)) throw new Error("format");
+        loadInto(REAL, o); ST.raw = raw; ST.size = raw.length;
+      } catch (e) {
+        REAL = blank(); ST.bad = true;
+        try { localStorage.setItem(LSX, raw); localStorage.removeItem(LS); ST.raw = null; }
+        catch (e2) { ST.kind = "memory"; ST.why = "corrupt"; }
+      }
+    }
+  }
+  ST.ready = true;
+  onReady();
+}
+function onReady() {
+  if (realEmpty() && !S.noDemo && ST.kind === "local" && !ST.bad) { S.demo = true; D = demoSet(); }
+  else { S.demo = false; D = REAL; }
+  if (!S.year) S.year = defYear();
+  $("#loading").hidden = true;
+  route(true);
+  if (!S.demo && ST.kind === "local") askPersist();
+}
+function defYear() { return Math.max(new Date().getFullYear(), +(D.settings.start || DEF_START).slice(0, 4)); }
+function canWrite() {
+  if (S.demo) { askStart(); return false; }
+  if (!ST.ready) { toast("Məlumatlar hələ yüklənir — bir neçə saniyə gözləyin."); return false; }
+  return true;
+}
+async function putTx(t) {
+  const nt = Object.assign({id: t.id}, body(t)); nt.u = Date.now();
+  return commit(() => { const prev = REAL.tx.get(t.id); REAL.tx.set(t.id, nt); return () => { if (prev) REAL.tx.set(t.id, prev); else REAL.tx.delete(t.id); }; });
+}
+async function delTx(id) {
+  if (!REAL.tx.has(id)) return false;
+  return commit(() => { const prev = REAL.tx.get(id); if (!prev) return null; REAL.tx.delete(id); return () => REAL.tx.set(id, prev); });
+}
+async function putLoan(l) {
+  const nl = Object.assign({}, l, {u: Date.now()});
+  return commit(() => { const prev = REAL.loans.get(l.id); REAL.loans.set(l.id, nl); return () => { if (prev) REAL.loans.set(l.id, prev); else REAL.loans.delete(l.id); }; });
+}
+async function delLoan(id) {
+  return commit(() => { const prev = REAL.loans.get(id); if (!prev) return null; REAL.loans.delete(id); return () => REAL.loans.set(id, prev); });
+}
+async function putSettings(s) {
+  const data = {v: 1, u: Date.now(), start: s.start, accounts: clone(s.accounts), bk: s.bk || null};
+  return commit(() => { const prev = REAL.settings, ph = REAL.hasSettings; REAL.settings = normSettings(data); REAL.hasSettings = true; return () => { REAL.settings = prev; REAL.hasSettings = ph; }; });
+}
+async function putCats(c) {
+  const data = {v: 1, u: Date.now(), inc: clone(c.inc), trf: clone(c.trf), exp: clone(c.exp)};
+  return commit(() => { const prev = REAL.cats, ph = REAL.hasCats; REAL.cats = normCats(data); REAL.hasCats = true; return () => { REAL.cats = prev; REAL.hasCats = ph; }; });
+}
+function swapIn(ds, why) {
+  // bütün məlumatı ds ilə əvəz edir; əvvəlki vəziyyət bərpa nöqtəsinə düşür
+  refresh();
+  const keep = ST.kind === "local" && ST.raw && !realEmpty() ? ST.raw : null;
+  const old = REAL, oldDemo = S.demo;
+  REAL = ds; D = REAL; S.demo = false; S.noDemo = true; ST.dirty = true;
+  if (ST.kind !== "local") return true;
+  if (!persist(true)) { REAL = old; S.demo = oldDemo; D = S.demo ? demoSet() : REAL; renderSync(); saveFailed(); return false; }
+  if (keep) { if (!snapshot(why, keep)) toast("Diqqət: əvvəlki vəziyyəti bərpa nöqtəsi kimi saxlamağa yer çatmadı.", null, 7000); }
+  else if (why === "undo") dropSnap();
+  return true;
+}
+async function replaceAll(o) {
+  const ds = blank();
+  loadInto(ds, o);
+  ds.hasSettings = true;
+  if (!swapIn(ds, "restore")) return false;
+  toast(`Hazırdır: ${ds.tx.size} əməliyyat, ${ds.loans.size} kredit.`);
+  return true;
+}
+async function revertSnap() {
+  if (!ST.ready) return;
+  const m = snapMeta(), raw = readLS(LSB);
+  let o = null; try { o = raw && JSON.parse(raw); } catch (e) { o = null; }
+  if (!m || !o || !Array.isArray(o.tx)) { toast("Bərpa nöqtəsi tapılmadı."); renderAcc(compute()); return; }
+  const now = S.demo ? 0 : REAL.tx.size;
+  const ok = await ask({title: "Bərpa nöqtəsinə qayıt", msg: `Bərpa nöqtəsi — ${snapWhy(m)}: ${m.tx} əməliyyat, ${m.loans} kredit. O, indiki məlumatların (${now} əməliyyat) yerinə yazılacaq; indiki vəziyyət isə yeni bərpa nöqtəsi kimi saxlanılacaq.`, ok: "Qayıt", danger: true});
+  if (!ok) return;
+  const ds = blank(); loadInto(ds, o); ds.hasSettings = true;
+  if (!swapIn(ds, "undo")) return;
+  S.year = defYear(); render();
+  toast(`Bərpa olundu: ${ds.tx.size} əməliyyat, ${ds.loans.size} kredit.`);
+}
+async function wipeAll() {
+  refresh();
+  if (ST.kind === "local" && ST.raw && !realEmpty()) snapshot("wipe", ST.raw);
+  S.noDemo = true; S.demo = false;
+  REAL = blank(); D = REAL;
+  if (ST.kind === "local") { try { localStorage.removeItem(LS); } catch (e) { /* yox */ } ST.raw = readLS(LS); ST.size = 0; ST.fail = null; ST.lastSave = Date.now(); }
+  toast("Bütün məlumatlar silindi. Səhv olubsa, «Hesablar» bölməsində bərpa nöqtəsindən qaytara bilərsiniz.", null, 8000);
+}
+
+/* ---------- hesablamalar ---------- */
+function compute() {
+  buildIdx();
+  const st = D.settings.start, Y = S.year, accs = D.settings.accounts;
+  const all = [...D.tx.values()];
+  const flow = new Map(accs.map(a => [a.id, new Map()]));
+  const debtF = new Map();
+  const agg = {inc: {tot: zero(), cat: new Map(), sub: new Map()}, exp: {tot: zero(), cat: new Map(), sub: new Map()}, trf: {tot: zero(), cat: new Map(), sub: new Map()}};
+  const loanS = new Map([...D.loans.keys()].map(id => [id, {b: 0, p: 0, i: 0, f: 0, n: 0}]));
+  const add = (m, k, v) => { if (m) m.set(k, (m.get(k) || 0) + v); };
+  const yearAct = new Set();
+  let last = "", issues = 0;
+  for (const t of all) {
+    if (t.l && loanS.has(t.l)) loanS.get(t.l).n++;
+    if (t.d < st) { issues++; continue; }
+    if (txIssues(t, st).length) issues++;
+    const ym = t.d.slice(0, 7);
+    if (t.d > last) last = t.d;
+    if (t.k === "inc") add(flow.get(t.a), ym, t.m);
+    else if (t.k === "exp") add(flow.get(t.a), ym, -t.m);
+    else { add(flow.get(t.a), ym, -t.m); if (t.to) add(flow.get(t.to), ym, t.m); }
+    if (t.k === "inc" && t.c === SYS.borrow) add(debtF, ym, t.m);
+    if (t.k === "exp" && t.c === SYS.debt && t.s === SYS.pr) add(debtF, ym, -t.m);
+    if (t.l && loanS.has(t.l)) {
+      const L = loanS.get(t.l);
+      if (t.k === "inc" && t.c === SYS.borrow) L.b += t.m;
+      else if (t.k === "exp" && t.c === SYS.debt) { if (t.s === SYS.pr) L.p += t.m; else if (t.s === SYS.int) L.i += t.m; else if (t.s === SYS.pen || t.s === SYS.fee) L.f += t.m; }
+    }
+    if (+t.d.slice(0, 4) === Y) {
+      const mi = +t.d.slice(5, 7) - 1, A = agg[t.k];
+      A.tot[mi] += t.m;
+      if (!A.cat.has(t.c)) A.cat.set(t.c, zero());
+      A.cat.get(t.c)[mi] += t.m;
+      if (!A.sub.has(t.s)) A.sub.set(t.s, zero());
+      A.sub.get(t.s)[mi] += t.m;
+      yearAct.add(mi);
+    }
+  }
+  const cum = (m, lim) => { let s = 0; if (m) for (const [k, v] of m) if (k <= lim) s += v; return s; };
+  const tot = m => { let s = 0; if (m) for (const v of m.values()) s += v; return s; };
+  const openDebt = sum([...D.loans.values()].map(l => +l.o || 0));
+  const ref = last > today() ? last : today();
+  const bal = lim => { const b = {}; let money = 0, cash = 0; for (const a of accs) { const v = (+a.o || 0) + (lim ? cum(flow.get(a.id), lim) : tot(flow.get(a.id))); b[a.id] = v; money += v; if (a.t === "Nağd") cash += v; } return {b, money, cash, bank: money - cash}; };
+  const months = MON.map((_, i) => {
+    const ms = `${Y}-${pad(i + 1)}-01`, me = eom(Y, i + 1);
+    if (me < st || ms > ref) return null;
+    const ym = `${Y}-${pad(i + 1)}`, x = bal(ym);
+    x.debt = openDebt + cum(debtF, ym);
+    return x;
+  });
+  const [ry, rm] = ref.split("-").map(Number);
+  const prevYm = rm === 1 ? `${ry - 1}-12` : `${ry}-${pad(rm - 1)}`;
+  const now = bal(null), prev = bal(prevYm);
+  now.debt = openDebt + tot(debtF); prev.debt = openDebt + cum(debtF, prevYm);
+  const loans = [...D.loans.values()].map(l => {
+    const s = loanS.get(l.id), o = +l.o || 0, rem = r2(o + s.b - s.p), base = o + s.b;
+    let end = "";
+    if (isDate(l.d) && l.term > 0) { const [y, m, d] = l.d.split("-").map(Number); const e = new Date(y, m - 1 + l.term, 1); end = ymd(new Date(e.getFullYear(), e.getMonth(), Math.min(d, new Date(e.getFullYear(), e.getMonth() + 1, 0).getDate()))); }
+    return Object.assign({}, l, {b: s.b, p: s.p, i: s.i, f: s.f, used: s.n, rem, pct: base > 0 ? Math.max(0, Math.min(1, s.p / base)) : 0, closed: rem <= 0.005, end, left: l.mon > 0 && rem > 0.005 ? Math.ceil(rem / l.mon) : null});
+  }).sort((a, b) => (a.closed - b.closed) || b.rem - a.rem || a.n.localeCompare(b.n, "az"));
+  const yi = sum(agg.inc.tot), ye = sum(agg.exp.tot);
+  const yb = sum(agg.inc.cat.get(SYS.borrow) || []), yp = sum(agg.exp.sub.get(SYS.pr) || []);
+  const yCost = sum(agg.exp.sub.get(SYS.int) || []) + sum(agg.exp.sub.get(SYS.pen) || []) + sum(agg.exp.sub.get(SYS.fee) || []);
+  return {st, Y, all, agg, months, now, prev, prevYm, loans, yi, ye, yb, yp, yCost, act: yearAct.size, last, ref, openDebt, issues};
+}
+function txIssues(t, st) {
+  const out = [];
+  if (t.d < st) out.push("uçotun başlanğıcından əvvəldir");
+  const c = IDX.cat.get(t.c), s = IDX.sub.get(t.s);
+  if (!c || c.k !== t.k) out.push("kateqoriya uyğun deyil");
+  else if (!s || s.cat !== t.c) out.push("alt kateqoriya uyğun deyil");
+  if (!IDX.acc.has(t.a)) out.push("hesab tapılmadı");
+  if (t.k === "trf" && (!t.to || !IDX.acc.has(t.to) || t.to === t.a)) out.push("hədəf hesab düzgün deyil");
+  const need = (t.k === "inc" && t.c === SYS.borrow) || (t.k === "exp" && t.c === SYS.debt && t.s !== SYS.lend);
+  if (need && (!t.l || !D.loans.has(t.l))) out.push("kredit seçilməyib");
+  return out;
+}
+const byNew = (a, b) => a.d < b.d ? 1 : a.d > b.d ? -1 : (a.ts || "") < (b.ts || "") ? 1 : (a.ts || "") > (b.ts || "") ? -1 : 0;
+
+/* ---------- ümumi göstərmə ---------- */
+function render() {
+  if (!ST.ready) return;
+  const C = compute();
+  renderHead(C);
+  renderNotes();
+  const v = S.view;
+  if (v === "icmal") renderIcmal(C);
+  else if (v === "emeliyyatlar") renderTx(C);
+  else if (v === "hesabat") renderRep(C);
+  else if (v === "kreditler") renderLoans(C);
+  else if (v === "hesablar") renderAcc(C);
+  else if (v === "kateqoriyalar") renderCats(C);
+}
+function renderHead() {
+  $("#yLbl").textContent = S.year || "—";
+  renderSync();
+}
+function syncState() {
+  if (!ST.ready) return ["Yüklənir…", ""];
+  if (ST.kind === "memory") return ["Saxlanılmır", "bad"];
+  if (ST.fail) return ["Saxlanılmadı", "bad"];
+  if (S.demo) return ["Nümunə", "warn"];
+  return ["Saxlanıldı", "ok"];
+}
+function renderSync() {
+  const el = $("#sync");
+  if (!el) return;
+  const [txt, cls] = syncState();
+  el.className = "sync " + cls;
+  el.querySelector("span").textContent = txt;
+  el.title = ST.lastSave && !ST.fail ? `Son yazı: ${hhmm(ST.lastSave)}` : "";
+}
+function syncInfo() {
+  const L = [];
+  let act = true;
+  if (ST.kind === "memory") L.push(ST.why === "corrupt" ? "Saxlanmış məlumat zədələnib və oxunmadı; üstünə yazmamaq üçün tətbiq indi heç nə saxlamır. «Hesablar» → «Ehtiyat nüsxədən bərpa et» ilə son nüsxənizi yükləyin." : "Bu tətbiq (və ya brauzer) yaddaşa yazmağa icazə vermir: məlumatlar saxlanılmır və tətbiq bağlananda itəcək. Tətbiq platformasının ayarlarında «DOM storage» / «Local storage» seçimini aktiv edin, ya da səhifəni adi (gizli olmayan) brauzer pəncərəsində açın.");
+  else if (S.demo) { L.push("İndi nümunə məlumatlar göstərilir və heç nə saxlanılmır. Öz uçotunuza başlayanda hər qeyd dərhal bu cihazda yadda saxlanılacaq."); act = false; }
+  else {
+    L.push("Hər dəyişiklik dərhal bu cihazın yaddaşına yazılır və yazıldığı yoxlanılır — internet lazım deyil.");
+    if (ST.fail) L.push(ST.fail === "quota" ? "Diqqət: yaddaş dolub, yeni dəyişikliklər yazılmır." : "Diqqət: son dəyişiklik yazılmadı və ekrandan geri götürüldü.");
+    else if (ST.lastSave) L.push(`Son yazı: ${hhmm(ST.lastSave)}.`);
+    L.push(`Həcm: ${kb(ST.size)} (limit təxminən 5 MB).`);
+    if (ST.persisted) L.push("Brauzer bu məlumatları daimi saxlamağa razılıq verib.");
+    L.push("Məlumatlar yalnız bu cihazdadır: tətbiqi silsəniz, telefonu dəyişsəniz və ya tətbiqin məlumatlarını təmizləsəniz, itəcək — həftədə bir ehtiyat nüsxə çıxarıb telefondan kənarda saxlayın.");
+    const bk = REAL.settings.bk;
+    L.push(bk ? `Son ehtiyat nüsxə: ${fmtD(bk)} (${daysSince(bk)} gün əvvəl).` : "Ehtiyat nüsxə hələ çıxarılmayıb.");
+  }
+  ask({title: "Yaddaşın vəziyyəti", msg: L.join(" "), ok: act ? "Ehtiyat nüsxə çıxar" : "Bağla", cancel: "Bağla", noCancel: !act}).then(r => { if (r && act) exportJson(); });
+}
+function renderNotes() {
+  const out = [];
+  if (S.demo) out.push(`<div class="note demo"><p><b>Nümunə məlumatlar göstərilir.</b> Tətbiq necə işlədiyini görmək üçündür; öz gəlir və xərclərinizi yazmaq üçün uçota başlayın — nümunə gizlənəcək.</p><button type="button" class="btn pri sm" data-act="start-own">Öz uçotuma başla</button></div>`);
+  if (ST.kind === "memory") out.push(`<div class="note err"><p><b>Diqqət: məlumatlar saxlanılmır.</b> ${ST.why === "corrupt" ? "Saxlanmış məlumat oxunmadı — son ehtiyat nüsxənizdən bərpa edin." : "Bu tətbiq yaddaşa yazmağa icazə vermir və bağlananda hər şey itəcək. Tətbiq platformasında «DOM storage» / «Local storage» seçimini aktiv edin."}</p><button type="button" class="btn sm" data-act="sync-info">Ətraflı</button></div>`);
+  if (ST.bad && ST.kind === "local") out.push(`<div class="note err"><p><b>Saxlanmış məlumat zədələnmişdi və oxunmadı.</b> Xam mətn ayrıca saxlanıldı. Son ehtiyat nüsxənizdən bərpa edin.</p><button type="button" class="btn sm pri" data-act="imp">Ehtiyat nüsxədən bərpa et</button><button type="button" class="btn sm" data-act="bad-copy">Xam mətni götür</button></div>`);
+  if (ST.fail && ST.kind === "local") out.push(`<div class="note err"><p><b>${ST.fail === "quota" ? "Yaddaş dolub — yeni dəyişikliklər yazılmır." : "Son dəyişiklik saxlanılmadı."}</b> Əvvəlki məlumatlar yerindədir; ehtiyat nüsxə çıxarın.</p><button type="button" class="btn sm pri" data-act="bk-json">Ehtiyat nüsxə çıxar</button></div>`);
+  if (!S.demo && ST.ready && ST.kind === "local" && REAL.tx.size >= 5) {
+    const bk = REAL.settings.bk, days = bk ? daysSince(bk) : null, snooze = prefs.bkSnooze && prefs.bkSnooze > today();
+    if ((days === null || days >= 7) && !snooze) out.push(`<div class="note"><p>${days === null ? "Hələ ehtiyat nüsxə çıxarılmayıb." : `Son ehtiyat nüsxə ${days} gün əvvəl çıxarılıb.`} Məlumatlar yalnız bu telefondadır — həftədə bir nüsxə çıxarıb özünüzə göndərin (e-poçt, Telegram, Google Drive).</p><button type="button" class="btn sm pri" data-act="bk-json">Ehtiyat nüsxə çıxar</button><button type="button" class="lnk" data-act="bk-later">Sonra</button></div>`);
+  }
+  $("#notes").innerHTML = out.join("");
+}
+
+/* ---------- İcmal ---------- */
+const CH = {bars: null, line: null};
+function renderIcmal(C) {
+  const Y = C.Y, net = C.yi - C.ye, real = (C.yi - C.yb) - (C.ye - C.yp), has = C.act > 0;
+  $("#iTitle").textContent = !has ? `${yr(Y)} üçün hələ qeyd yoxdur`
+    : net > 0.004 ? `${yr(Y)}də pulunuz ${fmt0(net)} ₼ artıb`
+    : net < -0.004 ? `${yr(Y)}də pulunuz ${fmt0(-net)} ₼ azalıb` : `${yr(Y)}də gəlir xərcə bərabərdir`;
+  $("#iSub").textContent = has ? `Gəlir ${fmt(C.yi)} ₼, xərc ${fmt(C.ye)} ₼.` + (C.yb > 0 ? ` Gəlirə ${fmt(C.yb)} ₼ alınan borc daxildir; borc axınları çıxılmaqla nəticə ${fmt(real, true)} ₼.` : "")
+    : "Əməliyyat əlavə etdikcə burada gəlir, xərc, nağd və bank qalığı, kreditlər görünəcək.";
+  const pm = +C.prevYm.slice(5, 7);
+  const worth = C.now.money - C.now.debt, pworth = C.prev.money - C.prev.debt;
+  const k = [["Nağd pul", C.now.cash, C.now.cash - C.prev.cash, false], ["Bank hesabları", C.now.bank, C.now.bank - C.prev.bank, false],
+    ["Kredit borcu", C.now.debt, C.now.debt - C.prev.debt, true], ["Xalis vəziyyət", worth, worth - pworth, false]];
+  $("#iKpis").innerHTML = k.map(([l, v, d, inv]) => {
+    const z = Math.abs(d) < 0.005, cls = z ? "" : (d > 0) !== inv ? "up" : "down";
+    return `<div class="kpi"><div class="l">${l}</div><div class="v${v < -0.004 ? " bad" : ""}">${fmt(v)}<small> ₼</small></div><div class="d ${cls}">${z ? `${MONG[pm - 1]} sonundan bəri dəyişməyib` : `${MONG[pm - 1]} sonundan bəri ${fmt(d, true)}`}</div></div>`;
+  }).join("");
+  $("#iBarsT").textContent = `Aylıq gəlir və xərc — ${Y}`;
+  const base = C.yi - C.yb;
+  const rows = [["Cəmi gəlir", C.yi, "big"], ["o cümlədən alınan borc", C.yb, "sub"], ["Cəmi xərc", C.ye, "big"], ["o cümlədən əsas borc ödənişi", C.yp, "sub"],
+    ["Xalis nəticə", net, "tot"], ["Borc axınları çıxılmaqla", real, ""], ["Orta aylıq gəlir", C.act ? C.yi / C.act : 0, ""], ["Orta aylıq xərc", C.act ? C.ye / C.act : 0, ""],
+    ["Faiz, cərimə, komissiya", C.yCost, ""]];
+  $("#iYear").innerHTML = `<div class="ph"><h2>${yr(Y)} üzrə</h2><a class="lnk" href="#hesabat">Hesabat</a></div><ul class="rl">${rows.map(([l, v, c]) => `<li class="${c}"><span>${l}</span><span class="n${v < -0.004 ? " bad" : ""}">${fmt(v)}</span></li>`).join("")}<li><span>Qənaət dərəcəsi (borcsuz)</span><span class="n">${base > 0 ? pct(real / base) : "—"}</span></li></ul>`;
+  CH.bars = {inc: C.agg.inc.tot, exp: C.agg.exp.tot, Y};
+  CH.line = {money: C.months.map(m => m ? m.money : null), debt: C.months.map(m => m ? m.debt : null), Y};
+  drawBars(); drawLine();
+  const accs = D.settings.accounts.filter(a => !a.h || Math.abs(C.now.b[a.id] || 0) > 0.004);
+  $("#iAccs").innerHTML = `<div class="ph"><h2>Hesablar</h2><a class="lnk" href="#hesablar">İdarə et</a></div><ul class="rl">${accs.map(a => `<li><span>${esc(a.n)} <span class="chip">${esc(a.t)}</span></span><span class="n${C.now.b[a.id] < -0.004 ? " bad" : ""}">${fmt(C.now.b[a.id])}</span></li>`).join("")}
+    <li class="tot"><span>Pul vəsaitləri</span><span class="n">${fmt(C.now.money)}</span></li><li><span>Kredit borcu</span><span class="n">${fmt(-C.now.debt)}</span></li><li class="tot big"><span>Xalis vəziyyət</span><span class="n${worth < -0.004 ? " bad" : ""}">${fmt(worth)}</span></li></ul>`;
+  const cats = [...C.agg.exp.cat.entries()].map(([id, a]) => [id, sum(a)]).filter(x => x[1] > 0.004).sort((a, b) => b[1] - a[1]);
+  const top = cats.slice(0, 8), rest = sum(cats.slice(8).map(x => x[1])), mx = top.length ? top[0][1] : 1;
+  $("#iCats").innerHTML = `<div class="ph"><h2>Xərclər maddələr üzrə</h2><span class="mut" style="font-size:13px">${Y}</span></div>` + (top.length ? top.map(([id, v]) => `<button type="button" class="hrow" data-go="exp|${esc(id)}||${Y}|"><span class="hn">${esc(catN(id))}</span><span class="hb"><i style="width:${Math.max(2, v / mx * 100).toFixed(1)}%"></i></span><span class="hv">${fmt(v)}</span><span class="hp">${pct(v / C.ye)}</span></button>`).join("")
+    + (rest > 0.004 ? `<div class="hrow" style="cursor:default"><span class="hn mut">Digər maddələr</span><span></span><span class="hv">${fmt(rest)}</span><span class="hp">${pct(rest / C.ye)}</span></div>` : "") : `<p class="empty-s">Bu il xərc qeydi yoxdur.</p>`);
+  const act = C.loans.filter(l => !l.closed);
+  $("#iLoans").innerHTML = `<div class="ph"><h2>Kreditlər</h2><a class="lnk" href="#kreditler">Hamısı</a></div>` + (act.length ? act.slice(0, 6).map(l => `<div class="lrow"><div class="top"><span>${esc(l.n)}</span><span class="n" style="font-weight:600">${fmt(l.rem)}</span></div><div class="prog"><i style="width:${(l.pct * 100).toFixed(1)}%"></i></div><small>${Math.round(l.pct * 100)}% ödənilib${l.mon ? ` · aylıq ${fmt(l.mon)}` : ""}${l.left ? ` · təxminən ${l.left} ay` : ""}</small></div>`).join("")
+    + `<ul class="rl"><li class="tot"><span>Cəmi qalıq borc</span><span class="n">${fmt(C.now.debt)}</span></li></ul>` : `<p class="empty-s">Aktiv kredit yoxdur.</p><button type="button" class="btn sm" data-act="loan-new">+ Kredit əlavə et</button>`);
+  const recent = C.all.slice().sort(byNew).slice(0, 8);
+  $("#iRecent").innerHTML = `<div class="ph"><h2>Son əməliyyatlar</h2><a class="lnk" href="#emeliyyatlar">Hamısına bax</a></div>` + (recent.length ? recent.map(t => txRow(t, C.st, true)).join("") : `<p class="empty-s">Hələ əməliyyat yoxdur.</p><button type="button" class="btn pri sm" data-act="new">+ İlk əməliyyatı əlavə et</button>`);
+}
+
+/* qrafiklər */
+function ticks(lo, hi, n) {
+  if (hi - lo < 1e-9) hi = lo + 1;
+  const raw = (hi - lo) / n, p = 10 ** Math.floor(Math.log10(raw)), f = raw / p;
+  const step = (f <= 1 ? 1 : f <= 2 ? 2 : f <= 2.5 ? 2.5 : f <= 5 ? 5 : 10) * p;
+  const a = Math.floor(lo / step) * step, b = Math.ceil(hi / step) * step, list = [];
+  for (let v = a; v <= b + step / 2; v += step) list.push(Math.round(v * 100) / 100);
+  return {lo: a, hi: b, list};
+}
+function barPath(x, y0, w, h) {
+  if (h < 0.5) return "";
+  const r = Math.min(4, w / 2, h), y = y0 - h;
+  return `M${x.toFixed(1)},${y0.toFixed(1)}V${(y + r).toFixed(1)}Q${x.toFixed(1)},${y.toFixed(1)} ${(x + r).toFixed(1)},${y.toFixed(1)}H${(x + w - r).toFixed(1)}Q${(x + w).toFixed(1)},${y.toFixed(1)} ${(x + w).toFixed(1)},${(y + r).toFixed(1)}V${y0.toFixed(1)}Z`;
+}
+function drawBars() {
+  const box = $("#figBars"), d = CH.bars;
+  if (!box || !d || S.view !== "icmal") return;
+  const W = box.clientWidth, H = box.clientHeight;
+  if (!W || !H) return;
+  const mx = Math.max(...d.inc, ...d.exp);
+  if (mx <= 0) { box.innerHTML = `<p class="empty">${d.Y} ilində hələ gəlir və ya xərc yoxdur.</p>`; return; }
+  const tk = ticks(0, mx, H < 280 ? 3 : 4), ml = 50, mr = 6, mt = 10, mb = 28, iw = W - ml - mr, ih = H - mt - mb;
+  const y = v => mt + ih - (v - tk.lo) / (tk.hi - tk.lo) * ih, band = iw / 12, gap = Math.max(3, band * 0.24), bw = Math.max(2, (band - gap - 2) / 2);
+  let s = "";
+  for (const v of tk.list) s += `<line class="gl" x1="${ml}" x2="${W - mr}" y1="${y(v)}" y2="${y(v)}"/><text x="${ml - 8}" y="${y(v) + 4}" text-anchor="end">${kfmt(v)}</text>`;
+  let inc = "", exp = "", lab = "", hit = "";
+  for (let i = 0; i < 12; i++) {
+    const x0 = ml + i * band + gap / 2;
+    inc += barPath(x0, y(0), bw, y(0) - y(d.inc[i]));
+    exp += barPath(x0 + bw + 2, y(0), bw, y(0) - y(d.exp[i]));
+    if (W >= 520 || i % 2 === 0) lab += `<text x="${(ml + i * band + band / 2).toFixed(1)}" y="${H - 8}" text-anchor="middle">${W < 520 ? MON3[i].slice(0, 3) : MON3[i]}</text>`;
+    hit += `<rect class="hit" data-i="${i}" x="${(ml + i * band).toFixed(1)}" y="${mt}" width="${band.toFixed(1)}" height="${ih}"/>`;
+  }
+  box.innerHTML = `<svg width="${W}" height="${H}" role="img" aria-label="${d.Y} ilində aylar üzrə gəlir və xərc">${s}<path class="b-inc" d="${inc}"/><path class="b-exp" d="${exp}"/><line class="base" x1="${ml}" x2="${W - mr}" y1="${y(0)}" y2="${y(0)}"/>${lab}${hit}</svg>`;
+}
+function drawLine() {
+  const box = $("#figLine"), d = CH.line;
+  if (!box || !d || S.view !== "icmal") return;
+  const W = box.clientWidth, H = box.clientHeight;
+  if (!W || !H) return;
+  const idx = d.money.map((v, i) => v == null ? -1 : i).filter(i => i >= 0);
+  if (!idx.length) { box.innerHTML = `<p class="empty">${d.Y} ilində göstəriləcək ay sonu qalığı hələ yoxdur.</p>`; return; }
+  const vals = idx.flatMap(i => [d.money[i], d.debt[i]]).concat(0);
+  const narrow = W < 560, tk = ticks(Math.min(...vals), Math.max(...vals), 4), lastI = idx[idx.length - 1];
+  const ml = 50, mr = narrow ? 10 : lastI >= 10 ? 118 : 12, mt = 14, mb = 28, iw = W - ml - mr, ih = H - mt - mb;
+  const x = i => ml + (i + 0.5) * iw / 12, y = v => mt + ih - (v - tk.lo) / (tk.hi - tk.lo) * ih;
+  let s = "";
+  for (const v of tk.list) s += `<line class="gl" x1="${ml}" x2="${W - mr}" y1="${y(v)}" y2="${y(v)}"/><text x="${ml - 8}" y="${y(v) + 4}" text-anchor="end">${kfmt(v)}</text>`;
+  for (let i = 0; i < 12; i++) if (!narrow || i % 2 === 0) s += `<text x="${x(i).toFixed(1)}" y="${H - 8}" text-anchor="middle">${MON3[i]}</text>`;
+  const pts = arr => idx.map(i => `${x(i).toFixed(1)},${y(arr[i]).toFixed(1)}`).join(" ");
+  s += `<polyline class="l-exp" points="${pts(d.debt)}"/><polyline class="l-inc" points="${pts(d.money)}"/>`;
+  s += idx.map(i => `<circle class="d-exp" cx="${x(i).toFixed(1)}" cy="${y(d.debt[i]).toFixed(1)}" r="4"/><circle class="d-inc" cx="${x(i).toFixed(1)}" cy="${y(d.money[i]).toFixed(1)}" r="4"/>`).join("");
+  if (!narrow) {
+    const li = idx[idx.length - 1], ym = y(d.money[li]), yd = y(d.debt[li]);
+    let a = ym, b = yd;
+    if (Math.abs(a - b) < 34) { const mid = (a + b) / 2; if (a <= b) { a = mid - 17; b = mid + 17; } else { a = mid + 17; b = mid - 17; } }
+    const lx = x(li) + 12;
+    s += `<text class="lab lt" x="${lx}" y="${a - 2}">Pul vəsaitləri</text><text class="lt" x="${lx}" y="${a + 14}">${fmt0(d.money[li])} ₼</text>`;
+    s += `<text class="lab lt" x="${lx}" y="${b - 2}">Kredit borcu</text><text class="lt" x="${lx}" y="${b + 14}">${fmt0(d.debt[li])} ₼</text>`;
+  }
+  let hit = "";
+  for (const i of idx) hit += `<rect class="hit" data-l="${i}" x="${(ml + i * iw / 12).toFixed(1)}" y="${mt}" width="${(iw / 12).toFixed(1)}" height="${ih}"/>`;
+  box.innerHTML = `<svg width="${W}" height="${H}" role="img" aria-label="Ay sonuna pul vəsaitləri və kredit borcu">${s}${hit}</svg>`;
+}
+function tipAt(e, html) {
+  const el = $("#tip");
+  el.innerHTML = html; el.hidden = false;
+  const r = el.getBoundingClientRect();
+  let L = e.clientX + 14, Tp = e.clientY + 14;
+  if (L + r.width > innerWidth - 8) L = e.clientX - r.width - 14;
+  if (Tp + r.height > innerHeight - 8) Tp = e.clientY - r.height - 14;
+  el.style.left = Math.max(8, L) + "px"; el.style.top = Math.max(8, Tp) + "px";
+}
+function figHover(e) {
+  const h = e.target.closest && e.target.closest(".hit");
+  if (!h) { $("#tip").hidden = true; return; }
+  if (h.dataset.i != null && CH.bars) {
+    const i = +h.dataset.i, a = CH.bars.inc[i], b = CH.bars.exp[i];
+    tipAt(e, `<b>${MON[i]} ${CH.bars.Y}</b><div><span><i style="background:var(--inc)"></i>Gəlir</span><span>${fmt(a)}</span></div><div><span><i style="background:var(--exp)"></i>Xərc</span><span>${fmt(b)}</span></div><div><span>Nəticə</span><b style="margin:0">${fmt(a - b, true)}</b></div>`);
+  } else if (h.dataset.l != null && CH.line) {
+    const i = +h.dataset.l;
+    tipAt(e, `<b>${MON[i]} sonu</b><div><span><i style="background:var(--inc)"></i>Pul vəsaitləri</span><span>${fmt(CH.line.money[i])}</span></div><div><span><i style="background:var(--exp)"></i>Kredit borcu</span><span>${fmt(CH.line.debt[i])}</span></div>`);
+  }
+}
+
+/* ---------- Əməliyyatlar ---------- */
+function opt(v, label, sel) { return `<option value="${esc(v)}"${String(sel) === String(v) ? " selected" : ""}>${esc(label)}</option>`; }
+function txRow(t, st, compact) {
+  const iss = txIssues(t, st);
+  const sign = t.k === "inc" ? "+" : t.k === "exp" ? "−" : "";
+  const cls = t.k === "inc" ? "pos" : t.k === "trf" ? "mut" : "";
+  const acc = t.k === "trf" ? `${esc(accN(t.a))} → ${esc(t.to ? accN(t.to) : "?")}` : esc(accN(t.a));
+  const meta = [compact ? fmtD(t.d) : "", acc, t.l ? esc(loanN(t.l)) : ""].filter(Boolean).join(" · ") + (t.n ? ` · <i>${esc(t.n)}</i>` : "") + (t._p ? ' · <span class="pend">göndərilir</span>' : "");
+  return `<div class="tr${iss.length ? " has-iss" : ""}"><button type="button" class="tmain" data-act="edit" data-id="${esc(t.id)}"><span class="tc"><span class="chip k-${t.k}">${T[t.k]}</span> <b>${esc(catN(t.c))}</b> <span class="ts">› ${esc(subN(t.s))}</span></span><span class="tm">${meta}</span>${iss.length ? `<span class="iss">Yoxlayın: ${esc(iss.join("; "))}</span>` : ""}</button><span class="ta ${cls}">${sign}${fmt(t.m)}</span>${compact ? "" : `<span class="tx-act"><button type="button" class="ib" data-act="dup" data-id="${esc(t.id)}" aria-label="Surətini yarat" title="Surətini yarat">${IC.copy}</button><button type="button" class="ib" data-act="del" data-id="${esc(t.id)}" aria-label="Sil" title="Sil">${IC.del}</button></span>`}</div>`;
+}
+function hay(t) { return [catN(t.c), subN(t.s), accN(t.a), t.to ? accN(t.to) : "", t.l ? loanN(t.l) : "", t.n || "", fmt(t.m), String(t.m), fmtD(t.d), T[t.k]].join(" ").toLocaleLowerCase("az"); }
+function fillFilters(C) {
+  const f = S.f;
+  $("#fK").innerHTML = opt("", "Bütün növlər", f.k) + KS.map(k => opt(k, T[k], f.k)).join("");
+  const cats = f.k ? (D.cats[f.k] || []) : KS.flatMap(k => D.cats[k] || []);
+  if (f.c && !cats.some(c => c.id === f.c)) f.c = "";
+  $("#fC").innerHTML = opt("", "Bütün kateqoriyalar", f.c) + cats.map(c => opt(c.id, c.n, f.c)).join("");
+  const subs = f.c ? (IDX.cat.get(f.c)?.s || []) : [];
+  if (f.s && !subs.some(s => s.id === f.s)) f.s = "";
+  $("#fS").innerHTML = opt("", f.c ? "Bütün alt qruplar" : "Alt kateqoriya", f.s) + subs.map(s => opt(s.id, s.n, f.s)).join("");
+  $("#fS").disabled = !f.c;
+  $("#fA").innerHTML = opt("", "Bütün hesablar", f.a) + D.settings.accounts.map(a => opt(a.id, a.n, f.a)).join("");
+  $("#fL").innerHTML = opt("", "Bütün kreditlər", f.l) + [...D.loans.values()].map(l => opt(l.id, l.n, f.l)).join("");
+  const ys = [...new Set(C.all.map(t => t.d.slice(0, 4)).concat(String(S.year)))].sort().reverse();
+  $("#fY").innerHTML = opt("", "Bütün illər", f.y) + ys.map(y => opt(y, y, f.y)).join("");
+  $("#fM").innerHTML = opt("", "Bütün aylar", f.m) + MON.map((m, i) => opt(String(i + 1), m, f.m)).join("");
+  $("#fI").checked = !!f.iss;
+  if (document.activeElement !== $("#fQ")) $("#fQ").value = f.q;
+}
+function renderTx(C) {
+  fillFilters(C);
+  const f = S.f, q = f.q.trim().toLocaleLowerCase("az");
+  const list = C.all.filter(t => (!f.k || t.k === f.k) && (!f.c || t.c === f.c) && (!f.s || t.s === f.s) && (!f.a || t.a === f.a || t.to === f.a) && (!f.l || t.l === f.l)
+    && (!f.y || t.d.slice(0, 4) === f.y) && (!f.m || +t.d.slice(5, 7) === +f.m) && (!f.iss || txIssues(t, C.st).length) && (!q || hay(t).includes(q))).sort(byNew);
+  const s = {inc: 0, exp: 0, trf: 0};
+  for (const t of list) s[t.k] += t.m;
+  $("#tSum").innerHTML = `<span><b>${list.length}</b> qeyd</span><span>Gəlir <b>${fmt(s.inc)}</b></span><span>Xərc <b>${fmt(s.exp)}</b></span><span>Köçürmə <b>${fmt(s.trf)}</b></span><span>Nəticə <b class="${s.inc - s.exp < -0.004 ? "bad" : ""}">${fmt(s.inc - s.exp, true)}</b></span>` + (C.issues && !f.iss ? `<button type="button" class="lnk" data-act="only-iss" style="color:var(--bad)">${C.issues} qeyd yoxlanmalıdır</button>` : "");
+  if (!list.length) {
+    $("#tList").innerHTML = C.all.length ? `<p class="empty-s">Süzgəcə uyğun qeyd tapılmadı.</p>` : `<p class="empty-s">Hələ əməliyyat yoxdur. İlk gəlir və ya xərci əlavə edin.</p><button type="button" class="btn pri" data-act="new">+ Əməliyyat</button>`;
+    $("#tMoreW").hidden = true; return;
+  }
+  const shown = list.slice(0, S.limit), dayNet = new Map();
+  for (const t of list) if (t.k !== "trf") dayNet.set(t.d, (dayNet.get(t.d) || 0) + (t.k === "inc" ? t.m : -t.m));
+  let html = "", cur = "";
+  for (const t of shown) {
+    if (t.d !== cur) { cur = t.d; const dn = dayNet.get(t.d) || 0; html += `<div class="day"><span>${longD(t.d)}</span><span class="n">${Math.abs(dn) < 0.005 ? "" : fmt(dn, true)}</span></div>`; }
+    html += txRow(t, C.st, false);
+  }
+  $("#tList").innerHTML = html;
+  $("#tMoreW").hidden = list.length <= S.limit;
+  $("#tMore").textContent = `Daha çox göstər (${list.length - S.limit} qeyd qalıb)`;
+}
+
+/* ---------- Aylıq hesabat ---------- */
+function renderRep(C) {
+  const Y = C.Y;
+  $("#rTitle").textContent = `Aylıq hesabat — ${Y}`;
+  const avg = v => C.act ? v / C.act : 0;
+  const cell = (v, go, cls) => `<td class="${cls || ""}${v != null && v < -0.004 ? " neg" : ""}"${go ? ` data-go="${esc(go)}"` : ""}>${v == null ? "" : Math.abs(v) < 0.005 ? '<span class="z">–</span>' : fmt(v)}</td>`;
+  const lastVal = arr => { for (let i = 11; i >= 0; i--) if (arr[i] != null) return arr[i]; return null; };
+  const row = (label, arr, o = {}) => {
+    const total = o.bal ? lastVal(arr) : sum(arr);
+    return `<tr class="${o.cls || ""}"><th scope="row">${label}</th>${arr.map((v, i) => cell(v, o.go ? `${o.go}|${Y}|${i + 1}` : null)).join("")}${o.bal ? "<td></td>" : cell(avg(total))}<td class="sh">${o.share && total ? pct(total / o.share) : ""}</td>${cell(total, o.go ? `${o.go}|${Y}|` : null, "yt")}</tr>`;
+  };
+  const sec = (t, cls) => `<tr class="sec ${cls || ""}"><th scope="rowgroup" colspan="16">${t}</th></tr>`;
+  const ms = key => C.months.map(m => m ? m[key] : null);
+  const inc = C.agg.inc.tot, exp = C.agg.exp.tot;
+  const borrow = C.agg.inc.cat.get(SYS.borrow) || zero(), prin = C.agg.exp.sub.get(SYS.pr) || zero();
+  const net = inc.map((v, i) => v - exp[i]), real = inc.map((v, i) => (v - borrow[i]) - (exp[i] - prin[i]));
+  let h = `<thead><tr><th>Maddə</th>${MON.map(m => `<th>${m}</th>`).join("")}<th>Orta</th><th>Pay</th><th class="yt">İl üzrə</th></tr></thead><tbody>`;
+  h += sec("Xülasə");
+  h += row("Cəmi gəlir", inc, {cls: "cat", go: "inc||"}) + row("o cümlədən alınan borc", borrow, {cls: "ind"});
+  h += row("Cəmi xərc", exp, {cls: "cat", go: "exp||"}) + row("o cümlədən əsas borc ödənişi", prin, {cls: "ind"});
+  h += row("Xalis nəticə (gəlir − xərc)", net, {cls: "cat"}) + row("Borc axınları çıxılmaqla nəticə *", real);
+  h += row("Nağd pul — ay sonuna", ms("cash"), {bal: true}) + row("Bank hesabları — ay sonuna", ms("bank"), {bal: true});
+  h += row("Pul vəsaitləri — cəmi", ms("money"), {bal: true, cls: "cat"}) + row("Kredit borcu — ay sonuna", ms("debt"), {bal: true});
+  h += row("Xalis vəziyyət", C.months.map(m => m ? m.money - m.debt : null), {bal: true, cls: "tot"});
+  const block = (k, title, cls) => {
+    const A = C.agg[k], tot = sum(A.tot);
+    let out = sec(title, cls);
+    for (const c of D.cats[k] || []) {
+      const arr = A.cat.get(c.id) || zero();
+      if (c.h && sum(arr) < 0.005) continue;
+      const open = S.open.has(c.id);
+      out += row(`<button type="button" class="tog" data-tog="${esc(c.id)}" aria-expanded="${open}"><span>▸</span>${esc(c.n)}</button>`, arr, {cls: "cat", go: `${k}|${c.id}|`, share: k === "trf" ? 0 : tot});
+      if (open) for (const s of c.s) { const sa = A.sub.get(s.id) || zero(); if (s.h && sum(sa) < 0.005) continue; out += row(esc(s.n), sa, {cls: "sub", go: `${k}|${c.id}|${s.id}`, share: k === "trf" ? 0 : tot}); }
+    }
+    const listed = new Set((D.cats[k] || []).map(c => c.id));
+    const other = zero();
+    for (const [id, arr] of A.cat) if (!listed.has(id)) arr.forEach((v, i) => { other[i] += v; });
+    if (sum(other) > 0.004) out += row("Siyahıda olmayan kateqoriyalar", other, {cls: "ind"});
+    out += row(k === "inc" ? "Cəmi gəlir" : k === "exp" ? "Cəmi xərc" : "Cəmi köçürmə", A.tot, {cls: "tot", go: `${k}||`});
+    return out;
+  };
+  h += block("inc", "Gəlirlər") + block("exp", "Xərclər", "x") + block("trf", "Köçürmələr — öz hesablarınız arasında, gəlir və xərcə daxil deyil", "t");
+  h += sec("Hesablar üzrə qalıq — ay sonuna");
+  for (const a of D.settings.accounts) h += row(`${esc(a.n)} <span class="chip">${esc(a.t)}</span>`, C.months.map(m => m ? m.b[a.id] : null), {bal: true});
+  h += row("Pul vəsaitləri — cəmi", ms("money"), {bal: true, cls: "tot"});
+  $("#rTable").innerHTML = h + "</tbody>";
+}
+
+/* ---------- Kreditlər ---------- */
+function renderLoans(C) {
+  const act = C.loans.filter(l => !l.closed);
+  const k = [["Cəmi qalıq borc", fmt(sum(C.loans.map(l => l.rem))) + "<small> ₼</small>"], ["Aktiv kreditlər", String(act.length)],
+    ["Aylıq ödəniş yükü", fmt(sum(act.map(l => l.mon || 0))) + "<small> ₼</small>"], ["Ödənilmiş faiz və cərimə", fmt(sum(C.loans.map(l => l.i + l.f))) + "<small> ₼</small>"]];
+  $("#lKpis").innerHTML = k.map(([l, v]) => `<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div></div>`).join("");
+  $("#lCards").innerHTML = C.loans.length ? C.loans.map(l => `<article class="card${l.closed ? " closed" : ""}">
+    <div class="ch"><h3>${esc(l.n)}</h3><span class="chip${l.closed ? "" : " k-inc"}">${l.closed ? "Bağlanıb" : "Aktiv"}</span></div>
+    <p class="cm">${[esc(l.cr), esc(l.t), l.r != null ? `illik ${String(l.r).replace(".", ",")}%` : ""].filter(Boolean).join(" · ")}</p>
+    <div class="big">${fmt(l.rem)}<small> ₼ qalıq</small></div>
+    <div class="prog"><i style="width:${(l.pct * 100).toFixed(1)}%"></i></div>
+    <p class="pp">${Math.round(l.pct * 100)}% ödənilib${l.left ? ` · təxminən ${l.left} ay qalıb` : ""}${l.end ? ` · bitmə tarixi ${fmtD(l.end)}` : ""}</p>
+    <ul class="rl sm"><li><span>Başlanğıc qalıq</span><span class="n">${fmt(l.o)}</span></li><li><span>Uçot dövründə alınan</span><span class="n">${fmt(l.b)}</span></li><li><span>Ödənilmiş əsas borc</span><span class="n">${fmt(l.p)}</span></li><li><span>Ödənilmiş faiz</span><span class="n">${fmt(l.i)}</span></li><li><span>Cərimə və komissiya</span><span class="n">${fmt(l.f)}</span></li><li><span>Aylıq ödəniş</span><span class="n">${l.mon ? fmt(l.mon) : "—"}</span></li></ul>
+    <div class="cact">${l.closed ? "" : `<button type="button" class="btn sm pri" data-act="pay" data-id="${esc(l.id)}">Ödəniş əlavə et</button>`}<button type="button" class="btn sm" data-act="loan-edit" data-id="${esc(l.id)}">Düzəlt</button><button type="button" class="btn sm" data-act="loan-tx" data-id="${esc(l.id)}">Əməliyyatlar (${l.used})</button></div>
+  </article>`).join("") : `<div><p class="empty-s">Hələ kredit əlavə edilməyib. Hazırda ödədiyiniz kreditləri və uçotun başlanğıcına qalıq borcu yazın — sonra ödənişlər avtomatik çıxılacaq.</p><button type="button" class="btn pri" data-act="loan-new">+ Kredit əlavə et</button></div>`;
+  const types = new Map();
+  for (const l of C.loans) { const x = types.get(l.t) || {a: 0, n: 0, rem: 0, mon: 0, i: 0}; x.n++; if (!l.closed) { x.a++; x.mon += l.mon || 0; } x.rem += l.rem; x.i += l.i; types.set(l.t, x); }
+  const tr = [...types.entries()].sort((a, b) => b[1].rem - a[1].rem);
+  $("#lTypes").className = "tbl stack";
+  $("#lTypes").innerHTML = `<thead><tr><th>Növü</th><th class="n">Kredit sayı (aktiv / cəmi)</th><th class="n">Qalıq borc</th><th class="n">Aylıq ödəniş</th><th class="n">Ödənilmiş faiz</th></tr></thead><tbody>${tr.map(([t, x]) => `<tr><td data-l="Növü">${esc(t)}</td><td class="n" data-l="Sayı">${x.a} / ${x.n}</td><td class="n" data-l="Qalıq borc">${fmt(x.rem)}</td><td class="n" data-l="Aylıq ödəniş">${fmt(x.mon)}</td><td class="n" data-l="Ödənilmiş faiz">${fmt(x.i)}</td></tr>`).join("")}<tr class="tot"><td data-l="">Cəmi</td><td class="n" data-l="Sayı">${act.length} / ${C.loans.length}</td><td class="n" data-l="Qalıq borc">${fmt(sum(C.loans.map(l => l.rem)))}</td><td class="n" data-l="Aylıq ödəniş">${fmt(sum(act.map(l => l.mon || 0)))}</td><td class="n" data-l="Ödənilmiş faiz">${fmt(sum(C.loans.map(l => l.i)))}</td></tr></tbody>`;
+}
+
+/* ---------- Hesablar ---------- */
+function renderAcc(C) {
+  const opened = D.settings.accounts.some(a => Math.abs(a.o) > 0.004);
+  $("#onb").innerHTML = !S.demo && !D.tx.size ? `<ol class="steps"><li class="${opened ? "done" : ""}"><b>1. Başlanğıc qalıqlar</b>Nağd pulunuzu və bank hesabındakı məbləği ${fmtD(D.settings.start)} tarixinə yazın — aşağıda hesabın yanındakı qələmə toxunun.</li><li class="${D.loans.size ? "done" : ""}"><b>2. Kreditlər</b>Mövcud kreditləri və həmin tarixə qalıq borcu əlavə edin. <a class="lnk" href="#kreditler">Kreditlərə keç</a></li><li><b>3. İlk əməliyyat</b>Gəlir, xərc və ya köçürməni qeyd edin. <button type="button" class="lnk" data-act="new">Əməliyyat əlavə et</button></li></ol>` : "";
+  const used = new Map();
+  for (const t of D.tx.values()) { used.set(t.a, (used.get(t.a) || 0) + 1); if (t.to) used.set(t.to, (used.get(t.to) || 0) + 1); }
+  $("#accList").innerHTML = `<table class="tbl stack"><thead><tr><th>Hesab</th><th>Növü</th><th class="n">Başlanğıc</th><th class="n">Cari qalıq</th><th></th></tr></thead><tbody>${D.settings.accounts.map(a => `<tr><td data-l="Hesab">${esc(a.n)}${a.h ? ' <span class="chip">arxiv</span>' : ""}</td><td data-l="Növü">${esc(a.t)}</td><td class="n" data-l="Başlanğıc">${fmt(a.o)}</td><td class="n" data-l="Cari qalıq"><b class="${C.now.b[a.id] < -0.004 ? "bad" : ""}">${fmt(C.now.b[a.id])}</b></td><td class="n" data-l=""><button type="button" class="ib" data-act="acc-edit" data-id="${esc(a.id)}" aria-label="${esc(a.n)} — düzəlt" title="Düzəlt">${IC.edit}</button></td></tr>`).join("")}<tr class="tot"><td data-l="">Cəmi</td><td data-l=""></td><td class="n" data-l="Başlanğıc">${fmt(sum(D.settings.accounts.map(a => a.o)))}</td><td class="n" data-l="Cari qalıq">${fmt(C.now.money)}</td><td></td></tr></tbody></table>`;
+  if (document.activeElement !== $("#aStart")) $("#aStart").value = D.settings.start;
+  const bk = REAL.settings.bk;
+  $("#storeInfo").textContent = S.demo ? "İndi nümunə məlumatlar göstərilir — heç nə saxlanılmır. «Öz uçotuma başla» düyməsindən sonra hər dəyişiklik dərhal bu cihazda yadda saxlanılacaq."
+    : ST.kind === "memory" ? "Diqqət: bu tətbiqdə yaddaşa yazmaq mümkün deyil — məlumatlar saxlanılmır. Tətbiqi bağlamazdan əvvəl ehtiyat nüsxə çıxarın."
+    : `Hər dəyişiklik dərhal bu cihazın yaddaşına yazılır və yoxlanılır; internet lazım deyil. Telefonu dəyişsəniz, tətbiqi silsəniz və ya onun məlumatlarını təmizləsəniz, məlumatlar itəcək — həftədə bir ehtiyat nüsxə çıxarıb telefondan kənarda (e-poçt, Telegram, Google Drive) saxlayın. Hazırda: ${D.tx.size} əməliyyat, ${D.loans.size} kredit, ${kb(ST.size)}.` + (bk ? ` Son ehtiyat nüsxə: ${fmtD(bk)} (${daysSince(bk)} gün əvvəl).` : " Ehtiyat nüsxə hələ çıxarılmayıb.");
+  const m = ST.kind === "local" ? snapMeta() : null;
+  $("#snapInfo").innerHTML = m && (m.tx || m.loans) ? `<b>Bərpa nöqtəsi:</b> ${esc(snapWhy(m))} — ${m.tx} əməliyyat, ${m.loans} kredit. <button type="button" class="lnk" data-act="snap">Bu vəziyyətə qayıt</button>` : "";
+}
+
+/* ---------- Kateqoriyalar ---------- */
+function renderCats() {
+  const k = S.catTab;
+  $$("#catSeg button").forEach(b => { b.setAttribute("aria-selected", String(b.dataset.k === k)); b.querySelector("small").textContent = (D.cats[b.dataset.k] || []).length; });
+  const use = new Map(), sUse = new Map();
+  for (const t of D.tx.values()) { use.set(t.c, (use.get(t.c) || 0) + 1); sUse.set(t.s, (sUse.get(t.s) || 0) + 1); }
+  $("#catList").innerHTML = (D.cats[k] || []).map(c => `<details class="cat" data-cid="${esc(c.id)}"${S.copen.has(c.id) ? " open" : ""}>
+    <summary><span class="cn">${esc(c.n)}</span>${c.h ? ' <span class="chip">gizli</span>' : ""}${c.sys ? ' <span class="chip">sistem</span>' : ""}<span class="cc">${c.s.length} alt qrup · ${use.get(c.id) || 0} qeyd</span></summary>
+    <ul class="subs">${c.s.map(s => `<li class="${s.h ? "hid" : ""}"><span>${esc(s.n)}</span><span class="cc">${sUse.get(s.id) || 0}</span><button type="button" class="ib" data-act="sub-ren" data-cat="${esc(c.id)}" data-id="${esc(s.id)}" aria-label="${esc(s.n)} — adını dəyiş" title="Adını dəyiş">${IC.edit}</button>${s.id.startsWith("debt.") ? "" : `<button type="button" class="ib" data-act="sub-hide" data-cat="${esc(c.id)}" data-id="${esc(s.id)}" aria-label="${s.h ? "Göstər" : "Gizlət"}" title="${s.h ? "Göstər" : "Gizlət"}">${IC.eye}</button>`}${s.id.startsWith("debt.") ? "" : `<button type="button" class="ib" data-act="sub-del" data-cat="${esc(c.id)}" data-id="${esc(s.id)}" aria-label="${esc(s.n)} — sil" title="Sil">${IC.del}</button>`}</li>`).join("")}</ul>
+    <form class="addsub" data-cat="${esc(c.id)}"><input maxlength="80" placeholder="Yeni alt qrup" aria-label="${esc(c.n)}: yeni alt qrupun adı"><button type="submit" class="btn sm">Əlavə et</button></form>
+    <div class="cact2"><button type="button" class="btn sm" data-act="cat-ren" data-id="${esc(c.id)}">Adını dəyiş</button>${c.sys ? "" : `<button type="button" class="btn sm" data-act="cat-hide" data-id="${esc(c.id)}">${c.h ? "Göstər" : "Gizlət"}</button>`}${c.sys ? "" : `<button type="button" class="btn sm danger" data-act="cat-del" data-id="${esc(c.id)}">Sil</button>`}</div>
+  </details>`).join("");
+}
+async function editCats(fn) {
+  if (!canWrite()) return false;
+  const c = clone(REAL.cats);
+  if (fn(c) === false) return false;
+  const ok = await putCats(c);
+  render();
+  return ok;
+}
+async function catAction(act, id, catId) {
+  if (!canWrite()) return;
+  buildIdx();
+  const used = x => [...D.tx.values()].some(t => t.c === x || t.s === x);
+  const findCat = (c, cid) => KS.map(k => c[k].find(x => x.id === cid)).find(Boolean);
+  if (act === "cat-ren" || act === "sub-ren") {
+    const cur = act === "cat-ren" ? IDX.cat.get(id)?.n : IDX.sub.get(id)?.n;
+    const v = await ask({title: "Adını dəyiş", msg: "Yeni adı yazın. Köhnə qeydlər avtomatik yeni adla görünəcək.", input: true, value: cur || "", ok: "Yadda saxla"});
+    if (!v) return;
+    await editCats(c => { if (act === "cat-ren") findCat(c, id).n = v.slice(0, 80); else findCat(c, catId).s.find(s => s.id === id).n = v.slice(0, 80); });
+    toast("Ad dəyişdirildi.");
+  } else if (act === "cat-hide" || act === "sub-hide") {
+    if ((act === "cat-hide" && IDX.cat.get(id)?.sys) || (act === "sub-hide" && id.startsWith("debt."))) { toast("Sistem maddəsini gizlətmək olmaz — kreditlərin hesablanması üçün lazımdır."); return; }
+    if (act === "cat-hide" && !IDX.cat.get(id)?.h && (D.cats[IDX.cat.get(id)?.k] || []).filter(x => !x.h).length <= 1) { toast("Bu növdə ən azı bir görünən kateqoriya qalmalıdır."); return; }
+    await editCats(c => { const x = act === "cat-hide" ? findCat(c, id) : findCat(c, catId).s.find(s => s.id === id); if (x.h) delete x.h; else x.h = true; });
+  } else if (act === "cat-del" || act === "sub-del") {
+    if (used(id)) { toast("Bu maddə qeydlərdə istifadə olunur — silmək olmaz, amma gizlədə bilərsiniz."); return; }
+    if (act === "sub-del" && (IDX.cat.get(catId)?.s.length || 0) <= 1) { toast("Kateqoriyada ən azı bir alt qrup qalmalıdır."); return; }
+    if (act === "cat-del" && (D.cats[IDX.cat.get(id)?.k] || []).length <= 1) { toast("Bu növdə ən azı bir kateqoriya qalmalıdır."); return; }
+    const name = act === "cat-del" ? IDX.cat.get(id)?.n : IDX.sub.get(id)?.n;
+    if (!(await ask({title: "Silinsin?", msg: `«${name}» silinəcək.`, ok: "Sil", danger: true}))) return;
+    await editCats(c => { if (act === "cat-del") { for (const k of KS) c[k] = c[k].filter(x => x.id !== id); } else { const cat = findCat(c, catId); cat.s = cat.s.filter(s => s.id !== id); } });
+    toast("Silindi.");
+  }
+}
+
+/* ---------- əməliyyat forması ---------- */
+const FX = {k: "exp", edit: null, busy: false};
+const needLoan = (k, c, s) => (k === "inc" && c === SYS.borrow) || (k === "exp" && c === SYS.debt && s !== SYS.lend);
+function loanOpts(sel, withNew) {
+  const ls = [...D.loans.values()].map(l => Object.assign({}, l, {closed: false}));
+  return ls.map(l => opt(l.id, l.n, sel)).join("") + (withNew ? opt("__new", "+ Yeni kredit…", sel || (ls.length ? "" : "__new")) : "");
+}
+function fillTxCat(sel) {
+  const list = (D.cats[FX.k] || []).filter(c => !c.h || c.id === sel);
+  const el = $("#txCat");
+  el.innerHTML = list.map(c => opt(c.id, c.n, "")).join("");
+  const want = sel && list.some(c => c.id === sel) ? sel : prefs["c_" + FX.k] && list.some(c => c.id === prefs["c_" + FX.k]) ? prefs["c_" + FX.k] : list[0] && list[0].id;
+  if (want) el.value = want;
+}
+function fillTxSub(sel) {
+  const c = IDX.cat.get($("#txCat").value), list = c ? c.s.filter(s => !s.h || s.id === sel) : [];
+  $("#txSub").innerHTML = list.map(s => opt(s.id, s.n, "")).join("");
+  if (sel && list.some(s => s.id === sel)) $("#txSub").value = sel;
+}
+function fillTxAcc(a, to) {
+  const list = D.settings.accounts.filter(x => !x.h || x.id === a || x.id === to);
+  const html = list.map(x => opt(x.id, x.n, "")).join("");
+  $("#txAcc").innerHTML = html; $("#txTo").innerHTML = html;
+  const def = prefs["a_" + FX.k] && list.some(x => x.id === prefs["a_" + FX.k]) ? prefs["a_" + FX.k] : (list[0] && list[0].id);
+  $("#txAcc").value = a && list.some(x => x.id === a) ? a : def;
+  const other = list.find(x => x.id !== $("#txAcc").value);
+  $("#txTo").value = to && list.some(x => x.id === to) ? to : other ? other.id : "";
+}
+function txVis() {
+  const k = FX.k, c = $("#txCat").value, s = $("#txSub").value;
+  $("#txAccL").textContent = k === "inc" ? "Hansı hesaba" : k === "exp" ? "Hansı hesabdan" : "Haradan";
+  $("#wTo").hidden = k !== "trf";
+  const nl = needLoan(k, c, s);
+  $("#wLoan").hidden = !nl;
+  $("#wNewLoan").hidden = !nl || $("#txLoan").value !== "__new";
+  $("#wInt").hidden = !!FX.edit || !(k === "exp" && c === SYS.debt && s === SYS.pr);
+  const cr = !FX.edit && k === "exp" && c !== SYS.debt;
+  $("#wCredit").hidden = !cr;
+  const on = cr && $("#txOnCredit").checked;
+  $("#wCreditLoan").hidden = !on; $("#creditHint").hidden = !on;
+  $("#wNewCredit").hidden = !on || $("#txCreditLoan").value !== "__new";
+}
+function setTxType(k, t) {
+  FX.k = k;
+  $$("#txType button").forEach(b => b.setAttribute("aria-checked", String(b.dataset.k === k)));
+  fillTxCat(t && t.c); fillTxSub(t && t.s); fillTxAcc(t && t.a, t && t.to);
+  txVis();
+}
+function openTx(pre, edit) {
+  if (!canWrite()) return;
+  buildIdx();
+  FX.edit = edit ? edit.id : null;
+  const t = edit || pre || {};
+  $("#dTxT").textContent = edit ? "Əməliyyatı düzəlt" : "Yeni əməliyyat";
+  $("#txLoan").innerHTML = loanOpts(t.l || "", true);
+  $("#txCreditLoan").innerHTML = loanOpts("", true);
+  $("#txNewLoanT").innerHTML = LOANT.map(x => opt(x, x, t.k === "exp" ? "" : "İstehlak krediti")).join("");
+  $("#txOnCredit").checked = false; $("#txInt").value = ""; $("#txNewLoan").value = ""; $("#txNewCredit").value = "";
+  setTxType(t.k || prefs.k || "exp", t);
+  if (t.l) $("#txLoan").value = t.l;
+  $("#txAmt").value = t.m ? fmtIn(t.m) : "";
+  $("#txDate").value = t.d || today();
+  $("#txNote").value = t.n || "";
+  $("#txErr").textContent = "";
+  $("#txDel").hidden = !edit; $("#txAgain").hidden = !!edit;
+  txVis();
+  $("#dTx").showModal();
+  setTimeout(() => $("#txAmt").focus(), 40);
+}
+async function saveTx(again) {
+  if (FX.busy) return;
+  const err = m => { $("#txErr").textContent = m; return false; };
+  buildIdx();
+  const k = FX.k, m = parseAmt($("#txAmt").value), d = $("#txDate").value, c = $("#txCat").value, s = $("#txSub").value, a = $("#txAcc").value;
+  const to = k === "trf" ? $("#txTo").value : null, n = $("#txNote").value.trim().slice(0, 200);
+  if (!(m > 0)) return err("Məbləği rəqəmlə yazın, məsələn 12,50.");
+  if (m > 1e9) return err("Məbləğ çox böyükdür.");
+  if (!isDate(d)) return err("Tarixi seçin.");
+  if (d < D.settings.start) return err(`Tarix uçotun başlanğıcından (${fmtD(D.settings.start)}) əvvəldir. Başlanğıcı «Hesablar» bölməsində dəyişə bilərsiniz.`);
+  if (!IDX.cat.has(c)) return err("Kateqoriyanı seçin.");
+  if (!IDX.sub.has(s)) return err("Alt kateqoriyanı seçin.");
+  if (!IDX.acc.has(a)) return err("Hesabı seçin.");
+  if (k === "trf" && (!to || to === a)) return err("Köçürmə üçün başqa hədəf hesab seçin.");
+  const nl = needLoan(k, c, s);
+  let l = nl ? $("#txLoan").value : null;
+  const newName = $("#txNewLoan").value.trim(), dup = x => [...D.loans.values()].some(L => L.n.toLocaleLowerCase("az") === x.toLocaleLowerCase("az"));
+  if (nl && !l) return err("Krediti seçin.");
+  if (nl && l === "__new" && !newName) return err("Yeni kreditin adını yazın.");
+  if (nl && l === "__new" && dup(newName)) return err("Bu adda kredit artıq var — siyahıdan seçin.");
+  const intOn = !$("#wInt").hidden && $("#txInt").value.trim();
+  const intAmt = intOn ? parseAmt($("#txInt").value) : 0;
+  if (intOn && !(intAmt > 0)) return err("Faiz məbləğini düzgün yazın.");
+  const onCredit = !$("#wCredit").hidden && $("#txOnCredit").checked;
+  let cl = onCredit ? $("#txCreditLoan").value : null;
+  const newCredit = $("#txNewCredit").value.trim();
+  if (onCredit && cl === "__new" && !newCredit) return err("Kreditin adını yazın.");
+  if (onCredit && cl === "__new" && dup(newCredit)) return err("Bu adda kredit artıq var — siyahıdan seçin.");
+  FX.busy = true; $("#txSave").disabled = true; $("#txAgain").disabled = true;
+  try {
+    const mkLoan = async (name, type) => { const L = {id: newId(), n: name.slice(0, 60), cr: "", t: type, d, amt: m, r: null, term: null, mon: null, o: 0, note: ""}; return (await putLoan(L)) ? L.id : null; };
+    if (nl && l === "__new") { l = await mkLoan(newName, $("#txNewLoanT").value); if (!l) return false; }
+    if (onCredit && cl === "__new") { cl = await mkLoan(newCredit, "Taksit kartı"); if (!cl) return false; }
+    const old = FX.edit ? D.tx.get(FX.edit) : null, ts = old && old.ts ? old.ts : stamp();
+    const tx = {id: FX.edit || newId(), d, k, c, s, a, to, m, l: nl ? l : null, n, ts};
+    if (!(await putTx(tx))) return false;
+    let extra = 0;
+    if (onCredit) { const bsub = (IDX.cat.get(SYS.borrow)?.s || []).find(x => /taksit|kart/i.test(x.n)) || (IDX.cat.get(SYS.borrow)?.s || [])[0]; if (await putTx({id: newId(), d, k: "inc", c: SYS.borrow, s: bsub ? bsub.id : "", a, to: null, m, l: cl, n: n || `Kreditlə alış: ${subN(s)}`, ts})) extra++; }
+    if (intAmt > 0) { if (await putTx({id: newId(), d, k: "exp", c: SYS.debt, s: SYS.int, a, to: null, m: intAmt, l, n, ts})) extra++; }
+    prefs.k = k; prefs["a_" + k] = a; prefs["c_" + k] = c; savePrefs();
+    toast(extra ? `${extra + 1} qeyd əlavə olundu.` : old ? "Dəyişiklik yadda saxlandı." : "Əməliyyat əlavə olundu.");
+    render();
+    if (again) { $("#txAmt").value = ""; $("#txNote").value = ""; $("#txInt").value = ""; $("#txOnCredit").checked = false; $("#txLoan").innerHTML = loanOpts(l || "", true); $("#txCreditLoan").innerHTML = loanOpts("", true); txVis(); $("#txErr").textContent = ""; $("#txAmt").focus(); }
+    else $("#dTx").close();
+    return true;
+  } finally { FX.busy = false; $("#txSave").disabled = false; $("#txAgain").disabled = false; }
+}
+async function removeTx(id) {
+  if (!canWrite()) return;
+  const t = D.tx.get(id);
+  if (!t) return;
+  const copy = Object.assign({id: t.id}, body(t));
+  if (await delTx(id)) { render(); toast("Əməliyyat silindi.", {label: "Geri qaytar", fn: async () => { if (await putTx(copy)) { render(); toast("Bərpa olundu."); } }}); }
+}
+
+/* ---------- kredit forması ---------- */
+let LED = null;
+function openLoan(l) {
+  if (!canWrite()) return;
+  LED = l ? l.id : null;
+  $("#dLoanT").textContent = l ? "Krediti düzəlt" : "Yeni kredit";
+  $("#lnT").innerHTML = LOANT.map(x => opt(x, x, l ? l.t : "İstehlak krediti")).join("");
+  $("#lnN").value = l ? l.n : ""; $("#lnCr").value = l ? l.cr : ""; $("#lnD").value = l && l.d ? l.d : "";
+  $("#lnAmt").value = l ? fmtIn(l.amt) : ""; $("#lnR").value = l && l.r != null ? String(l.r).replace(".", ",") : "";
+  $("#lnTerm").value = l && l.term ? l.term : ""; $("#lnMon").value = l ? fmtIn(l.mon) : ""; $("#lnO").value = l ? fmtIn(l.o) : "";
+  $("#lnNote").value = l ? l.note : ""; $("#lnErr").textContent = "";
+  $("#lnOHint").textContent = `Başlanğıc qalıq — uçotun başlanğıc tarixinə (${fmtD(D.settings.start)}) olan borc. Uçot dövründə götürülən kredit üçün 0 saxlayın və məbləği «Gəlir → Alınan borc» kimi yazın.`;
+  const used = l ? [...D.tx.values()].filter(t => t.l === l.id).length : 0;
+  $("#lnDel").hidden = !l; $("#lnDel").dataset.used = used;
+  $("#dLoan").showModal();
+  setTimeout(() => $("#lnN").focus(), 40);
+}
+async function saveLoan() {
+  const err = m => { $("#lnErr").textContent = m; };
+  const n = $("#lnN").value.trim();
+  if (!n) return err("Kreditin adını yazın.");
+  if ([...D.loans.values()].some(L => L.id !== LED && L.n.toLocaleLowerCase("az") === n.toLocaleLowerCase("az"))) return err("Bu adda kredit artıq var.");
+  const num = (sel, label, int) => { const v = $(sel).value.trim(); if (!v) return null; const x = int ? (/^\d+$/.test(v) ? +v : NaN) : parseAmt(v); if (!(x >= 0)) throw new Error(label); return x; };
+  let amt, r, term, mon, o;
+  try {
+    amt = num("#lnAmt", "Kredit məbləğini düzgün yazın."); mon = num("#lnMon", "Aylıq ödənişi düzgün yazın."); o = num("#lnO", "Başlanğıc qalığı düzgün yazın.");
+    term = num("#lnTerm", "Müddəti aylarla tam ədəd kimi yazın.", true);
+    const rv = $("#lnR").value.trim().replace("%", "").replace(",", ".");
+    r = rv ? +rv : null;
+    if (rv && !(r >= 0 && r <= 100)) throw new Error("Faizi 0–100 arası yazın, məs., 18.");
+  } catch (e) { return err(e.message); }
+  const d = $("#lnD").value;
+  const L = {id: LED || newId(), n: n.slice(0, 60), cr: $("#lnCr").value.trim().slice(0, 60), t: $("#lnT").value, d: isDate(d) ? d : "", amt, r, term, mon, o: o || 0, note: $("#lnNote").value.trim().slice(0, 200)};
+  if (await putLoan(L)) { $("#dLoan").close(); render(); toast(LED ? "Kredit yeniləndi." : "Kredit əlavə olundu."); }
+}
+async function removeLoan() {
+  const id = LED, used = +$("#lnDel").dataset.used;
+  if (used) { toast(`Bu kreditlə bağlı ${used} əməliyyat var — əvvəlcə onları silin və ya başqa kreditə keçirin.`); return; }
+  if (!(await ask({title: "Kredit silinsin?", msg: `«${loanN(id)}» silinəcək.`, ok: "Sil", danger: true}))) return;
+  if (await delLoan(id)) { $("#dLoan").close(); render(); toast("Kredit silindi."); }
+}
+
+/* ---------- hesab forması ---------- */
+let AED = null;
+function openAcc(a) {
+  if (!canWrite()) return;
+  AED = a ? a.id : null;
+  $("#dAccT").textContent = a ? "Hesabı düzəlt" : "Yeni hesab";
+  $("#acN").value = a ? a.n : ""; $("#acT").innerHTML = ACCT.map(x => opt(x, x, a ? a.t : "Bank")).join("");
+  $("#acO").value = a ? fmtIn(a.o) : ""; $("#acH").checked = !!(a && a.h); $("#acErr").textContent = "";
+  $("#acDel").hidden = !a;
+  $("#dAcc").showModal();
+  setTimeout(() => (a ? $("#acO") : $("#acN")).focus(), 40);
+}
+async function saveAcc() {
+  const err = m => { $("#acErr").textContent = m; };
+  const n = $("#acN").value.trim();
+  if (!n) return err("Hesabın adını yazın.");
+  if (D.settings.accounts.some(x => x.id !== AED && x.n.toLocaleLowerCase("az") === n.toLocaleLowerCase("az"))) return err("Bu adda hesab artıq var.");
+  const ov = $("#acO").value.trim(), o = ov ? parseAmt(ov, true) : 0;
+  if (Number.isNaN(o)) return err("Başlanğıc qalığı rəqəmlə yazın, məsələn 350 və ya 1250,50.");
+  const s = clone(REAL.settings);
+  const x = {id: AED || newId(), n: n.slice(0, 60), t: $("#acT").value, o: r2(o)};
+  if ($("#acH").checked) x.h = true;
+  if (AED) s.accounts = s.accounts.map(a => a.id === AED ? x : a); else s.accounts.push(x);
+  if (!s.accounts.some(a => !a.h)) return err("Ən azı bir aktiv hesab qalmalıdır.");
+  if (await putSettings(s)) { $("#dAcc").close(); render(); toast("Hesab yadda saxlandı."); }
+}
+async function removeAcc() {
+  const id = AED, used = [...D.tx.values()].some(t => t.a === id || t.to === id);
+  if (used) { toast("Bu hesabda əməliyyatlar var — silmək olmaz. «Arxivdə saxla» seçin."); return; }
+  if (REAL.settings.accounts.length <= 1) { toast("Ən azı bir hesab qalmalıdır."); return; }
+  if (!(await ask({title: "Hesab silinsin?", msg: `«${accN(id)}» silinəcək.`, ok: "Sil", danger: true}))) return;
+  const s = clone(REAL.settings);
+  s.accounts = s.accounts.filter(a => a.id !== id);
+  if (await putSettings(s)) { $("#dAcc").close(); render(); toast("Hesab silindi."); }
+}
+
+/* ---------- dialoq, bildiriş ---------- */
+function ask(o) {
+  return new Promise(res => {
+    const d = $("#dAsk"), inp = $("#askI"), x = $("#askX");
+    $("#askT").textContent = o.title || "Təsdiq"; $("#askM").textContent = o.msg || ""; $("#askE").textContent = "";
+    inp.hidden = !o.input; inp.value = o.value || ""; x.hidden = !o.text; x.value = o.text || "";
+    $("#askOk").textContent = o.ok || "Bəli"; $("#askOk").className = "btn " + (o.danger ? "danger" : "pri");
+    $("#askNo").textContent = o.cancel || "Ləğv et"; $("#askNo").hidden = !!o.noCancel;
+    let done = false;
+    const fin = v => { if (done) return; done = true; d.close(); res(v); };
+    $("#fAsk").onsubmit = e => {
+      e.preventDefault();
+      if (o.input) {
+        const v = inp.value.trim();
+        if (!v) { $("#askE").textContent = "Boş ola bilməz."; return; }
+        if (o.match && !o.match(v)) { $("#askE").textContent = o.matchErr || "Düzgün deyil."; return; }
+        fin(v);
+      } else fin(true);
+    };
+    $("#askNo").onclick = () => fin(null);
+    d.oncancel = e => { e.preventDefault(); fin(null); };
+    d.onclose = () => fin(null);
+    d.showModal();
+    setTimeout(() => (o.input ? inp : $("#askOk")).focus(), 40);
+  });
+}
+let toastT = 0;
+function toast(msg, action, ms) {
+  const el = $("#toast");
+  el.innerHTML = `<span>${esc(msg)}</span>` + (action ? `<button type="button">${esc(action.label)}</button>` : "");
+  if (action) el.querySelector("button").onclick = () => { el.hidden = true; action.fn(); };
+  el.hidden = false;
+  clearTimeout(toastT);
+  toastT = setTimeout(() => { el.hidden = true; }, ms || (action ? 7000 : 3500));
+}
+function askStart() {
+  ask({title: "Öz uçotunuza başlayın", msg: "İndi nümunə məlumatlar göstərilir. Davam etsəniz, nümunə gizlənəcək və boş uçot açılacaq: əvvəlcə hesablarınızın başlanğıc qalığını yazacaqsınız.", ok: "Öz uçotuma başla"}).then(r => { if (r) startOwn(); });
+}
+async function startOwn() {
+  S.demo = false; S.noDemo = true; D = REAL;
+  if (!REAL.hasSettings) await putSettings(REAL.settings);
+  S.year = defYear();
+  await afterBack();
+  location.hash = "hesablar";
+  render();
+  toast("Uçot açıldı. Əvvəlcə hesablarınızın başlanğıc qalığını yazın.");
+  askPersist();
+}
+
+/* ---------- ehtiyat nüsxə, bərpa, Excel ---------- */
+const FILE = {kind: "", name: "", text: null, blob: null, type: ""};
+function fileOf(plain) {
+  if (FILE.blob) return new File([FILE.blob], FILE.name, {type: FILE.blob.type});
+  // Android-də paylaşmaq yalnız bəzi fayl növləri üçün mümkündür, ona görə JSON lazım olsa .txt kimi göndərilir
+  return plain ? new File([FILE.text], FILE.name.replace(/\.json$/, ".txt"), {type: "text/plain"}) : new File([FILE.text], FILE.name, {type: FILE.type || "text/plain"});
+}
+function canShareFile(f) { try { return !!(navigator.share && navigator.canShare && navigator.canShare({files: [f]})); } catch (e) { return false; } }
+function fileDialog(o) {
+  Object.assign(FILE, {kind: o.kind, name: o.name, text: o.text ?? null, blob: o.blob || null, type: o.type || ""});
+  const txt = FILE.text !== null;
+  $("#fileT").textContent = o.title || "Fayl";
+  $("#fileM").textContent = o.msg || "";
+  const share = canShareFile(fileOf(false)) || (txt && canShareFile(fileOf(true)));
+  $("#fShare").hidden = !share;
+  $("#fCopy").hidden = !txt;
+  $("#fDown").className = share ? "btn" : "btn pri";
+  $("#fText").hidden = true; $("#fText").value = "";
+  $("#fileOk").textContent = ""; $("#fileE").textContent = "";
+  $("#fileH").textContent = txt ? "Fayl yüklənmirsə (bəzi tətbiq platformalarında yükləmə bağlı olur), «Mətni kopyala» seçin və mətni özünüzə e-poçt kimi göndərin — bərpa edəndə həmin mətni yapışdırmaq kifayətdir." : "Fayl yüklənmirsə, bu tətbiqdə yükləmə bağlıdır — «Paylaş» düyməsindən və ya tətbiqi adi brauzerdə açaraq istifadə edin.";
+  $("#dFile").showModal();
+}
+function fileDone(msg) {
+  $("#fileE").textContent = ""; $("#fileOk").textContent = msg;
+  if (FILE.kind === "json") markBackup();
+}
+async function fileShare() {
+  let f = fileOf(false);
+  if (!canShareFile(f)) f = fileOf(true);
+  try { await navigator.share({files: [f], title: f.name}); fileDone("Paylaşıldı. Faylın göndərildiyini yoxlayın."); }
+  catch (e) {
+    if (e && e.name === "AbortError") return;
+    $("#fileOk").textContent = ""; $("#fileE").textContent = "Paylaşmaq alınmadı — «Faylı yüklə»" + (FILE.text !== null ? " və ya «Mətni kopyala»" : "") + " seçin.";
+  }
+}
+function fileDown() {
+  try {
+    const blob = FILE.blob || new Blob([FILE.text], {type: FILE.type || "text/plain"});
+    const url = URL.createObjectURL(blob), a = document.createElement("a");
+    a.href = url; a.download = FILE.name; a.rel = "noopener"; a.hidden = true;
+    $("#dFile").appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 60000);
+    fileDone(`Yükləmə başladı: «${FILE.name}». Fayl «Yükləmələr» qovluğunda görünmürsə, bu tətbiqdə yükləmə bağlıdır — ${FILE.text !== null ? "«Mətni kopyala»" : "«Paylaş»"} seçin.`);
+  } catch (e) { $("#fileOk").textContent = ""; $("#fileE").textContent = "Yükləmək alınmadı."; }
+}
+async function copyText(text, host) {
+  try {
+    if (navigator.clipboard && window.isSecureContext) {
+      await Promise.race([navigator.clipboard.writeText(text), sleep(3000).then(() => { throw new Error("vaxt"); })]);
+      return true;
+    }
+  } catch (e) { /* köhnə üsulla cəhd */ }
+  const ta = document.createElement("textarea");
+  ta.value = text; ta.setAttribute("readonly", "");
+  ta.style.cssText = "position:fixed;top:0;left:0;width:2px;height:2px;opacity:0;border:0;padding:0";
+  (host || document.body).appendChild(ta);
+  ta.focus(); ta.select();
+  try { ta.setSelectionRange(0, text.length); } catch (e) { /* yox */ }
+  let ok = false;
+  try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+  ta.remove();
+  return ok;
+}
+async function fileCopy() {
+  if (FILE.text === null) return;
+  if (await copyText(FILE.text, $("#dFile"))) { fileDone("Kopyalandı. İndi mətni özünüzə e-poçt kimi göndərin və ya qeyd kimi saxlayın."); return; }
+  const x = $("#fText");
+  x.hidden = false; x.value = FILE.text; x.focus(); x.select();
+  $("#fileOk").textContent = ""; $("#fileE").textContent = "Avtomatik kopyalamaq alınmadı — mətni seçib əl ilə kopyalayın.";
+}
+async function markBackup() {
+  if (S.demo || !ST.ready || D !== REAL || ST.kind !== "local") return;
+  if (REAL.settings.bk === today()) return;
+  const s = clone(REAL.settings); s.bk = today();
+  await putSettings(s); render();
+}
+function exportJson() {
+  if (!ST.ready) return;
+  const text = JSON.stringify(dump(D));
+  fileDialog({kind: "json", name: `Maliyye-ehtiyat-${today()}.json`, text, type: "application/json", title: "Ehtiyat nüsxə",
+    msg: `Bu fayl bütün məlumatlarınızı saxlayır (${D.tx.size} əməliyyat, ${D.loans.size} kredit) və «Ehtiyat nüsxədən bərpa et» ilə geri yüklənir. Onu telefondan kənarda saxlayın — özünüzə e-poçt, Telegram və ya Google Drive-a göndərin.`});
+}
+function openImport() {
+  if (!ST.ready) return;
+  $("#impText").value = ""; $("#impE").textContent = "";
+  $("#dImp").showModal();
+}
+async function importText(text) {
+  let o;
+  try { o = JSON.parse(String(text || "").replace(/^﻿/, "").trim()); }
+  catch (e) { $("#impE").textContent = "Mətn oxunmadı — ehtiyat nüsxənin mətnini tam yapışdırın (ilk simvol «{», sonuncu «}» olmalıdır)."; return; }
+  if (!o || o.app !== "sexsi-maliyye" || !Array.isArray(o.tx)) { $("#impE").textContent = "Bu, bu tətbiqin ehtiyat nüsxəsi deyil."; return; }
+  $("#dImp").close();
+  const n = o.tx.length, nl = Array.isArray(o.loans) ? o.loans.length : 0, cur = S.demo ? 0 : REAL.tx.size;
+  const lastB = o.tx.reduce((m, x) => x && typeof x.d === "string" && x.d > m ? x.d : m, "");
+  const lastC = S.demo ? "" : [...REAL.tx.values()].reduce((m, x) => x.d > m ? x.d : m, "");
+  const warn = cur > n ? ` Diqqət: nüsxədə indikindən az əməliyyat var (${n}, indi ${cur}) — köhnə nüsxə ola bilər.`
+    : lastC && lastC > lastB ? ` Diqqət: indiki məlumatlarda nüsxədən sonrakı tarixli qeydlər var (son: ${fmtD(lastC)}).` : "";
+  const when = fmtStamp(o.exported);
+  const ok = await ask({title: "Ehtiyat nüsxədən bərpa", msg: `Nüsxə${when ? ` (${when})` : ""}: ${n} əməliyyat, ${nl} kredit. Bu məlumatlar indikilərin yerinə yazılacaq; indiki vəziyyət bərpa nöqtəsi kimi saxlanılacaq və «Hesablar» bölməsindən geri qaytarıla bilər.${warn}`, ok: "Bərpa et", danger: !!warn});
+  if (!ok) return;
+  if (await replaceAll(o)) { S.year = defYear(); render(); }
+}
+
+/* Excel faylı — xarici kitabxana və internet olmadan: XML vərəqləri + zip */
+const CRCT = (() => { const t = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
+function crc32(b) { let c = 0xFFFFFFFF; for (let i = 0; i < b.length; i++) c = CRCT[(c ^ b[i]) & 255] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; }
+async function deflateRaw(u8) {
+  if (typeof CompressionStream !== "function") return null;
+  try { return new Uint8Array(await new Response(new Blob([u8]).stream().pipeThrough(new CompressionStream("deflate-raw"))).arrayBuffer()); }
+  catch (e) { return null; }
+}
+async function zipBlob(files, type) {
+  const parts = [], cen = [], now = new Date();
+  const tm = (now.getHours() << 11) | (now.getMinutes() << 5) | (now.getSeconds() >> 1);
+  const dt = ((now.getFullYear() - 1980) << 9) | ((now.getMonth() + 1) << 5) | now.getDate();
+  let off = 0;
+  for (const f of files) {
+    const raw = enc.encode(f.text), name = enc.encode(f.name), crc = crc32(raw);
+    const z = await deflateRaw(raw), data = z && z.length < raw.length ? z : raw, method = data === raw ? 0 : 8;
+    const h = new DataView(new ArrayBuffer(30));
+    h.setUint32(0, 0x04034b50, true); h.setUint16(4, 20, true); h.setUint16(6, 0x800, true); h.setUint16(8, method, true);
+    h.setUint16(10, tm, true); h.setUint16(12, dt, true); h.setUint32(14, crc, true);
+    h.setUint32(18, data.length, true); h.setUint32(22, raw.length, true); h.setUint16(26, name.length, true);
+    parts.push(new Uint8Array(h.buffer), name, data);
+    const c = new DataView(new ArrayBuffer(46));
+    c.setUint32(0, 0x02014b50, true); c.setUint16(4, 20, true); c.setUint16(6, 20, true); c.setUint16(8, 0x800, true); c.setUint16(10, method, true);
+    c.setUint16(12, tm, true); c.setUint16(14, dt, true); c.setUint32(16, crc, true);
+    c.setUint32(20, data.length, true); c.setUint32(24, raw.length, true); c.setUint16(28, name.length, true); c.setUint32(42, off, true);
+    cen.push(new Uint8Array(c.buffer), name);
+    off += 30 + name.length + data.length;
+  }
+  const size = cen.reduce((s, p) => s + p.length, 0), e = new DataView(new ArrayBuffer(22));
+  e.setUint32(0, 0x06054b50, true); e.setUint16(8, files.length, true); e.setUint16(10, files.length, true);
+  e.setUint32(12, size, true); e.setUint32(16, off, true);
+  return new Blob([...parts, ...cen, new Uint8Array(e.buffer)], {type});
+}
+const xmlEsc = s => String(s).replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F￾￿]/g, "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"})[c]);
+function colName(i) { let s = ""; for (i++; i; i = Math.floor((i - 1) / 26)) s = String.fromCharCode(65 + (i - 1) % 26) + s; return s; }
+function sheetXml(sh) {
+  const num = new Set(sh.num || []), date = new Set(sh.date || []), bold = sh.bold || new Set();
+  const rows = sh.rows.map((row, r) => {
+    const b = r === 0 || bold.has(r);
+    const cells = row.map((v, c) => {
+      if (v === null || v === undefined || v === "") return "";
+      const ref = colName(c) + (r + 1);
+      if (typeof v === "number" && Number.isFinite(v)) {
+        const s = r && date.has(c) ? 2 : r && num.has(c) ? (b ? 4 : 1) : (b ? 3 : 0);
+        return `<c r="${ref}"${s ? ` s="${s}"` : ""}><v>${v}</v></c>`;
+      }
+      return `<c r="${ref}" t="inlineStr"${b ? ' s="3"' : ""}><is><t xml:space="preserve">${xmlEsc(v)}</t></is></c>`;
+    }).join("");
+    return `<row r="${r + 1}">${cells}</row>`;
+  }).join("");
+  const cols = (sh.widths || []).map((w, i) => `<col min="${i + 1}" max="${i + 1}" width="${w}" customWidth="1"/>`).join("");
+  return `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetViews><sheetView workbookViewId="0"><pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/></sheetView></sheetViews><sheetFormatPr defaultRowHeight="15"/>${cols ? `<cols>${cols}</cols>` : ""}<sheetData>${rows}</sheetData></worksheet>`;
+}
+function xlsxBlob(sheets) {
+  const W = "http://schemas.openxmlformats.org/spreadsheetml/2006/main", R = "http://schemas.openxmlformats.org/officeDocument/2006/relationships", P = "http://schemas.openxmlformats.org/package/2006/relationships";
+  const X = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n', CT = "application/vnd.openxmlformats-officedocument.spreadsheetml";
+  const files = [
+    {name: "[Content_Types].xml", text: X + `<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="${CT}.sheet.main+xml"/><Override PartName="/xl/styles.xml" ContentType="${CT}.styles+xml"/>${sheets.map((_, i) => `<Override PartName="/xl/worksheets/sheet${i + 1}.xml" ContentType="${CT}.worksheet+xml"/>`).join("")}</Types>`},
+    {name: "_rels/.rels", text: X + `<Relationships xmlns="${P}"><Relationship Id="rId1" Type="${R}/officeDocument" Target="xl/workbook.xml"/></Relationships>`},
+    {name: "xl/workbook.xml", text: X + `<workbook xmlns="${W}" xmlns:r="${R}"><sheets>${sheets.map((s, i) => `<sheet name="${xmlEsc(s.name)}" sheetId="${i + 1}" r:id="rId${i + 1}"/>`).join("")}</sheets></workbook>`},
+    {name: "xl/_rels/workbook.xml.rels", text: X + `<Relationships xmlns="${P}">${sheets.map((_, i) => `<Relationship Id="rId${i + 1}" Type="${R}/worksheet" Target="worksheets/sheet${i + 1}.xml"/>`).join("")}<Relationship Id="rId${sheets.length + 1}" Type="${R}/styles" Target="styles.xml"/></Relationships>`},
+    {name: "xl/styles.xml", text: X + `<styleSheet xmlns="${W}"><numFmts count="1"><numFmt numFmtId="164" formatCode="dd.mm.yyyy"/></numFmts><fonts count="2"><font><sz val="11"/><name val="Arial"/><family val="2"/></font><font><b/><sz val="11"/><name val="Arial"/><family val="2"/></font></fonts><fills count="2"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill></fills><borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="5"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="4" fontId="0" fillId="0" borderId="0" xfId="0" applyNumberFormat="1"/><xf numFmtId="164" fontId="0" fillId="0" borderId="0" xfId="0" applyNumberFormat="1"/><xf numFmtId="0" fontId="1" fillId="0" borderId="0" xfId="0" applyFont="1"/><xf numFmtId="4" fontId="1" fillId="0" borderId="0" xfId="0" applyNumberFormat="1" applyFont="1"/></cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>`}
+  ].concat(sheets.map((s, i) => ({name: `xl/worksheets/sheet${i + 1}.xml`, text: sheetXml(s)})));
+  return zipBlob(files, `${CT}.sheet`);
+}
+async function exportXlsx() {
+  if (!ST.ready) return;
+  const C = compute();
+  const serial = d => (Date.UTC(+d.slice(0, 4), +d.slice(5, 7) - 1, +d.slice(8, 10)) - Date.UTC(1899, 11, 30)) / 864e5;
+  const txs = [...D.tx.values()].sort((a, b) => -byNew(a, b));
+  const s1 = {name: "Əməliyyatlar", widths: [12, 10, 26, 32, 16, 16, 14, 24, 36], num: [6], date: [0], rows: [["Tarix", "Növ", "Kateqoriya", "Alt kateqoriya", "Hesab", "Hədəf hesab", "Məbləğ, AZN", "Kredit / borc", "Təsvir / qeyd"]]};
+  for (const t of txs) s1.rows.push([serial(t.d), T[t.k], catN(t.c), subN(t.s), accN(t.a), t.to ? accN(t.to) : "", t.m, t.l ? loanN(t.l) : "", t.n || ""]);
+  const s2 = {name: `Hesabat ${C.Y}`, widths: [40, ...MON.map(() => 11), 13], num: [...MON.map((_, i) => i + 1), 13], bold: new Set(), rows: [["Maddə", ...MON, "İl üzrə"]]};
+  const line = (l, arr, bal, b) => {
+    const v = arr.map(x => x == null ? "" : r2(x));
+    let tot;
+    if (bal) { const f = arr.filter(x => x != null); tot = f.length ? r2(f[f.length - 1]) : ""; } else tot = r2(sum(arr));
+    if (b) s2.bold.add(s2.rows.length);
+    s2.rows.push([l, ...v, tot]);
+  };
+  const inc = C.agg.inc.tot, exp = C.agg.exp.tot;
+  line("Cəmi gəlir", inc, false, true); line("Cəmi xərc", exp, false, true); line("Xalis nəticə", inc.map((v, i) => v - exp[i]), false, true);
+  line("Nağd pul — ay sonuna", C.months.map(m => m ? m.cash : null), true); line("Bank hesabları — ay sonuna", C.months.map(m => m ? m.bank : null), true);
+  line("Kredit borcu — ay sonuna", C.months.map(m => m ? m.debt : null), true);
+  for (const [k, title] of [["inc", "GƏLİRLƏR"], ["exp", "XƏRCLƏR"], ["trf", "KÖÇÜRMƏLƏR"]]) {
+    s2.rows.push([]); s2.bold.add(s2.rows.length); s2.rows.push([title]);
+    for (const c of D.cats[k] || []) {
+      const arr = C.agg[k].cat.get(c.id) || zero();
+      if (sum(arr) < 0.005) continue;
+      line(c.n, arr, false, true);
+      for (const s of c.s) { const sa = C.agg[k].sub.get(s.id); if (sa && sum(sa) >= 0.005) line("   " + s.n, sa); }
+    }
+  }
+  const s3 = {name: "Kreditlər", widths: [24, 16, 20, 12, 12, 10, 10, 12, 13, 12, 14, 12, 14, 13, 10], num: [4, 7, 8, 9, 10, 11, 12, 13], date: [3], rows: [["Kredit", "Kreditor", "Növü", "Verilmə tarixi", "Məbləğ", "İllik faiz, %", "Müddət, ay", "Aylıq ödəniş", "Başlanğıc qalıq", "Alınan", "Ödənilmiş əsas borc", "Ödənilmiş faiz", "Cərimə və komissiya", "Qalıq borc", "Status"]]};
+  for (const l of C.loans) s3.rows.push([l.n, l.cr, l.t, l.d ? serial(l.d) : "", l.amt ?? "", l.r ?? "", l.term ?? "", l.mon ?? "", l.o, r2(l.b), r2(l.p), r2(l.i), r2(l.f), l.rem, l.closed ? "Bağlanıb" : "Aktiv"]);
+  const s4 = {name: "Hesablar", widths: [24, 10, 15, 15], num: [2, 3], rows: [["Hesab", "Növü", "Başlanğıc qalıq", "Cari qalıq"]]};
+  for (const a of D.settings.accounts) s4.rows.push([a.n, a.t, a.o, r2(C.now.b[a.id] || 0)]);
+  let blob;
+  try { blob = await xlsxBlob([s1, s2, s3, s4]); } catch (e) { toast("Excel faylını hazırlamaq alınmadı."); return; }
+  fileDialog({kind: "xlsx", name: `Maliyye-${today()}.xlsx`, blob, title: "Excel faylı",
+    msg: `Excel faylı hazırdır: ${txs.length} əməliyyat, ${C.Y}-ci il üzrə aylıq hesabat, kreditlər və hesablar. Bu fayl baxmaq və təhlil üçündür; tətbiqə geri yükləmək üçün «Ehtiyat nüsxə» lazımdır.`});
+}
+
+/* ---------- marşrut və hadisələr ---------- */
+const VIEWS = ["icmal", "emeliyyatlar", "hesabat", "kreditler", "hesablar", "kateqoriyalar"];
+function route(keepScroll) {
+  const h = location.hash.slice(1);
+  const v = VIEWS.includes(h) ? h : "icmal";
+  const changed = v !== S.view;
+  S.view = v;
+  $$(".view").forEach(el => el.classList.toggle("on", ST.ready && el.id === "v-" + v));
+  $$("#tabs a").forEach(a => a.setAttribute("aria-current", a.dataset.v === v ? "page" : "false"));
+  if (changed && keepScroll !== true) window.scrollTo(0, 0);
+  render();
+}
+function goFilter(spec) {
+  const [k, c, s, y, m] = spec.split("|");
+  S.f = Object.assign(F0(), {k: k || "", c: c || "", s: s || "", y: y || "", m: m || ""});
+  S.limit = 150;
+  if (location.hash === "#emeliyyatlar") render(); else location.hash = "emeliyyatlar";
+}
+function bind() {
+  window.addEventListener("hashchange", () => route());
+  document.addEventListener("click", e => {
+    const el = e.target.closest("[data-act],[data-tog],[data-go],[data-close]");
+    if (!el) return;
+    if (el.hasAttribute("data-close")) { el.closest("dialog").close(); return; }
+    if (el.dataset.tog) { const id = el.dataset.tog; if (S.open.has(id)) S.open.delete(id); else S.open.add(id); render(); return; }
+    if (el.dataset.go) { goFilter(el.dataset.go); return; }
+    const act = el.dataset.act, id = el.dataset.id;
+    if (act === "new") openTx();
+    else if (act === "edit") { const t = D.tx.get(id); if (t) openTx(null, t); }
+    else if (act === "dup") { const t = D.tx.get(id); if (t) openTx(Object.assign({}, t, {d: today()})); }
+    else if (act === "del") removeTx(id);
+    else if (act === "only-iss") { S.f = Object.assign(F0(), {iss: true}); render(); }
+    else if (act === "start-own") askStart();
+    else if (act === "loan-new") openLoan(null);
+    else if (act === "loan-edit") openLoan(D.loans.get(id));
+    else if (act === "loan-tx") { S.f = Object.assign(F0(), {l: id}); S.limit = 150; location.hash = "emeliyyatlar"; }
+    else if (act === "pay") { const l = D.loans.get(id); openTx({k: "exp", c: SYS.debt, s: SYS.pr, l: id, m: l && l.mon ? l.mon : null}); }
+    else if (act === "acc-new") openAcc(null);
+    else if (act === "acc-edit") openAcc(D.settings.accounts.find(a => a.id === id));
+    else if (act === "cat-new") newCategory();
+    else if (/^(cat|sub)-(ren|hide|del)$/.test(act)) catAction(act, id, el.dataset.cat);
+    else if (act === "bk-json") exportJson();
+    else if (act === "bk-later") { const d = new Date(); d.setDate(d.getDate() + 2); prefs.bkSnooze = ymd(d); savePrefs(); renderNotes(); }
+    else if (act === "imp") openImport();
+    else if (act === "snap") revertSnap();
+    else if (act === "sync-info") syncInfo();
+    else if (act === "bad-copy") { const raw = readLS(LSX); if (raw) fileDialog({kind: "raw", name: `Maliyye-zedelenmis-${today()}.txt`, text: raw, type: "text/plain", title: "Zədələnmiş məlumatın xam mətni", msg: "Bu mətn oxunmayan köhnə məlumatdır. Onu saxlayın — lazım olsa, əl ilə bərpa etmək üçün istifadə oluna bilər."}); else toast("Xam mətn tapılmadı."); }
+  });
+  document.addEventListener("toggle", e => { const d = e.target; if (d.matches && d.matches("details.cat")) { if (d.open) S.copen.add(d.dataset.cid); else S.copen.delete(d.dataset.cid); } }, true);
+  document.addEventListener("submit", e => {
+    const f = e.target;
+    if (f.matches(".addsub")) {
+      e.preventDefault();
+      const v = f.querySelector("input").value.trim(), cid = f.dataset.cat;
+      if (!v) return;
+      if ((IDX.cat.get(cid)?.s || []).some(s => s.n.toLocaleLowerCase("az") === v.toLocaleLowerCase("az"))) { toast("Bu adda alt qrup artıq var."); return; }
+      editCats(c => { const cat = KS.map(k => c[k].find(x => x.id === cid)).find(Boolean); if (!cat) return false; cat.s.push({id: "s-" + newId(), n: v.slice(0, 80)}); }).then(ok => { if (ok) { S.copen.add(cid); render(); toast("Alt qrup əlavə olundu."); } });
+    }
+  });
+  $("#addBtn").onclick = () => openTx();
+  $("#sync").onclick = syncInfo;
+  // başqa pəncərədə/vərəqdə edilən dəyişiklikləri dərhal götür ki, köhnə vəziyyət üstə yazılmasın
+  window.addEventListener("storage", e => { if ((e.key === LS || e.key === null) && refresh()) render(); });
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible" && ST.ready) { refresh(); render(); } });
+  $("#fab").onclick = () => openTx();
+  $("#yPrev").onclick = () => { S.year = Math.max(2000, S.year - 1); render(); };
+  $("#yNext").onclick = () => { S.year = Math.min(2100, S.year + 1); render(); };
+  $("#fTx").onsubmit = e => { e.preventDefault(); saveTx(false); };
+  $("#txAgain").onclick = () => saveTx(true);
+  $("#txDel").onclick = () => { const id = FX.edit; $("#dTx").close(); removeTx(id); };
+  $("#txType").onclick = e => { const b = e.target.closest("button[data-k]"); if (b && b.dataset.k !== FX.k) setTxType(b.dataset.k, {}); };
+  $("#txCat").onchange = () => { fillTxSub(); txVis(); };
+  $("#txSub").onchange = txVis;
+  $("#txLoan").onchange = txVis; $("#txCreditLoan").onchange = txVis; $("#txOnCredit").onchange = txVis;
+  $("#fLoan").onsubmit = e => { e.preventDefault(); saveLoan(); };
+  $("#lnDel").onclick = removeLoan;
+  $("#fAcc").onsubmit = e => { e.preventDefault(); saveAcc(); };
+  $("#acDel").onclick = removeAcc;
+  $("#startF").onsubmit = async e => {
+    e.preventDefault();
+    if (!canWrite()) return;
+    const v = $("#aStart").value;
+    if (!isDate(v)) { toast("Tarixi seçin."); return; }
+    const s = clone(REAL.settings); s.start = v;
+    if (await putSettings(s)) { render(); toast("Başlanğıc tarixi yeniləndi."); }
+  };
+  let qT = 0;
+  $("#fQ").oninput = e => { clearTimeout(qT); qT = setTimeout(() => { S.f.q = e.target.value; S.limit = 150; render(); }, 160); };
+  const fsel = (id, key) => { $(id).onchange = e => { S.f[key] = e.target.value; if (key === "k") { S.f.c = ""; S.f.s = ""; } if (key === "c") S.f.s = ""; S.limit = 150; render(); }; };
+  fsel("#fK", "k"); fsel("#fC", "c"); fsel("#fS", "s"); fsel("#fA", "a"); fsel("#fL", "l"); fsel("#fY", "y"); fsel("#fM", "m");
+  $("#fI").onchange = e => { S.f.iss = e.target.checked; render(); };
+  $("#fReset").onclick = () => { S.f = F0(); $("#fQ").value = ""; S.limit = 150; render(); };
+  $("#tMore").onclick = () => { S.limit += 300; render(); };
+  $("#rOpen").onclick = () => { for (const k of KS) for (const c of D.cats[k]) S.open.add(c.id); render(); };
+  $("#rClose").onclick = () => { S.open.clear(); render(); };
+  $("#rXlsx").onclick = exportXlsx; $("#xXlsx").onclick = exportXlsx; $("#xJson").onclick = exportJson; $("#xImp").onclick = openImport;
+  $("#fShare").onclick = fileShare; $("#fDown").onclick = fileDown; $("#fCopy").onclick = fileCopy;
+  $("#fFile").onsubmit = e => e.preventDefault();
+  $("#impPick").onclick = () => $("#impFile").click();
+  $("#impFile").onchange = e => {
+    const f = e.target.files && e.target.files[0];
+    e.target.value = "";
+    if (!f) return;
+    if (f.size > 20e6) { $("#impE").textContent = "Fayl çox böyükdür — bu, ehtiyat nüsxə deyil."; return; }
+    f.text().then(importText, () => { $("#impE").textContent = "Fayl oxunmadı."; });
+  };
+  $("#fImp").onsubmit = e => { e.preventDefault(); importText($("#impText").value); };
+  $("#xWipe").onclick = async () => {
+    if (!canWrite()) return;
+    const v = await ask({title: "Bütün məlumatları sil", msg: "Bütün əməliyyatlar, kreditlər, hesablar və kateqoriya dəyişiklikləri birdəfəlik silinəcək. Əvvəlcə ehtiyat nüsxə çıxarmağınız tövsiyə olunur. Təsdiq üçün SİL yazın.", input: true, ok: "Sil", danger: true, match: x => ["SİL", "SIL"].includes(x.toLocaleUpperCase("az")) || x.toLocaleLowerCase("az") === "sil", matchErr: "Təsdiq üçün SİL yazın."});
+    if (v) { await wipeAll(); render(); }
+  };
+  $("#catSeg").onclick = e => { const b = e.target.closest("button[data-k]"); if (b) { S.catTab = b.dataset.k; render(); } };
+  for (const id of ["#figBars", "#figLine"]) {
+    const el = $(id);
+    el.addEventListener("pointermove", figHover);
+    el.addEventListener("pointerdown", figHover);
+    el.addEventListener("pointerleave", () => { $("#tip").hidden = true; });
+  }
+  const ro = new ResizeObserver(() => { drawBars(); drawLine(); });
+  ro.observe($("#figBars")); ro.observe($("#figLine"));
+  document.addEventListener("keydown", e => {
+    if (e.key === "n" && !e.ctrlKey && !e.metaKey && !e.altKey && !document.querySelector("dialog[open]") && !/^(INPUT|SELECT|TEXTAREA)$/.test((document.activeElement || {}).tagName || "")) { e.preventDefault(); openTx(); }
+  });
+}
+async function newCategory() {
+  if (!canWrite()) return;
+  const k = S.catTab;
+  const v = await ask({title: `Yeni ${T[k].toLocaleLowerCase("az")} kateqoriyası`, msg: "Adını yazın. İçində «Digər» alt qrupu yaranacaq — sonra öz alt qruplarınızı əlavə edə bilərsiniz.", input: true, ok: "Yarat"});
+  if (!v) return;
+  if ((D.cats[k] || []).some(c => c.n.toLocaleLowerCase("az") === v.toLocaleLowerCase("az"))) { toast("Bu adda kateqoriya artıq var."); return; }
+  const id = "c-" + newId();
+  if (await editCats(c => { c[k].push({id, n: v.slice(0, 80), s: [{id: "s-" + newId(), n: "Digər"}]}); })) { S.copen.add(id); render(); toast("Kateqoriya yaradıldı."); }
+}
+/* Android-in «geri» düyməsi (və iPhone-da geri sürüşdürmə) açıq pəncərəni bağlasın, tətbiqdən çıxmasın */
+let afterBack = () => Promise.resolve();
+function backCloses() {
+  const open = [], waiters = [];
+  let skip = 0;
+  const show = HTMLDialogElement.prototype.showModal;
+  for (const d of $$("dialog")) {
+    d.showModal = function () {
+      show.call(this);
+      open.push(this);
+      try { history.pushState({dlg: open.length}, ""); } catch (e) { /* yox */ }
+    };
+    d.addEventListener("close", () => {
+      const i = open.lastIndexOf(d);
+      if (i < 0) return;
+      open.splice(i, 1);
+      if (d._byBack) { d._byBack = false; return; }
+      if (history.state && history.state.dlg) { skip++; history.back(); }
+    });
+  }
+  afterBack = () => skip ? Promise.race([new Promise(r => waiters.push(r)), sleep(700)]) : Promise.resolve();
+  window.addEventListener("popstate", () => {
+    if (skip) { skip--; if (!skip) waiters.splice(0).forEach(f => f()); return; }
+    const d = open[open.length - 1];
+    if (d && d.open) { d._byBack = true; d.close(); }
+  });
+}
+
+/* ---------- başlanğıc ---------- */
+function start() {
+  bind();
+  backCloses();
+  route(true);
+  renderHead();
+  startStorage();
+}
+start();
+}
+</script>
+</body>
+</html>
